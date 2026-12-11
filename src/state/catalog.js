@@ -1,15 +1,7 @@
 import mock from '../data/india_movies_mock.json';
 
-const num = (v) => (Number.isFinite(v) ? v : 0.5);
-const norm = (m) => ({
-  ...m,
-  genres: m.genres ?? [],
-  themes: m.themes ?? [],
-  cast: m.cast ?? [],
-  platforms: m.platforms ?? { flatrate: [], free: [] },
-  load: num(m.load),
-  intensity: num(m.intensity),
-});
+import { norm } from './normalize.js';
+
 const fallback = () => ({ movies: mock.map(norm), source: 'fallback' });
 
 export async function loadCatalog(fetchFn = fetch) {

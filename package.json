@@ -13,7 +13,8 @@
     "sync": "python3 scripts/sync_india_movies.py",
     "deploy:pages": "npm run build && wrangler pages deploy dist --project-name indian-ott-tracker",
     "posters": "python3 scripts/fetch_posters.py",
-    "test": "vitest run"
+    "test": "vitest run",
+    "tune": "node scripts/tune.mjs"
   },
   "engines": {
     "node": ">=22.12"
