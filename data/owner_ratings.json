@@ -1,0 +1,31 @@
+{
+  "rated_on": "2026-12-11",
+  "scale": "love | like | dislike | unseen",
+  "ratings": [
+    { "title": "3 Idiots", "year": 2009, "rating": "love" },
+    { "title": "Zindagi Na Milegi Dobara", "year": 2011, "rating": "love" },
+    { "title": "Andhadhun", "year": 2018, "rating": "like" },
+    { "title": "Drishyam", "year": 2015, "rating": "like" },
+    { "title": "Gangs of Wasseypur", "year": 2012, "rating": "like" },
+    { "title": "Queen", "year": 2014, "rating": "like" },
+    { "title": "Piku", "year": 2015, "rating": "like" },
+    { "title": "The Lunchbox", "year": 2013, "rating": "like" },
+    { "title": "Kahaani", "year": 2012, "rating": "unseen" },
+    { "title": "Tumbbad", "year": 2018, "rating": "unseen" },
+    { "title": "RRR", "year": 2022, "rating": "like" },
+    { "title": "Pathaan", "year": 2023, "rating": "like" },
+    { "title": "Swades", "year": 2004, "rating": "like" },
+    { "title": "Dil Chahta Hai", "year": 2001, "rating": "love" },
+    { "title": "Masaan", "year": 2015, "rating": "unseen" },
+    { "title": "Vikram Vedha", "year": 2017, "rating": "unseen" },
+    { "title": "Kumbalangi Nights", "year": 2019, "rating": "unseen" },
+    { "title": "Inception", "year": 2010, "rating": "love" },
+    { "title": "Interstellar", "year": 2014, "rating": "love" },
+    { "title": "The Dark Knight", "year": 2008, "rating": "love" },
+    { "title": "WALL·E", "year": 2008, "rating": "love" },
+    { "title": "Forrest Gump", "year": 1994, "rating": "love" },
+    { "title": "Parasite", "year": 2019, "rating": "love" },
+    { "title": "The Shawshank Redemption", "year": 1994, "rating": "love" },
+    { "title": "La La Land", "year": 2016, "rating": "like" }
+  ]
+}
