@@ -35,7 +35,9 @@
       "director": "Zsombor Dyga",
       "imdb_id": "tt34375721",
       "imdb_rating": 5.3,
-      "imdb_votes": 531
+      "imdb_votes": 531,
+      "load": 0.82,
+      "intensity": 1.0
     },
     {
       "id": "969681",
@@ -69,7 +71,9 @@
       "director": "Destin Daniel Cretton",
       "imdb_id": "tt22084616",
       "imdb_rating": 7.8,
-      "imdb_votes": 415162
+      "imdb_votes": 415162,
+      "load": 0.58,
+      "intensity": 0.95
     },
     {
       "id": "1402181",
@@ -102,7 +106,9 @@
       "director": "Jithu Madhavan",
       "imdb_id": "tt38192494",
       "imdb_rating": 7.9,
-      "imdb_votes": 9738
+      "imdb_votes": 9738,
+      "load": 0.25,
+      "intensity": 0.55
     },
     {
       "id": "1137888",
@@ -137,7 +143,9 @@
       "director": "Adam Shankman",
       "imdb_id": "tt16995302",
       "imdb_rating": 5.6,
-      "imdb_votes": 15532
+      "imdb_votes": 15532,
+      "load": 0.0,
+      "intensity": 0.3
     },
     {
       "id": "771",
@@ -171,7 +179,9 @@
       "director": "Chris Columbus",
       "imdb_id": "tt0099785",
       "imdb_rating": 7.8,
-      "imdb_votes": 765492
+      "imdb_votes": 765492,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "1379537",
@@ -204,7 +214,9 @@
       "director": "Cathy Yan",
       "imdb_id": "tt34382912",
       "imdb_rating": 5.5,
-      "imdb_votes": 4299
+      "imdb_votes": 4299,
+      "load": 0.2,
+      "intensity": 0.2
     },
     {
       "id": "693134",
@@ -237,7 +249,9 @@
       "director": "Denis Villeneuve",
       "imdb_id": "tt15239678",
       "imdb_rating": 8.4,
-      "imdb_votes": 814266
+      "imdb_votes": 814266,
+      "load": 0.71,
+      "intensity": 0.65
     },
     {
       "id": "755898",
@@ -270,7 +284,9 @@
       "director": "Rich Lee",
       "imdb_id": "tt13186306",
       "imdb_rating": 2.5,
-      "imdb_votes": 35277
+      "imdb_votes": 35277,
+      "load": 0.75,
+      "intensity": 0.85
     },
     {
       "id": "687163",
@@ -303,7 +319,9 @@
       "director": "Phil Lord, Christopher Miller",
       "imdb_id": "tt12042730",
       "imdb_rating": 8.2,
-      "imdb_votes": 620918
+      "imdb_votes": 620918,
+      "load": 0.62,
+      "intensity": 0.55
     },
     {
       "id": "438631",
@@ -337,7 +355,9 @@
       "director": "Denis Villeneuve",
       "imdb_id": "tt1160419",
       "imdb_rating": 8.0,
-      "imdb_votes": 1110862
+      "imdb_votes": 1110862,
+      "load": 0.67,
+      "intensity": 0.65
     },
     {
       "id": "1339713",
@@ -370,7 +390,9 @@
       "director": "Curry Barker",
       "imdb_id": "tt37287335",
       "imdb_rating": 7.8,
-      "imdb_votes": 451149
+      "imdb_votes": 451149,
+      "load": 0.66,
+      "intensity": 1.0
     },
     {
       "id": "872585",
@@ -404,7 +426,9 @@
       "director": "Christopher Nolan",
       "imdb_id": "tt15398776",
       "imdb_rating": 8.2,
-      "imdb_votes": 1117678
+      "imdb_votes": 1117678,
+      "load": 1.0,
+      "intensity": 0.7
     },
     {
       "id": "157336",
@@ -440,7 +464,9 @@
       "director": "Christopher Nolan",
       "imdb_id": "tt0816692",
       "imdb_rating": 8.7,
-      "imdb_votes": 2644238
+      "imdb_votes": 2644238,
+      "load": 0.86,
+      "intensity": 0.65
     },
     {
       "id": "1595124",
@@ -476,7 +502,9 @@
       "director": "Alyce Tzue, John Ripa",
       "imdb_id": "tt14413964",
       "imdb_rating": 6.7,
-      "imdb_votes": 7508
+      "imdb_votes": 7508,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "27205",
@@ -512,7 +540,9 @@
       "director": "Christopher Nolan",
       "imdb_id": "tt1375666",
       "imdb_rating": 8.8,
-      "imdb_votes": 2896967
+      "imdb_votes": 2896967,
+      "load": 0.84,
+      "intensity": 1.0
     },
     {
       "id": "155",
@@ -547,7 +577,9 @@
       "director": "Christopher Nolan",
       "imdb_id": "tt0468569",
       "imdb_rating": 9.1,
-      "imdb_votes": 3258532
+      "imdb_votes": 3258532,
+      "load": 0.91,
+      "intensity": 1.0
     },
     {
       "id": "238",
@@ -582,7 +614,9 @@
       "director": "Francis Ford Coppola",
       "imdb_id": "tt0068646",
       "imdb_rating": 9.2,
-      "imdb_votes": 2277262
+      "imdb_votes": 2277262,
+      "load": 0.93,
+      "intensity": 0.65
     },
     {
       "id": "299536",
@@ -617,7 +651,9 @@
       "director": "Joe Russo, Anthony Russo",
       "imdb_id": "tt4154756",
       "imdb_rating": 8.4,
-      "imdb_votes": 1430246
+      "imdb_votes": 1430246,
+      "load": 0.6,
+      "intensity": 0.95
     },
     {
       "id": "24428",
@@ -652,7 +688,9 @@
       "director": "Joss Whedon",
       "imdb_id": "tt0848228",
       "imdb_rating": 8.0,
-      "imdb_votes": 1596553
+      "imdb_votes": 1596553,
+      "load": 0.58,
+      "intensity": 0.95
     },
     {
       "id": "129",
@@ -687,7 +725,9 @@
       "director": "Hayao Miyazaki",
       "imdb_id": "tt0245429",
       "imdb_rating": 8.6,
-      "imdb_votes": 996372
+      "imdb_votes": 996372,
+      "load": 0.0,
+      "intensity": 0.2
     },
     {
       "id": "671",
@@ -720,7 +760,9 @@
       "director": "Chris Columbus",
       "imdb_id": "tt0241527",
       "imdb_rating": 7.7,
-      "imdb_votes": 978619
+      "imdb_votes": 978619,
+      "load": 0.41,
+      "intensity": 0.45
     },
     {
       "id": "299534",
@@ -755,7 +797,9 @@
       "director": "Anthony Russo, Joe Russo",
       "imdb_id": "tt4154796",
       "imdb_rating": 8.4,
-      "imdb_votes": 1515870
+      "imdb_votes": 1515870,
+      "load": 0.7,
+      "intensity": 0.95
     },
     {
       "id": "1588626",
@@ -787,7 +831,9 @@
       "director": "Tiffany Paulsen",
       "imdb_id": "tt34691287",
       "imdb_rating": 5.6,
-      "imdb_votes": 6197
+      "imdb_votes": 6197,
+      "load": 0.0,
+      "intensity": 0.05
     },
     {
       "id": "603",
@@ -821,7 +867,9 @@
       "director": "Lana Wachowski, Lilly Wachowski",
       "imdb_id": "tt0133093",
       "imdb_rating": 8.7,
-      "imdb_votes": 2299150
+      "imdb_votes": 2299150,
+      "load": 0.8,
+      "intensity": 0.85
     },
     {
       "id": "120",
@@ -858,7 +906,9 @@
       "director": "Peter Jackson",
       "imdb_id": "tt0120737",
       "imdb_rating": 8.9,
-      "imdb_votes": 2258299
+      "imdb_votes": 2258299,
+      "load": 0.49,
+      "intensity": 0.85
     },
     {
       "id": "122",
@@ -895,7 +945,9 @@
       "director": "Peter Jackson",
       "imdb_id": "tt0167260",
       "imdb_rating": 9.0,
-      "imdb_votes": 2212993
+      "imdb_votes": 2212993,
+      "load": 0.57,
+      "intensity": 0.85
     },
     {
       "id": "634649",
@@ -931,7 +983,9 @@
       "director": "Jon Watts",
       "imdb_id": "tt10872600",
       "imdb_rating": 8.1,
-      "imdb_votes": 1094164
+      "imdb_votes": 1094164,
+      "load": 0.59,
+      "intensity": 0.95
     },
     {
       "id": "1084242",
@@ -967,7 +1021,9 @@
       "director": "Jared Bush, Byron Howard",
       "imdb_id": "tt26443597",
       "imdb_rating": 7.3,
-      "imdb_votes": 162143
+      "imdb_votes": 162143,
+      "load": 0.0,
+      "intensity": 0.15
     },
     {
       "id": "1280115",
@@ -1000,7 +1056,9 @@
       "director": "McG",
       "imdb_id": "tt32213169",
       "imdb_rating": 6.4,
-      "imdb_votes": 6723
+      "imdb_votes": 6723,
+      "load": 0.51,
+      "intensity": 0.4
     },
     {
       "id": "772",
@@ -1034,7 +1092,9 @@
       "director": "Chris Columbus",
       "imdb_id": "tt0104431",
       "imdb_rating": 6.9,
-      "imdb_votes": 468063
+      "imdb_votes": 468063,
+      "load": 0.0,
+      "intensity": 0.05
     },
     {
       "id": "569094",
@@ -1070,7 +1130,9 @@
       "director": "Kemp Powers, Justin K. Thompson, Joaquim Dos Santos",
       "imdb_id": "tt9362722",
       "imdb_rating": 8.5,
-      "imdb_votes": 565955
+      "imdb_votes": 565955,
+      "load": 0.42,
+      "intensity": 0.85
     },
     {
       "id": "550",
@@ -1103,7 +1165,9 @@
       "director": "David Fincher",
       "imdb_id": "tt0137523",
       "imdb_rating": 8.8,
-      "imdb_votes": 2691239
+      "imdb_votes": 2691239,
+      "load": 0.86,
+      "intensity": 0.7
     },
     {
       "id": "335984",
@@ -1139,7 +1203,9 @@
       "director": "Denis Villeneuve",
       "imdb_id": "tt1856101",
       "imdb_rating": 8.0,
-      "imdb_votes": 780960
+      "imdb_votes": 780960,
+      "load": 0.9,
+      "intensity": 0.55
     },
     {
       "id": "1084244",
@@ -1174,7 +1240,9 @@
       "director": "Andrew Stanton",
       "imdb_id": "tt29355505",
       "imdb_rating": 7.3,
-      "imdb_votes": 112044
+      "imdb_votes": 112044,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "1384216",
@@ -1208,7 +1276,9 @@
       "director": "Ridley Scott",
       "imdb_id": "tt21285562",
       "imdb_rating": 6.2,
-      "imdb_votes": 44978
+      "imdb_votes": 44978,
+      "load": 0.8,
+      "intensity": 1.0
     },
     {
       "id": "1551025",
@@ -1241,7 +1311,9 @@
       "director": "Elizabeth Allen Rosenbaum",
       "imdb_id": "tt6611324",
       "imdb_rating": 6.1,
-      "imdb_votes": 16677
+      "imdb_votes": 16677,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "1726",
@@ -1275,7 +1347,9 @@
       "director": "Jon Favreau",
       "imdb_id": "tt0371746",
       "imdb_rating": 7.9,
-      "imdb_votes": 1262405
+      "imdb_votes": 1262405,
+      "load": 0.52,
+      "intensity": 0.95
     },
     {
       "id": "617126",
@@ -1309,7 +1383,9 @@
       "director": "Matt Shakman",
       "imdb_id": "tt10676052",
       "imdb_rating": 6.8,
-      "imdb_votes": 305248
+      "imdb_votes": 305248,
+      "load": 0.48,
+      "intensity": 0.95
     },
     {
       "id": "414906",
@@ -1343,7 +1419,9 @@
       "director": "Matt Reeves",
       "imdb_id": "tt1877830",
       "imdb_rating": 7.8,
-      "imdb_votes": 962361
+      "imdb_votes": 962361,
+      "load": 1.0,
+      "intensity": 1.0
     },
     {
       "id": "131631",
@@ -1378,7 +1456,9 @@
       "director": "Francis Lawrence",
       "imdb_id": "tt1951265",
       "imdb_rating": 6.6,
-      "imdb_votes": 567079
+      "imdb_votes": 567079,
+      "load": 0.81,
+      "intensity": 0.95
     },
     {
       "id": "496243",
@@ -1413,7 +1493,9 @@
       "director": "Bong Joon Ho",
       "imdb_id": "tt6751668",
       "imdb_rating": 8.5,
-      "imdb_votes": 1213573
+      "imdb_votes": 1213573,
+      "load": 0.59,
+      "intensity": 0.5
     },
     {
       "id": "1581",
@@ -1447,7 +1529,9 @@
       "director": "Nancy Meyers",
       "imdb_id": "tt0457939",
       "imdb_rating": 7.0,
-      "imdb_votes": 375911
+      "imdb_votes": 375911,
+      "load": 0.05,
+      "intensity": 0.0
     },
     {
       "id": "597",
@@ -1480,7 +1564,9 @@
       "director": "James Cameron",
       "imdb_id": "tt0120338",
       "imdb_rating": 8.0,
-      "imdb_votes": 1423064
+      "imdb_votes": 1423064,
+      "load": 0.64,
+      "intensity": 0.2
     },
     {
       "id": "101299",
@@ -1515,7 +1601,9 @@
       "director": "Francis Lawrence",
       "imdb_id": "tt1951264",
       "imdb_rating": 7.5,
-      "imdb_votes": 799224
+      "imdb_votes": 799224,
+      "load": 0.59,
+      "intensity": 0.95
     },
     {
       "id": "533535",
@@ -1549,7 +1637,9 @@
       "director": "Shawn Levy",
       "imdb_id": "tt6263850",
       "imdb_rating": 7.5,
-      "imdb_votes": 606787
+      "imdb_votes": 606787,
+      "load": 0.33,
+      "intensity": 0.65
     },
     {
       "id": "680",
@@ -1584,7 +1674,9 @@
       "director": "Quentin Tarantino",
       "imdb_id": "tt0110912",
       "imdb_rating": 8.8,
-      "imdb_votes": 2488347
+      "imdb_votes": 2488347,
+      "load": 0.71,
+      "intensity": 0.75
     },
     {
       "id": "986056",
@@ -1618,7 +1710,9 @@
       "director": "Jake Schreier",
       "imdb_id": "tt20969586",
       "imdb_rating": 7.1,
-      "imdb_votes": 318744
+      "imdb_votes": 318744,
+      "load": 0.52,
+      "intensity": 0.95
     },
     {
       "id": "695721",
@@ -1652,7 +1746,9 @@
       "director": "Francis Lawrence",
       "imdb_id": "tt10545296",
       "imdb_rating": 6.6,
-      "imdb_votes": 205029
+      "imdb_votes": 205029,
+      "load": 0.62,
+      "intensity": 0.95
     },
     {
       "id": "8871",
@@ -1686,7 +1782,9 @@
       "director": "Ron Howard",
       "imdb_id": "tt0170016",
       "imdb_rating": 6.4,
-      "imdb_votes": 340396
+      "imdb_votes": 340396,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "980431",
@@ -1721,7 +1819,9 @@
       "director": "Lauren Montgomery",
       "imdb_id": "tt18259538",
       "imdb_rating": 7.7,
-      "imdb_votes": 35225
+      "imdb_votes": 35225,
+      "load": 0.08,
+      "intensity": 0.75
     },
     {
       "id": "324857",
@@ -1756,7 +1856,9 @@
       "director": "Bob Persichetti, Peter Ramsey, Rodney Rothman",
       "imdb_id": "tt4633694",
       "imdb_rating": 8.4,
-      "imdb_votes": 827955
+      "imdb_votes": 827955,
+      "load": 0.34,
+      "intensity": 0.85
     },
     {
       "id": "562",
@@ -1789,7 +1891,9 @@
       "director": "John McTiernan",
       "imdb_id": "tt0095016",
       "imdb_rating": 8.2,
-      "imdb_votes": 1047900
+      "imdb_votes": 1047900,
+      "load": 0.64,
+      "intensity": 1.0
     },
     {
       "id": "11",
@@ -1824,7 +1928,9 @@
       "director": "George Lucas",
       "imdb_id": "tt0076759",
       "imdb_rating": 8.6,
-      "imdb_votes": 1601108
+      "imdb_votes": 1601108,
+      "load": 0.5,
+      "intensity": 0.95
     },
     {
       "id": "83533",
@@ -1858,7 +1964,9 @@
       "director": "James Cameron",
       "imdb_id": "tt1757678",
       "imdb_rating": 7.2,
-      "imdb_votes": 222394
+      "imdb_votes": 222394,
+      "load": 0.81,
+      "intensity": 0.7
     },
     {
       "id": "99861",
@@ -1893,7 +2001,9 @@
       "director": "Joss Whedon",
       "imdb_id": "tt2395427",
       "imdb_rating": 7.3,
-      "imdb_votes": 1034582
+      "imdb_votes": 1034582,
+      "load": 0.57,
+      "intensity": 0.95
     },
     {
       "id": "1083381",
@@ -1927,7 +2037,9 @@
       "director": "Kane Parsons",
       "imdb_id": "tt26657236",
       "imdb_rating": 6.7,
-      "imdb_votes": 262102
+      "imdb_votes": 262102,
+      "load": 0.92,
+      "intensity": 1.0
     },
     {
       "id": "360920",
@@ -1964,7 +2076,9 @@
       "director": "Yarrow Cheney, Scott Mosier",
       "imdb_id": "tt2709692",
       "imdb_rating": 6.4,
-      "imdb_votes": 118206
+      "imdb_votes": 118206,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "1570488",
@@ -1996,7 +2110,9 @@
       "director": "Cathryn Michon",
       "imdb_id": "tt38515310",
       "imdb_rating": 6.4,
-      "imdb_votes": 6136
+      "imdb_votes": 6136,
+      "load": 0.24,
+      "intensity": 0.2
     },
     {
       "id": "13",
@@ -2031,7 +2147,9 @@
       "director": "Robert Zemeckis",
       "imdb_id": "tt0109830",
       "imdb_rating": 8.8,
-      "imdb_votes": 2558716
+      "imdb_votes": 2558716,
+      "load": 0.17,
+      "intensity": 0.0
     },
     {
       "id": "1022789",
@@ -2067,7 +2185,9 @@
       "director": "Kelsey Mann",
       "imdb_id": "tt22022452",
       "imdb_rating": 7.5,
-      "imdb_votes": 264823
+      "imdb_votes": 264823,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "19995",
@@ -2101,7 +2221,9 @@
       "director": "James Cameron",
       "imdb_id": "tt0499549",
       "imdb_rating": 7.9,
-      "imdb_votes": 1523931
+      "imdb_votes": 1523931,
+      "load": 0.64,
+      "intensity": 0.95
     },
     {
       "id": "372058",
@@ -2137,7 +2259,9 @@
       "director": "Makoto Shinkai",
       "imdb_id": "tt5311514",
       "imdb_rating": 8.4,
-      "imdb_votes": 412196
+      "imdb_votes": 412196,
+      "load": 0.2,
+      "intensity": 0.1
     },
     {
       "id": "1458300",
@@ -2170,7 +2294,9 @@
       "director": "Peter Berg",
       "imdb_id": "tt36413910",
       "imdb_rating": 6.6,
-      "imdb_votes": 13441
+      "imdb_votes": 13441,
+      "load": 0.78,
+      "intensity": 0.7
     },
     {
       "id": "557",
@@ -2206,7 +2332,9 @@
       "director": "Sam Raimi",
       "imdb_id": "tt0145487",
       "imdb_rating": 7.5,
-      "imdb_votes": 1006780
+      "imdb_votes": 1006780,
+      "load": 0.55,
+      "intensity": 0.85
     },
     {
       "id": "674",
@@ -2240,7 +2368,9 @@
       "director": "Mike Newell",
       "imdb_id": "tt0330373",
       "imdb_rating": 7.7,
-      "imdb_votes": 773386
+      "imdb_votes": 773386,
+      "load": 0.47,
+      "intensity": 0.55
     },
     {
       "id": "121",
@@ -2277,7 +2407,9 @@
       "director": "Peter Jackson",
       "imdb_id": "tt0167261",
       "imdb_rating": 8.8,
-      "imdb_votes": 2001634
+      "imdb_votes": 2001634,
+      "load": 0.49,
+      "intensity": 0.85
     },
     {
       "id": "453395",
@@ -2311,7 +2443,9 @@
       "director": "Sam Raimi",
       "imdb_id": "tt9419884",
       "imdb_rating": 6.8,
-      "imdb_votes": 570613
+      "imdb_votes": 570613,
+      "load": 0.32,
+      "intensity": 0.85
     },
     {
       "id": "1480665",
@@ -2342,7 +2476,9 @@
       "director": "Jean-François Richet",
       "imdb_id": "tt37267166",
       "imdb_rating": 6.0,
-      "imdb_votes": 4979
+      "imdb_votes": 4979,
+      "load": 0.5,
+      "intensity": 0.4
     },
     {
       "id": "105",
@@ -2376,7 +2512,9 @@
       "director": "Robert Zemeckis",
       "imdb_id": "tt0088763",
       "imdb_rating": 8.5,
-      "imdb_votes": 1491264
+      "imdb_votes": 1491264,
+      "load": 0.29,
+      "intensity": 0.45
     },
     {
       "id": "424",
@@ -2411,7 +2549,9 @@
       "director": "Steven Spielberg",
       "imdb_id": "tt0108052",
       "imdb_rating": 9.0,
-      "imdb_votes": 1616635
+      "imdb_votes": 1616635,
+      "load": 1.0,
+      "intensity": 0.7
     },
     {
       "id": "269149",
@@ -2447,7 +2587,9 @@
       "director": "Byron Howard, Rich Moore",
       "imdb_id": "tt2948356",
       "imdb_rating": 8.0,
-      "imdb_votes": 655400
+      "imdb_votes": 655400,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "76341",
@@ -2483,7 +2625,9 @@
       "director": "George Miller",
       "imdb_id": "tt1392190",
       "imdb_rating": 8.1,
-      "imdb_votes": 1230006
+      "imdb_votes": 1230006,
+      "load": 0.5,
+      "intensity": 0.95
     },
     {
       "id": "240",
@@ -2518,7 +2662,9 @@
       "director": "Francis Ford Coppola",
       "imdb_id": "tt0071562",
       "imdb_rating": 9.0,
-      "imdb_votes": 1527224
+      "imdb_votes": 1527224,
+      "load": 1.0,
+      "intensity": 0.65
     },
     {
       "id": "1315772",
@@ -2554,7 +2700,9 @@
       "director": "Pierre Coffin",
       "imdb_id": "tt32890033",
       "imdb_rating": 6.3,
-      "imdb_votes": 39732
+      "imdb_votes": 39732,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "936075",
@@ -2587,7 +2735,9 @@
       "director": "Antoine Fuqua",
       "imdb_id": "tt11378946",
       "imdb_rating": 7.3,
-      "imdb_votes": 205124
+      "imdb_votes": 205124,
+      "load": 0.43,
+      "intensity": 0.25
     },
     {
       "id": "1275779",
@@ -2620,7 +2770,9 @@
       "director": "Steven Spielberg",
       "imdb_id": "tt15047880",
       "imdb_rating": 6.3,
-      "imdb_votes": 191341
+      "imdb_votes": 191341,
+      "load": 0.94,
+      "intensity": 0.85
     },
     {
       "id": "760104",
@@ -2653,7 +2805,9 @@
       "director": "Ti West",
       "imdb_id": "tt13560574",
       "imdb_rating": 6.5,
-      "imdb_votes": 233463
+      "imdb_votes": 233463,
+      "load": 0.4,
+      "intensity": 0.8
     },
     {
       "id": "106646",
@@ -2687,7 +2841,9 @@
       "director": "Martin Scorsese",
       "imdb_id": "tt0993846",
       "imdb_rating": 8.2,
-      "imdb_votes": 1843519
+      "imdb_votes": 1843519,
+      "load": 0.7,
+      "intensity": 0.45
     },
     {
       "id": "109445",
@@ -2722,7 +2878,9 @@
       "director": "Chris Buck, Jennifer Lee",
       "imdb_id": "tt2294629",
       "imdb_rating": 7.4,
-      "imdb_votes": 725861
+      "imdb_votes": 725861,
+      "load": 0.0,
+      "intensity": 0.2
     },
     {
       "id": "1226863",
@@ -2758,7 +2916,9 @@
       "director": "Aaron Horvath, Michael Jelenic",
       "imdb_id": "tt28650488",
       "imdb_rating": 6.2,
-      "imdb_votes": 81873
+      "imdb_votes": 81873,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "346698",
@@ -2792,7 +2952,9 @@
       "director": "Greta Gerwig",
       "imdb_id": "tt1517268",
       "imdb_rating": 6.8,
-      "imdb_votes": 712791
+      "imdb_votes": 712791,
+      "load": 0.08,
+      "intensity": 0.35
     },
     {
       "id": "566525",
@@ -2826,7 +2988,9 @@
       "director": "Destin Daniel Cretton",
       "imdb_id": "tt9376612",
       "imdb_rating": 7.3,
-      "imdb_votes": 512228
+      "imdb_votes": 512228,
+      "load": 0.34,
+      "intensity": 0.85
     },
     {
       "id": "315635",
@@ -2865,7 +3029,9 @@
       "director": "Jon Watts",
       "imdb_id": "tt2250912",
       "imdb_rating": 7.4,
-      "imdb_votes": 850635
+      "imdb_votes": 850635,
+      "load": 0.54,
+      "intensity": 0.95
     },
     {
       "id": "1483525",
@@ -2897,7 +3063,9 @@
       "director": "Lee Chang-dong",
       "imdb_id": "tt37803364",
       "imdb_rating": 7.5,
-      "imdb_votes": 7974
+      "imdb_votes": 7974,
+      "load": 0.71,
+      "intensity": 0.4
     },
     {
       "id": "1218925",
@@ -2934,7 +3102,9 @@
       "director": "Tatsuya Yoshihara",
       "imdb_id": "tt30472557",
       "imdb_rating": 8.3,
-      "imdb_votes": 74850
+      "imdb_votes": 74850,
+      "load": 0.0,
+      "intensity": 0.45
     },
     {
       "id": "1184918",
@@ -2970,7 +3140,9 @@
       "director": "Chris Sanders",
       "imdb_id": "tt29623480",
       "imdb_rating": 8.1,
-      "imdb_votes": 244524
+      "imdb_votes": 244524,
+      "load": 0.09,
+      "intensity": 0.3
     },
     {
       "id": "271110",
@@ -3004,7 +3176,9 @@
       "director": "Joe Russo, Anthony Russo",
       "imdb_id": "tt3498820",
       "imdb_rating": 7.8,
-      "imdb_votes": 960669
+      "imdb_votes": 960669,
+      "load": 0.59,
+      "intensity": 0.95
     },
     {
       "id": "673",
@@ -3037,7 +3211,9 @@
       "director": "Alfonso Cuarón",
       "imdb_id": "tt0304141",
       "imdb_rating": 8.0,
-      "imdb_votes": 787950
+      "imdb_votes": 787950,
+      "load": 0.37,
+      "intensity": 0.45
     },
     {
       "id": "4935",
@@ -3071,7 +3247,9 @@
       "director": "Hayao Miyazaki",
       "imdb_id": "tt0347149",
       "imdb_rating": 8.2,
-      "imdb_votes": 527359
+      "imdb_votes": 527359,
+      "load": 0.2,
+      "intensity": 0.45
     },
     {
       "id": "8587",
@@ -3105,7 +3283,9 @@
       "director": "Roger Allers, Rob Minkoff",
       "imdb_id": "tt0110357",
       "imdb_rating": 8.5,
-      "imdb_votes": 1288431
+      "imdb_votes": 1288431,
+      "load": 0.05,
+      "intensity": 0.05
     },
     {
       "id": "329865",
@@ -3141,7 +3321,9 @@
       "director": "Denis Villeneuve",
       "imdb_id": "tt2543164",
       "imdb_rating": 7.9,
-      "imdb_votes": 889840
+      "imdb_votes": 889840,
+      "load": 1.0,
+      "intensity": 0.75
     },
     {
       "id": "1311031",
@@ -3179,7 +3361,9 @@
       "director": "Haruo Sotozaki",
       "imdb_id": "tt32820897",
       "imdb_rating": 8.3,
-      "imdb_votes": 92170
+      "imdb_votes": 92170,
+      "load": 0.27,
+      "intensity": 0.55
     },
     {
       "id": "808",
@@ -3216,7 +3400,9 @@
       "director": "Andrew Adamson, Vicky Jenson",
       "imdb_id": "tt0126029",
       "imdb_rating": 7.9,
-      "imdb_votes": 828393
+      "imdb_votes": 828393,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "1228710",
@@ -3250,7 +3436,9 @@
       "director": "Jon Favreau",
       "imdb_id": "tt30825738",
       "imdb_rating": 6.7,
-      "imdb_votes": 129566
+      "imdb_votes": 129566,
+      "load": 0.54,
+      "intensity": 0.95
     },
     {
       "id": "5255",
@@ -3287,7 +3475,9 @@
       "director": "Robert Zemeckis",
       "imdb_id": "tt0338348",
       "imdb_rating": 6.6,
-      "imdb_votes": 277434
+      "imdb_votes": 277434,
+      "load": 0.0,
+      "intensity": 0.2
     },
     {
       "id": "313369",
@@ -3321,7 +3511,9 @@
       "director": "Damien Chazelle",
       "imdb_id": "tt3783958",
       "imdb_rating": 8.0,
-      "imdb_votes": 787000
+      "imdb_votes": 787000,
+      "load": 0.18,
+      "intensity": 0.0
     },
     {
       "id": "675",
@@ -3354,7 +3546,9 @@
       "director": "David Yates",
       "imdb_id": "tt0373889",
       "imdb_rating": 7.5,
-      "imdb_votes": 719269
+      "imdb_votes": 719269,
+      "load": 0.41,
+      "intensity": 0.55
     },
     {
       "id": "1368166",
@@ -3387,7 +3581,9 @@
       "director": "Paul Feig",
       "imdb_id": "tt27543632",
       "imdb_rating": 6.7,
-      "imdb_votes": 218503
+      "imdb_votes": 218503,
+      "load": 0.99,
+      "intensity": 0.9
     },
     {
       "id": "475557",
@@ -3422,7 +3618,9 @@
       "director": "Todd Phillips",
       "imdb_id": "tt7286456",
       "imdb_rating": 8.3,
-      "imdb_votes": 1741177
+      "imdb_votes": 1741177,
+      "load": 1.0,
+      "intensity": 0.95
     },
     {
       "id": "128",
@@ -3456,7 +3654,9 @@
       "director": "Hayao Miyazaki",
       "imdb_id": "tt0119698",
       "imdb_rating": 8.3,
-      "imdb_votes": 495873
+      "imdb_votes": 495873,
+      "load": 0.2,
+      "intensity": 0.35
     },
     {
       "id": "361743",
@@ -3490,7 +3690,9 @@
       "director": "Joseph Kosinski",
       "imdb_id": "tt1745960",
       "imdb_rating": 8.2,
-      "imdb_votes": 916220
+      "imdb_votes": 916220,
+      "load": 0.54,
+      "intensity": 0.7
     },
     {
       "id": "672",
@@ -3523,7 +3725,9 @@
       "director": "Chris Columbus",
       "imdb_id": "tt0295297",
       "imdb_rating": 7.5,
-      "imdb_votes": 786730
+      "imdb_votes": 786730,
+      "load": 0.49,
+      "intensity": 0.55
     },
     {
       "id": "198663",
@@ -3558,7 +3762,9 @@
       "director": "Wes Ball",
       "imdb_id": "tt1790864",
       "imdb_rating": 6.8,
-      "imdb_votes": 577952
+      "imdb_votes": 577952,
+      "load": 1.0,
+      "intensity": 1.0
     },
     {
       "id": "1327819",
@@ -3594,7 +3800,9 @@
       "director": "Daniel Chong",
       "imdb_id": "tt26443616",
       "imdb_rating": 7.2,
-      "imdb_votes": 92696
+      "imdb_votes": 92696,
+      "load": 0.0,
+      "intensity": 0.1
     },
     {
       "id": "950028",
@@ -3628,7 +3836,9 @@
       "director": "Olivia Wilde",
       "imdb_id": "tt14173636",
       "imdb_rating": 7.4,
-      "imdb_votes": 115974
+      "imdb_votes": 115974,
+      "load": 0.11,
+      "intensity": 0.0
     },
     {
       "id": "1061474",
@@ -3662,7 +3872,9 @@
       "director": "James Gunn",
       "imdb_id": "tt5950044",
       "imdb_rating": 7.0,
-      "imdb_votes": 457707
+      "imdb_votes": 457707,
+      "load": 0.53,
+      "intensity": 0.95
     },
     {
       "id": "76600",
@@ -3697,7 +3909,9 @@
       "director": "James Cameron",
       "imdb_id": "tt1630029",
       "imdb_rating": 7.5,
-      "imdb_votes": 654053
+      "imdb_votes": 654053,
+      "load": 0.74,
+      "intensity": 0.95
     },
     {
       "id": "101",
@@ -3733,7 +3947,9 @@
       "director": "Luc Besson",
       "imdb_id": "tt0110413",
       "imdb_rating": 8.5,
-      "imdb_votes": 1375990
+      "imdb_votes": 1375990,
+      "load": 0.67,
+      "intensity": 0.95
     },
     {
       "id": "70160",
@@ -3769,7 +3985,9 @@
       "director": "Gary Ross",
       "imdb_id": "tt1392170",
       "imdb_rating": 7.2,
-      "imdb_votes": 1115278
+      "imdb_votes": 1115278,
+      "load": 0.82,
+      "intensity": 1.0
     },
     {
       "id": "429617",
@@ -3807,7 +4025,9 @@
       "director": "Jon Watts",
       "imdb_id": "tt6320628",
       "imdb_rating": 7.3,
-      "imdb_votes": 688377
+      "imdb_votes": 688377,
+      "load": 0.53,
+      "intensity": 0.95
     },
     {
       "id": "575265",
@@ -3841,7 +4061,9 @@
       "director": "Christopher McQuarrie",
       "imdb_id": "tt9603208",
       "imdb_rating": 7.1,
-      "imdb_votes": 245782
+      "imdb_votes": 245782,
+      "load": 0.72,
+      "intensity": 1.0
     },
     {
       "id": "389",
@@ -3873,7 +4095,9 @@
       "director": "Sidney Lumet",
       "imdb_id": "tt0050083",
       "imdb_rating": 9.0,
-      "imdb_votes": 1015249
+      "imdb_votes": 1015249,
+      "load": 0.47,
+      "intensity": 0.4
     },
     {
       "id": "502356",
@@ -3909,7 +4133,9 @@
       "director": "Aaron Horvath, Michael Jelenic",
       "imdb_id": "tt6718170",
       "imdb_rating": 7.0,
-      "imdb_votes": 305435
+      "imdb_votes": 305435,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "911430",
@@ -3943,7 +4169,9 @@
       "director": "Joseph Kosinski",
       "imdb_id": "tt16311594",
       "imdb_rating": 7.6,
-      "imdb_votes": 405907
+      "imdb_votes": 405907,
+      "load": 0.62,
+      "intensity": 0.7
     },
     {
       "id": "10681",
@@ -3977,7 +4205,9 @@
       "director": "Andrew Stanton",
       "imdb_id": "tt0910970",
       "imdb_rating": 8.4,
-      "imdb_votes": 1352937
+      "imdb_votes": 1352937,
+      "load": 0.13,
+      "intensity": 0.2
     },
     {
       "id": "899112",
@@ -4010,7 +4240,9 @@
       "director": "Tommy Wirkola",
       "imdb_id": "tt12003946",
       "imdb_rating": 6.7,
-      "imdb_votes": 126350
+      "imdb_votes": 126350,
+      "load": 0.07,
+      "intensity": 0.5
     },
     {
       "id": "857",
@@ -4044,7 +4276,9 @@
       "director": "Steven Spielberg",
       "imdb_id": "tt0120815",
       "imdb_rating": 8.6,
-      "imdb_votes": 1676449
+      "imdb_votes": 1676449,
+      "load": 1.0,
+      "intensity": 0.7
     },
     {
       "id": "862",
@@ -4080,7 +4314,9 @@
       "director": "John Lasseter",
       "imdb_id": "tt0114709",
       "imdb_rating": 8.3,
-      "imdb_votes": 1209852
+      "imdb_votes": 1209852,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "1519780",
@@ -4114,7 +4350,9 @@
       "director": "Matt Danner, Gino Nichele",
       "imdb_id": "tt48503221",
       "imdb_rating": 5.2,
-      "imdb_votes": 322
+      "imdb_votes": 322,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "150540",
@@ -4150,7 +4388,9 @@
       "director": "Pete Docter",
       "imdb_id": "tt2096673",
       "imdb_rating": 8.1,
-      "imdb_votes": 941398
+      "imdb_votes": 941398,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "845781",
@@ -4185,7 +4425,9 @@
       "director": "Jake Kasdan",
       "imdb_id": "tt14948432",
       "imdb_rating": 6.2,
-      "imdb_votes": 164707
+      "imdb_votes": 164707,
+      "load": 0.06,
+      "intensity": 0.65
     },
     {
       "id": "218",
@@ -4219,7 +4461,9 @@
       "director": "James Cameron",
       "imdb_id": "tt0088247",
       "imdb_rating": 8.1,
-      "imdb_votes": 1027438
+      "imdb_votes": 1027438,
+      "load": 0.76,
+      "intensity": 1.0
     },
     {
       "id": "354912",
@@ -4255,7 +4499,9 @@
       "director": "Lee Unkrich",
       "imdb_id": "tt2380307",
       "imdb_rating": 8.4,
-      "imdb_votes": 737987
+      "imdb_votes": 737987,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "385687",
@@ -4289,7 +4535,9 @@
       "director": "Louis Leterrier",
       "imdb_id": "tt5433140",
       "imdb_rating": 5.7,
-      "imdb_votes": 152267
+      "imdb_votes": 152267,
+      "load": 0.87,
+      "intensity": 1.0
     },
     {
       "id": "49051",
@@ -4323,7 +4571,9 @@
       "director": "Peter Jackson",
       "imdb_id": "tt0903624",
       "imdb_rating": 7.8,
-      "imdb_votes": 943536
+      "imdb_votes": 943536,
+      "load": 0.46,
+      "intensity": 0.85
     },
     {
       "id": "4348",
@@ -4356,7 +4606,9 @@
       "director": "Joe Wright",
       "imdb_id": "tt0414387",
       "imdb_rating": 7.8,
-      "imdb_votes": 387835
+      "imdb_votes": 387835,
+      "load": 0.43,
+      "intensity": 0.2
     },
     {
       "id": "505642",
@@ -4391,7 +4643,9 @@
       "director": "Ryan Coogler",
       "imdb_id": "tt9114286",
       "imdb_rating": 6.6,
-      "imdb_votes": 409430
+      "imdb_votes": 409430,
+      "load": 0.64,
+      "intensity": 0.95
     },
     {
       "id": "12",
@@ -4425,7 +4679,9 @@
       "director": "Andrew Stanton",
       "imdb_id": "tt0266543",
       "imdb_rating": 8.2,
-      "imdb_votes": 1234096
+      "imdb_votes": 1234096,
+      "load": 0.0,
+      "intensity": 0.15
     },
     {
       "id": "447365",
@@ -4460,7 +4716,9 @@
       "director": "James Gunn",
       "imdb_id": "tt6791350",
       "imdb_rating": 7.9,
-      "imdb_votes": 496983
+      "imdb_votes": 496983,
+      "load": 0.6,
+      "intensity": 0.95
     },
     {
       "id": "78",
@@ -4494,7 +4752,9 @@
       "director": "Ridley Scott",
       "imdb_id": "tt0083658",
       "imdb_rating": 8.1,
-      "imdb_votes": 900815
+      "imdb_votes": 900815,
+      "load": 0.99,
+      "intensity": 0.85
     },
     {
       "id": "284054",
@@ -4527,7 +4787,9 @@
       "director": "Ryan Coogler",
       "imdb_id": "tt1825683",
       "imdb_rating": 7.3,
-      "imdb_votes": 935547
+      "imdb_votes": 935547,
+      "load": 0.55,
+      "intensity": 0.95
     },
     {
       "id": "280",
@@ -4561,7 +4823,9 @@
       "director": "James Cameron",
       "imdb_id": "tt0103064",
       "imdb_rating": 8.6,
-      "imdb_votes": 1313619
+      "imdb_votes": 1313619,
+      "load": 0.86,
+      "intensity": 1.0
     },
     {
       "id": "1124",
@@ -4595,7 +4859,9 @@
       "director": "Christopher Nolan",
       "imdb_id": "tt0482571",
       "imdb_rating": 8.5,
-      "imdb_votes": 1646743
+      "imdb_votes": 1646743,
+      "load": 1.0,
+      "intensity": 0.75
     },
     {
       "id": "489",
@@ -4629,7 +4895,9 @@
       "director": "Gus Van Sant",
       "imdb_id": "tt0119217",
       "imdb_rating": 8.4,
-      "imdb_votes": 1257633
+      "imdb_votes": 1257633,
+      "load": 0.57,
+      "intensity": 0.4
     },
     {
       "id": "1233413",
@@ -4663,7 +4931,9 @@
       "director": "Ryan Coogler",
       "imdb_id": "tt31193180",
       "imdb_rating": 7.5,
-      "imdb_votes": 548770
+      "imdb_votes": 548770,
+      "load": 0.71,
+      "intensity": 1.0
     },
     {
       "id": "585",
@@ -4698,7 +4968,9 @@
       "director": "Pete Docter",
       "imdb_id": "tt0198781",
       "imdb_rating": 8.1,
-      "imdb_votes": 1100360
+      "imdb_votes": 1100360,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "286217",
@@ -4732,7 +5004,9 @@
       "director": "Ridley Scott",
       "imdb_id": "tt3659388",
       "imdb_rating": 8.0,
-      "imdb_votes": 1038936
+      "imdb_votes": 1038936,
+      "load": 0.77,
+      "intensity": 0.65
     },
     {
       "id": "16869",
@@ -4768,7 +5042,9 @@
       "director": "Quentin Tarantino",
       "imdb_id": "tt0361748",
       "imdb_rating": 8.4,
-      "imdb_votes": 1834871
+      "imdb_votes": 1834871,
+      "load": 1.0,
+      "intensity": 1.0
     },
     {
       "id": "1081003",
@@ -4802,7 +5078,9 @@
       "director": "Craig Gillespie",
       "imdb_id": "tt8814476",
       "imdb_rating": 5.8,
-      "imdb_votes": 126127
+      "imdb_votes": 126127,
+      "load": 0.46,
+      "intensity": 0.95
     },
     {
       "id": "1010581",
@@ -4836,7 +5114,9 @@
       "director": "Domingo González",
       "imdb_id": "tt21909764",
       "imdb_rating": 6.1,
-      "imdb_votes": 47897
+      "imdb_votes": 47897,
+      "load": 0.64,
+      "intensity": 0.5
     },
     {
       "id": "98",
@@ -4870,7 +5150,9 @@
       "director": "Ridley Scott",
       "imdb_id": "tt0172495",
       "imdb_rating": 8.5,
-      "imdb_votes": 1898880
+      "imdb_votes": 1898880,
+      "load": 0.57,
+      "intensity": 0.8
     },
     {
       "id": "122917",
@@ -4904,7 +5186,9 @@
       "director": "Peter Jackson",
       "imdb_id": "tt2310332",
       "imdb_rating": 7.4,
-      "imdb_votes": 630723
+      "imdb_votes": 630723,
+      "load": 0.38,
+      "intensity": 0.85
     },
     {
       "id": "12445",
@@ -4937,7 +5221,9 @@
       "director": "David Yates",
       "imdb_id": "tt1201607",
       "imdb_rating": 8.1,
-      "imdb_votes": 1072960
+      "imdb_votes": 1072960,
+      "load": 0.38,
+      "intensity": 0.55
     },
     {
       "id": "12444",
@@ -4970,7 +5256,9 @@
       "director": "David Yates",
       "imdb_id": "tt0926084",
       "imdb_rating": 7.7,
-      "imdb_votes": 682265
+      "imdb_votes": 682265,
+      "load": 0.39,
+      "intensity": 0.45
     },
     {
       "id": "49026",
@@ -5005,7 +5293,9 @@
       "director": "Christopher Nolan",
       "imdb_id": "tt1345836",
       "imdb_rating": 8.4,
-      "imdb_votes": 2042855
+      "imdb_votes": 2042855,
+      "load": 0.95,
+      "intensity": 1.0
     },
     {
       "id": "131634",
@@ -5039,7 +5329,9 @@
       "director": "Francis Lawrence",
       "imdb_id": "tt1951266",
       "imdb_rating": 6.6,
-      "imdb_votes": 433898
+      "imdb_votes": 433898,
+      "load": 0.56,
+      "intensity": 0.95
     },
     {
       "id": "181808",
@@ -5073,7 +5365,9 @@
       "director": "Rian Johnson",
       "imdb_id": "tt2527336",
       "imdb_rating": 6.8,
-      "imdb_votes": 731796
+      "imdb_votes": 731796,
+      "load": 0.61,
+      "intensity": 0.95
     },
     {
       "id": "68718",
@@ -5108,7 +5402,9 @@
       "director": "Quentin Tarantino",
       "imdb_id": "tt1853728",
       "imdb_rating": 8.5,
-      "imdb_votes": 1931012
+      "imdb_votes": 1931012,
+      "load": 0.65,
+      "intensity": 0.3
     },
     {
       "id": "14160",
@@ -5144,7 +5440,9 @@
       "director": "Pete Docter",
       "imdb_id": "tt1049413",
       "imdb_rating": 8.3,
-      "imdb_votes": 1266176
+      "imdb_votes": 1266176,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "1616675",
@@ -5174,7 +5472,9 @@
       "director": "Ravi Bharwani",
       "imdb_id": "tt39370903",
       "imdb_rating": 5.1,
-      "imdb_votes": 266
+      "imdb_votes": 266,
+      "load": 0.83,
+      "intensity": 0.7
     },
     {
       "id": "497698",
@@ -5208,7 +5508,9 @@
       "director": "Cate Shortland",
       "imdb_id": "tt3480822",
       "imdb_rating": 6.6,
-      "imdb_votes": 496907
+      "imdb_votes": 496907,
+      "load": 0.55,
+      "intensity": 0.95
     },
     {
       "id": "1007757",
@@ -5243,7 +5545,9 @@
       "director": "Nathan Greno",
       "imdb_id": "tt29552248",
       "imdb_rating": 7.2,
-      "imdb_votes": 27076
+      "imdb_votes": 27076,
+      "load": 0.0,
+      "intensity": 0.2
     },
     {
       "id": "10191",
@@ -5280,7 +5584,9 @@
       "director": "Chris Sanders, Dean DeBlois",
       "imdb_id": "tt0892769",
       "imdb_rating": 8.1,
-      "imdb_votes": 916526
+      "imdb_votes": 916526,
+      "load": 0.0,
+      "intensity": 0.1
     },
     {
       "id": "767",
@@ -5313,7 +5619,9 @@
       "director": "David Yates",
       "imdb_id": "tt0417741",
       "imdb_rating": 7.6,
-      "imdb_votes": 678156
+      "imdb_votes": 678156,
+      "load": 0.46,
+      "intensity": 0.55
     },
     {
       "id": "228150",
@@ -5347,7 +5655,9 @@
       "director": "David Ayer",
       "imdb_id": "tt2713180",
       "imdb_rating": 7.6,
-      "imdb_votes": 624829
+      "imdb_votes": 624829,
+      "load": 0.75,
+      "intensity": 1.0
     },
     {
       "id": "93456",
@@ -5382,7 +5692,9 @@
       "director": "Pierre Coffin, Chris Renaud",
       "imdb_id": "tt1690953",
       "imdb_rating": 7.3,
-      "imdb_votes": 468326
+      "imdb_votes": 468326,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "545611",
@@ -5417,7 +5729,9 @@
       "director": "Daniel Scheinert, Daniel Kwan",
       "imdb_id": "tt6710474",
       "imdb_rating": 7.7,
-      "imdb_votes": 668354
+      "imdb_votes": 668354,
+      "load": 0.77,
+      "intensity": 0.95
     },
     {
       "id": "350",
@@ -5451,7 +5765,9 @@
       "director": "David Frankel",
       "imdb_id": "tt0458352",
       "imdb_rating": 7.0,
-      "imdb_votes": 578992
+      "imdb_votes": 578992,
+      "load": 0.26,
+      "intensity": 0.2
     },
     {
       "id": "272",
@@ -5486,7 +5802,9 @@
       "director": "Christopher Nolan",
       "imdb_id": "tt0372784",
       "imdb_rating": 8.2,
-      "imdb_votes": 1758511
+      "imdb_votes": 1758511,
+      "load": 0.77,
+      "intensity": 0.95
     },
     {
       "id": "1507696",
@@ -5520,7 +5838,9 @@
       "director": "Carles Torrens",
       "imdb_id": "tt37522541",
       "imdb_rating": 5.1,
-      "imdb_votes": 6462
+      "imdb_votes": 6462,
+      "load": 0.57,
+      "intensity": 1.0
     },
     {
       "id": "177572",
@@ -5556,7 +5876,9 @@
       "director": "Chris Williams, Don Hall",
       "imdb_id": "tt2245084",
       "imdb_rating": 7.8,
-      "imdb_votes": 566211
+      "imdb_votes": 566211,
+      "load": 0.0,
+      "intensity": 0.15
     },
     {
       "id": "429",
@@ -5588,7 +5910,9 @@
       "director": "Sergio Leone",
       "imdb_id": "tt0060196",
       "imdb_rating": 8.8,
-      "imdb_votes": 908634
+      "imdb_votes": 908634,
+      "load": 0.54,
+      "intensity": 0.4
     },
     {
       "id": "1054867",
@@ -5622,7 +5946,9 @@
       "director": "Paul Thomas Anderson",
       "imdb_id": "tt30144839",
       "imdb_rating": 7.6,
-      "imdb_votes": 462665
+      "imdb_votes": 462665,
+      "load": 0.74,
+      "intensity": 0.75
     },
     {
       "id": "822119",
@@ -5656,7 +5982,9 @@
       "director": "Julius Onah",
       "imdb_id": "tt14513804",
       "imdb_rating": 5.6,
-      "imdb_votes": 201054
+      "imdb_votes": 201054,
+      "load": 0.8,
+      "intensity": 1.0
     },
     {
       "id": "345",
@@ -5690,7 +6018,9 @@
       "director": "Stanley Kubrick",
       "imdb_id": "tt0120663",
       "imdb_rating": 7.5,
-      "imdb_votes": 447562
+      "imdb_votes": 447562,
+      "load": 1.0,
+      "intensity": 0.9
     },
     {
       "id": "260514",
@@ -5727,7 +6057,9 @@
       "director": "Brian Fee",
       "imdb_id": "tt3606752",
       "imdb_rating": 6.7,
-      "imdb_votes": 160475
+      "imdb_votes": 160475,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "22",
@@ -5761,7 +6093,9 @@
       "director": "Gore Verbinski",
       "imdb_id": "tt0325980",
       "imdb_rating": 8.1,
-      "imdb_votes": 1356592
+      "imdb_votes": 1356592,
+      "load": 0.38,
+      "intensity": 0.85
     },
     {
       "id": "1130948",
@@ -5795,7 +6129,9 @@
       "director": "Karim Aïnouz",
       "imdb_id": "tt27844906",
       "imdb_rating": 5.1,
-      "imdb_votes": 3456
+      "imdb_votes": 3456,
+      "load": 0.47,
+      "intensity": 0.5
     },
     {
       "id": "10138",
@@ -5829,7 +6165,9 @@
       "director": "Jon Favreau",
       "imdb_id": "tt1228705",
       "imdb_rating": 6.9,
-      "imdb_votes": 967258
+      "imdb_votes": 967258,
+      "load": 0.51,
+      "intensity": 0.95
     },
     {
       "id": "283995",
@@ -5863,7 +6201,9 @@
       "director": "James Gunn",
       "imdb_id": "tt3896198",
       "imdb_rating": 7.6,
-      "imdb_votes": 856110
+      "imdb_votes": 856110,
+      "load": 0.56,
+      "intensity": 0.95
     },
     {
       "id": "411",
@@ -5898,7 +6238,9 @@
       "director": "Andrew Adamson",
       "imdb_id": "tt0363771",
       "imdb_rating": 6.9,
-      "imdb_votes": 466215
+      "imdb_votes": 466215,
+      "load": 0.18,
+      "intensity": 0.3
     },
     {
       "id": "940721",
@@ -5932,7 +6274,9 @@
       "director": "Takashi Yamazaki",
       "imdb_id": "tt23289160",
       "imdb_rating": 7.6,
-      "imdb_votes": 244687
+      "imdb_votes": 244687,
+      "load": 0.62,
+      "intensity": 1.0
     },
     {
       "id": "466420",
@@ -5967,7 +6311,9 @@
       "director": "Martin Scorsese",
       "imdb_id": "tt5537002",
       "imdb_rating": 7.5,
-      "imdb_votes": 317777
+      "imdb_votes": 317777,
+      "load": 1.0,
+      "intensity": 0.65
     },
     {
       "id": "1301421",
@@ -6001,7 +6347,9 @@
       "director": "Kyle Balda",
       "imdb_id": "tt32565993",
       "imdb_rating": 7.3,
-      "imdb_votes": 130938
+      "imdb_votes": 130938,
+      "load": 0.16,
+      "intensity": 0.15
     },
     {
       "id": "37165",
@@ -6034,7 +6382,9 @@
       "director": "Peter Weir",
       "imdb_id": "tt0120382",
       "imdb_rating": 8.2,
-      "imdb_votes": 1423590
+      "imdb_votes": 1423590,
+      "load": 0.24,
+      "intensity": 0.2
     },
     {
       "id": "1101412",
@@ -6066,7 +6416,9 @@
       "director": "Michael Spierig, Peter Spierig",
       "imdb_id": "tt31192372",
       "imdb_rating": 5.2,
-      "imdb_votes": 18279
+      "imdb_votes": 18279,
+      "load": 0.58,
+      "intensity": 0.7
     },
     {
       "id": "402431",
@@ -6100,7 +6452,9 @@
       "director": "Jon M. Chu",
       "imdb_id": "tt1262426",
       "imdb_rating": 7.3,
-      "imdb_votes": 261190
+      "imdb_votes": 261190,
+      "load": 0.54,
+      "intensity": 0.25
     },
     {
       "id": "1930",
@@ -6138,7 +6492,9 @@
       "director": "Marc Webb",
       "imdb_id": "tt0948470",
       "imdb_rating": 7.0,
-      "imdb_votes": 795471
+      "imdb_votes": 795471,
+      "load": 0.55,
+      "intensity": 0.95
     },
     {
       "id": "284053",
@@ -6173,7 +6529,9 @@
       "director": "Taika Waititi",
       "imdb_id": "tt3501632",
       "imdb_rating": 7.9,
-      "imdb_votes": 923770
+      "imdb_votes": 923770,
+      "load": 0.29,
+      "intensity": 0.75
     },
     {
       "id": "1294189",
@@ -6202,7 +6560,9 @@
       "director": "Mark Vanselow",
       "imdb_id": "tt13611778",
       "imdb_rating": 5.0,
-      "imdb_votes": 7178
+      "imdb_votes": 7178,
+      "load": 0.53,
+      "intensity": 1.0
     },
     {
       "id": "803796",
@@ -6237,7 +6597,9 @@
       "director": "Chris Appelhans, Maggie Kang",
       "imdb_id": "tt14205554",
       "imdb_rating": 7.4,
-      "imdb_votes": 147302
+      "imdb_votes": 147302,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "11324",
@@ -6273,7 +6635,9 @@
       "director": "Martin Scorsese",
       "imdb_id": "tt1130884",
       "imdb_rating": 8.2,
-      "imdb_votes": 1703262
+      "imdb_votes": 1703262,
+      "load": 1.0,
+      "intensity": 0.9
     },
     {
       "id": "370172",
@@ -6307,7 +6671,9 @@
       "director": "Cary Joji Fukunaga",
       "imdb_id": "tt2382320",
       "imdb_rating": 7.3,
-      "imdb_votes": 500123
+      "imdb_votes": 500123,
+      "load": 0.69,
+      "intensity": 1.0
     },
     {
       "id": "6977",
@@ -6342,7 +6708,9 @@
       "director": "Joel Coen, Ethan Coen",
       "imdb_id": "tt0477348",
       "imdb_rating": 8.2,
-      "imdb_votes": 1225985
+      "imdb_votes": 1225985,
+      "load": 0.86,
+      "intensity": 0.95
     },
     {
       "id": "466272",
@@ -6379,7 +6747,9 @@
       "director": "Quentin Tarantino",
       "imdb_id": "tt7131622",
       "imdb_rating": 7.6,
-      "imdb_votes": 990611
+      "imdb_votes": 990611,
+      "load": 0.69,
+      "intensity": 0.5
     },
     {
       "id": "8392",
@@ -6413,7 +6783,9 @@
       "director": "Hayao Miyazaki",
       "imdb_id": "tt0096283",
       "imdb_rating": 8.1,
-      "imdb_votes": 444771
+      "imdb_votes": 444771,
+      "load": 0.0,
+      "intensity": 0.1
     },
     {
       "id": "823464",
@@ -6447,7 +6819,9 @@
       "director": "Adam Wingard",
       "imdb_id": "tt14539740",
       "imdb_rating": 6.0,
-      "imdb_votes": 141705
+      "imdb_votes": 141705,
+      "load": 0.48,
+      "intensity": 0.95
     },
     {
       "id": "1560520",
@@ -6479,7 +6853,9 @@
       "director": "Jeff Wamester",
       "imdb_id": "tt32333324",
       "imdb_rating": 7.8,
-      "imdb_votes": 11220
+      "imdb_votes": 11220,
+      "load": 0.16,
+      "intensity": 0.7
     },
     {
       "id": "127585",
@@ -6513,7 +6889,9 @@
       "director": "Bryan Singer",
       "imdb_id": "tt1877832",
       "imdb_rating": 7.9,
-      "imdb_votes": 804311
+      "imdb_votes": 804311,
+      "load": 0.54,
+      "intensity": 0.95
     },
     {
       "id": "335797",
@@ -6549,7 +6927,9 @@
       "director": "Garth Jennings",
       "imdb_id": "tt3470600",
       "imdb_rating": 7.1,
-      "imdb_votes": 219376
+      "imdb_votes": 219376,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "284052",
@@ -6583,7 +6963,9 @@
       "director": "Scott Derrickson",
       "imdb_id": "tt1211837",
       "imdb_rating": 7.5,
-      "imdb_votes": 907388
+      "imdb_votes": 907388,
+      "load": 0.28,
+      "intensity": 0.85
     },
     {
       "id": "8966",
@@ -6617,7 +6999,9 @@
       "director": "Catherine Hardwicke",
       "imdb_id": "tt1099212",
       "imdb_rating": 5.4,
-      "imdb_votes": 540945
+      "imdb_votes": 540945,
+      "load": 0.41,
+      "intensity": 0.25
     },
     {
       "id": "419430",
@@ -6651,7 +7035,9 @@
       "director": "Jordan Peele",
       "imdb_id": "tt5052448",
       "imdb_rating": 7.8,
-      "imdb_votes": 849022
+      "imdb_votes": 849022,
+      "load": 0.95,
+      "intensity": 1.0
     },
     {
       "id": "1108427",
@@ -6686,7 +7072,9 @@
       "director": "Thomas Kail",
       "imdb_id": "tt27419466",
       "imdb_rating": 5.8,
-      "imdb_votes": 25943
+      "imdb_votes": 25943,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "82702",
@@ -6724,7 +7112,9 @@
       "director": "Dean DeBlois",
       "imdb_id": "tt1646971",
       "imdb_rating": 7.8,
-      "imdb_votes": 410273
+      "imdb_votes": 410273,
+      "load": 0.0,
+      "intensity": 0.5
     },
     {
       "id": "68721",
@@ -6759,7 +7149,9 @@
       "director": "Shane Black",
       "imdb_id": "tt1300854",
       "imdb_rating": 7.1,
-      "imdb_votes": 993230
+      "imdb_votes": 993230,
+      "load": 0.53,
+      "intensity": 0.95
     },
     {
       "id": "1234139",
@@ -6792,7 +7184,9 @@
       "director": "Nelson",
       "imdb_id": "tt33318732",
       "imdb_rating": 7.6,
-      "imdb_votes": 23962
+      "imdb_votes": 23962,
+      "load": 0.4,
+      "intensity": 0.5
     },
     {
       "id": "933260",
@@ -6826,7 +7220,9 @@
       "director": "Coralie Fargeat",
       "imdb_id": "tt17526714",
       "imdb_rating": 7.2,
-      "imdb_votes": 478982
+      "imdb_votes": 478982,
+      "load": 0.72,
+      "intensity": 0.95
     },
     {
       "id": "156022",
@@ -6861,7 +7257,9 @@
       "director": "Antoine Fuqua",
       "imdb_id": "tt0455944",
       "imdb_rating": 7.3,
-      "imdb_votes": 476235
+      "imdb_votes": 476235,
+      "load": 0.84,
+      "intensity": 1.0
     },
     {
       "id": "939243",
@@ -6896,7 +7294,9 @@
       "director": "Jeff Fowler",
       "imdb_id": "tt18259086",
       "imdb_rating": 6.9,
-      "imdb_votes": 86900
+      "imdb_votes": 86900,
+      "load": 0.02,
+      "intensity": 0.4
     },
     {
       "id": "146233",
@@ -6931,7 +7331,9 @@
       "director": "Denis Villeneuve",
       "imdb_id": "tt1392214",
       "imdb_rating": 8.2,
-      "imdb_votes": 973403
+      "imdb_votes": 973403,
+      "load": 1.0,
+      "intensity": 0.95
     },
     {
       "id": "38757",
@@ -6965,7 +7367,9 @@
       "director": "Byron Howard, Nathan Greno",
       "imdb_id": "tt0398286",
       "imdb_rating": 7.7,
-      "imdb_votes": 558161
+      "imdb_votes": 558161,
+      "load": 0.0,
+      "intensity": 0.15
     },
     {
       "id": "111",
@@ -6999,7 +7403,9 @@
       "director": "Brian De Palma",
       "imdb_id": "tt0086250",
       "imdb_rating": 8.3,
-      "imdb_votes": 1045145
+      "imdb_votes": 1045145,
+      "load": 0.87,
+      "intensity": 0.95
     },
     {
       "id": "118",
@@ -7035,7 +7441,9 @@
       "director": "Tim Burton",
       "imdb_id": "tt0367594",
       "imdb_rating": 6.7,
-      "imdb_votes": 583674
+      "imdb_votes": 583674,
+      "load": 0.0,
+      "intensity": 0.1
     },
     {
       "id": "578",
@@ -7070,7 +7478,9 @@
       "director": "Steven Spielberg",
       "imdb_id": "tt0073195",
       "imdb_rating": 8.1,
-      "imdb_votes": 756019
+      "imdb_votes": 756019,
+      "load": 0.66,
+      "intensity": 1.0
     },
     {
       "id": "863",
@@ -7104,7 +7514,9 @@
       "director": "John Lasseter",
       "imdb_id": "tt0120363",
       "imdb_rating": 7.9,
-      "imdb_votes": 689973
+      "imdb_votes": 689973,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "9479",
@@ -7139,7 +7551,9 @@
       "director": "Henry Selick",
       "imdb_id": "tt0107688",
       "imdb_rating": 7.9,
-      "imdb_votes": 422345
+      "imdb_votes": 422345,
+      "load": 0.0,
+      "intensity": 0.1
     },
     {
       "id": "120467",
@@ -7172,7 +7586,9 @@
       "director": "Wes Anderson",
       "imdb_id": "tt2278388",
       "imdb_rating": 8.1,
-      "imdb_votes": 994513
+      "imdb_votes": 994513,
+      "load": 0.23,
+      "intensity": 0.2
     },
     {
       "id": "293660",
@@ -7204,7 +7620,9 @@
       "director": "Tim Miller",
       "imdb_id": "tt1431045",
       "imdb_rating": 8.0,
-      "imdb_votes": 1282051
+      "imdb_votes": 1282051,
+      "load": 0.01,
+      "intensity": 0.6
     },
     {
       "id": "2062",
@@ -7239,7 +7657,9 @@
       "director": "Brad Bird",
       "imdb_id": "tt0382932",
       "imdb_rating": 8.1,
-      "imdb_votes": 976753
+      "imdb_votes": 976753,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "1572",
@@ -7272,7 +7692,9 @@
       "director": "John McTiernan",
       "imdb_id": "tt0112864",
       "imdb_rating": 7.6,
-      "imdb_votes": 435656
+      "imdb_votes": 435656,
+      "load": 0.63,
+      "intensity": 1.0
     },
     {
       "id": "652",
@@ -7305,7 +7727,9 @@
       "director": "Wolfgang Petersen",
       "imdb_id": "tt0332452",
       "imdb_rating": 7.3,
-      "imdb_votes": 656838
+      "imdb_votes": 656838,
+      "load": 0.44,
+      "intensity": 0.8
     },
     {
       "id": "1290821",
@@ -7340,7 +7764,9 @@
       "director": "Ric Roman Waugh",
       "imdb_id": "tt32357218",
       "imdb_rating": 6.1,
-      "imdb_votes": 53682
+      "imdb_votes": 53682,
+      "load": 0.76,
+      "intensity": 1.0
     },
     {
       "id": "293167",
@@ -7376,7 +7802,9 @@
       "director": "Jordan Vogt-Roberts",
       "imdb_id": "tt3731562",
       "imdb_rating": 6.7,
-      "imdb_votes": 382106
+      "imdb_votes": 382106,
+      "load": 0.29,
+      "intensity": 0.85
     },
     {
       "id": "1366",
@@ -7408,7 +7836,9 @@
       "director": "John G. Avildsen",
       "imdb_id": "tt0075148",
       "imdb_rating": 8.1,
-      "imdb_votes": 711897
+      "imdb_votes": 711897,
+      "load": 0.55,
+      "intensity": 0.4
     },
     {
       "id": "1064213",
@@ -7442,7 +7872,9 @@
       "director": "Sean Baker",
       "imdb_id": "tt28607951",
       "imdb_rating": 7.4,
-      "imdb_votes": 317097
+      "imdb_votes": 317097,
+      "load": 0.21,
+      "intensity": 0.0
     },
     {
       "id": "207",
@@ -7475,7 +7907,9 @@
       "director": "Peter Weir",
       "imdb_id": "tt0097165",
       "imdb_rating": 8.1,
-      "imdb_votes": 679139
+      "imdb_votes": 679139,
+      "load": 0.73,
+      "intensity": 0.3
     },
     {
       "id": "1611767",
@@ -7506,7 +7940,9 @@
       "director": "Carlson Young",
       "imdb_id": "tt39316936",
       "imdb_rating": 5.7,
-      "imdb_votes": 8135
+      "imdb_votes": 8135,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "546554",
@@ -7543,7 +7979,9 @@
       "director": "Rian Johnson",
       "imdb_id": "tt8946378",
       "imdb_rating": 7.9,
-      "imdb_votes": 899699
+      "imdb_votes": 899699,
+      "load": 0.69,
+      "intensity": 0.65
     },
     {
       "id": "10195",
@@ -7578,7 +8016,9 @@
       "director": "Kenneth Branagh",
       "imdb_id": "tt0800369",
       "imdb_rating": 7.0,
-      "imdb_votes": 993312
+      "imdb_votes": 993312,
+      "load": 0.28,
+      "intensity": 0.85
     },
     {
       "id": "1314481",
@@ -7611,7 +8051,9 @@
       "director": "David Frankel",
       "imdb_id": "tt33612209",
       "imdb_rating": 6.3,
-      "imdb_votes": 127064
+      "imdb_votes": 127064,
+      "load": 0.3,
+      "intensity": 0.2
     },
     {
       "id": "209112",
@@ -7647,7 +8089,9 @@
       "director": "Zack Snyder",
       "imdb_id": "tt2975590",
       "imdb_rating": 6.4,
-      "imdb_votes": 803805
+      "imdb_votes": 803805,
+      "load": 0.41,
+      "intensity": 0.85
     },
     {
       "id": "1375646",
@@ -7680,7 +8124,9 @@
       "director": "Yeon Sang-ho",
       "imdb_id": "tt34385135",
       "imdb_rating": 6.5,
-      "imdb_votes": 25962
+      "imdb_votes": 25962,
+      "load": 0.61,
+      "intensity": 1.0
     },
     {
       "id": "1422",
@@ -7714,7 +8160,9 @@
       "director": "Martin Scorsese",
       "imdb_id": "tt0407887",
       "imdb_rating": 8.5,
-      "imdb_votes": 1594279
+      "imdb_votes": 1594279,
+      "load": 1.0,
+      "intensity": 0.95
     },
     {
       "id": "616037",
@@ -7748,7 +8196,9 @@
       "director": "Taika Waititi",
       "imdb_id": "tt10648342",
       "imdb_rating": 6.1,
-      "imdb_votes": 482619
+      "imdb_votes": 482619,
+      "load": 0.1,
+      "intensity": 0.55
     },
     {
       "id": "20352",
@@ -7784,7 +8234,9 @@
       "director": "Pierre Coffin, Chris Renaud",
       "imdb_id": "tt1323594",
       "imdb_rating": 7.6,
-      "imdb_votes": 644655
+      "imdb_votes": 644655,
+      "load": 0.07,
+      "intensity": 0.25
     },
     {
       "id": "1234821",
@@ -7818,7 +8270,9 @@
       "director": "Gareth Edwards",
       "imdb_id": "tt31036941",
       "imdb_rating": 5.8,
-      "imdb_votes": 210185
+      "imdb_votes": 210185,
+      "load": 0.55,
+      "intensity": 0.95
     },
     {
       "id": "374720",
@@ -7853,7 +8307,9 @@
       "director": "Christopher Nolan",
       "imdb_id": "tt5013056",
       "imdb_rating": 7.8,
-      "imdb_votes": 835182
+      "imdb_votes": 835182,
+      "load": 0.71,
+      "intensity": 1.0
     },
     {
       "id": "383498",
@@ -7887,7 +8343,9 @@
       "director": "David Leitch",
       "imdb_id": "tt5463162",
       "imdb_rating": 7.6,
-      "imdb_votes": 765875
+      "imdb_votes": 765875,
+      "load": 0.05,
+      "intensity": 0.6
     },
     {
       "id": "321612",
@@ -7922,7 +8380,9 @@
       "director": "Bill Condon",
       "imdb_id": "tt2771200",
       "imdb_rating": 7.1,
-      "imdb_votes": 365134
+      "imdb_votes": 365134,
+      "load": 0.03,
+      "intensity": 0.0
     },
     {
       "id": "718930",
@@ -7959,7 +8419,9 @@
       "director": "David Leitch",
       "imdb_id": "tt12593682",
       "imdb_rating": 7.3,
-      "imdb_votes": 554693
+      "imdb_votes": 554693,
+      "load": 0.37,
+      "intensity": 0.8
     },
     {
       "id": "24",
@@ -7996,7 +8458,9 @@
       "director": "Quentin Tarantino",
       "imdb_id": "tt0266697",
       "imdb_rating": 8.2,
-      "imdb_votes": 1335365
+      "imdb_votes": 1335365,
+      "load": 0.52,
+      "intensity": 0.95
     },
     {
       "id": "1062722",
@@ -8030,7 +8494,9 @@
       "director": "Guillermo del Toro",
       "imdb_id": "tt1312221",
       "imdb_rating": 7.4,
-      "imdb_votes": 351132
+      "imdb_votes": 351132,
+      "load": 0.7,
+      "intensity": 0.85
     },
     {
       "id": "1273221",
@@ -8062,7 +8528,9 @@
       "director": "Michael Tiddes",
       "imdb_id": "tt32093575",
       "imdb_rating": 4.8,
-      "imdb_votes": 66983
+      "imdb_votes": 66983,
+      "load": 0.07,
+      "intensity": 0.2
     },
     {
       "id": "1724",
@@ -8097,7 +8565,9 @@
       "director": "Louis Leterrier",
       "imdb_id": "tt0800080",
       "imdb_rating": 6.6,
-      "imdb_votes": 583631
+      "imdb_votes": 583631,
+      "load": 0.48,
+      "intensity": 0.95
     },
     {
       "id": "1078605",
@@ -8130,7 +8600,9 @@
       "director": "Zach Cregger",
       "imdb_id": "tt26581740",
       "imdb_rating": 7.4,
-      "imdb_votes": 431873
+      "imdb_votes": 431873,
+      "load": 0.78,
+      "intensity": 1.0
     },
     {
       "id": "10020",
@@ -8168,7 +8640,9 @@
       "director": "Gary Trousdale, Kirk Wise",
       "imdb_id": "tt0101414",
       "imdb_rating": 8.0,
-      "imdb_votes": 512285
+      "imdb_votes": 512285,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "425",
@@ -8203,7 +8677,9 @@
       "director": "Chris Wedge",
       "imdb_id": "tt0268380",
       "imdb_rating": 7.5,
-      "imdb_votes": 577214
+      "imdb_votes": 577214,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "9806",
@@ -8239,7 +8715,9 @@
       "director": "Brad Bird",
       "imdb_id": "tt0317705",
       "imdb_rating": 8.0,
-      "imdb_votes": 925439
+      "imdb_votes": 925439,
+      "load": 0.0,
+      "intensity": 0.45
     },
     {
       "id": "36557",
@@ -8273,7 +8751,9 @@
       "director": "Martin Campbell",
       "imdb_id": "tt0381061",
       "imdb_rating": 8.0,
-      "imdb_votes": 763127
+      "imdb_votes": 763127,
+      "load": 0.63,
+      "intensity": 1.0
     },
     {
       "id": "1591961",
@@ -8305,7 +8785,9 @@
       "director": "Keiichi Kobayashi",
       "imdb_id": "tt39107065",
       "imdb_rating": 5.5,
-      "imdb_votes": 262
+      "imdb_votes": 262,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "270946",
@@ -8340,7 +8822,9 @@
       "director": "Simon J. Smith, Eric Darnell",
       "imdb_id": "tt1911658",
       "imdb_rating": 6.7,
-      "imdb_votes": 119605
+      "imdb_votes": 119605,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "1327835",
@@ -8365,7 +8849,9 @@
       "director": "Sundar C",
       "imdb_id": "tt32909364",
       "imdb_rating": 6.6,
-      "imdb_votes": 5619
+      "imdb_votes": 5619,
+      "load": 0.38,
+      "intensity": 0.25
     },
     {
       "id": "102382",
@@ -8403,7 +8889,9 @@
       "director": "Marc Webb",
       "imdb_id": "tt1872181",
       "imdb_rating": 6.6,
-      "imdb_votes": 614980
+      "imdb_votes": 614980,
+      "load": 0.57,
+      "intensity": 0.95
     },
     {
       "id": "934433",
@@ -8437,7 +8925,9 @@
       "director": "Matt Bettinelli-Olpin, Tyler Gillett",
       "imdb_id": "tt17663992",
       "imdb_rating": 6.4,
-      "imdb_votes": 158240
+      "imdb_votes": 158240,
+      "load": 0.91,
+      "intensity": 1.0
     },
     {
       "id": "49013",
@@ -8473,7 +8963,9 @@
       "director": "John Lasseter",
       "imdb_id": "tt1216475",
       "imdb_rating": 6.2,
-      "imdb_votes": 267822
+      "imdb_votes": 267822,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "331482",
@@ -8509,7 +9001,9 @@
       "director": "Greta Gerwig",
       "imdb_id": "tt3281548",
       "imdb_rating": 7.7,
-      "imdb_votes": 291922
+      "imdb_votes": 291922,
+      "load": 0.45,
+      "intensity": 0.2
     },
     {
       "id": "436969",
@@ -8544,7 +9038,9 @@
       "director": "James Gunn",
       "imdb_id": "tt6334354",
       "imdb_rating": 7.2,
-      "imdb_votes": 470686
+      "imdb_votes": 470686,
+      "load": 0.09,
+      "intensity": 0.6
     },
     {
       "id": "577922",
@@ -8579,7 +9075,9 @@
       "director": "Christopher Nolan",
       "imdb_id": "tt6723592",
       "imdb_rating": 7.3,
-      "imdb_votes": 719613
+      "imdb_votes": 719613,
+      "load": 0.9,
+      "intensity": 1.0
     },
     {
       "id": "568124",
@@ -8614,7 +9112,9 @@
       "director": "Byron Howard, Jared Bush",
       "imdb_id": "tt2953050",
       "imdb_rating": 7.2,
-      "imdb_votes": 304570
+      "imdb_votes": 304570,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "58",
@@ -8648,7 +9148,9 @@
       "director": "Gore Verbinski",
       "imdb_id": "tt0383574",
       "imdb_rating": 7.4,
-      "imdb_votes": 842895
+      "imdb_votes": 842895,
+      "load": 0.4,
+      "intensity": 0.85
     },
     {
       "id": "670",
@@ -8684,7 +9186,9 @@
       "director": "Park Chan-wook",
       "imdb_id": "tt0364569",
       "imdb_rating": 8.3,
-      "imdb_votes": 740992
+      "imdb_votes": 740992,
+      "load": 0.95,
+      "intensity": 0.9
     },
     {
       "id": "338953",
@@ -8718,7 +9222,9 @@
       "director": "David Yates",
       "imdb_id": "tt4123432",
       "imdb_rating": 6.2,
-      "imdb_votes": 197874
+      "imdb_votes": 197874,
+      "load": 0.42,
+      "intensity": 0.55
     },
     {
       "id": "950387",
@@ -8754,7 +9260,9 @@
       "director": "Jared Hess",
       "imdb_id": "tt3566834",
       "imdb_rating": 5.5,
-      "imdb_votes": 172026
+      "imdb_votes": 172026,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "841",
@@ -8788,7 +9296,9 @@
       "director": "David Lynch",
       "imdb_id": "tt0087182",
       "imdb_rating": 6.2,
-      "imdb_votes": 195433
+      "imdb_votes": 195433,
+      "load": 0.55,
+      "intensity": 0.95
     },
     {
       "id": "263115",
@@ -8822,7 +9332,9 @@
       "director": "James Mangold",
       "imdb_id": "tt3315342",
       "imdb_rating": 8.1,
-      "imdb_votes": 950009
+      "imdb_votes": 950009,
+      "load": 0.76,
+      "intensity": 0.85
     },
     {
       "id": "57158",
@@ -8856,7 +9368,9 @@
       "director": "Peter Jackson",
       "imdb_id": "tt1170358",
       "imdb_rating": 7.8,
-      "imdb_votes": 766929
+      "imdb_votes": 766929,
+      "load": 0.44,
+      "intensity": 0.85
     },
     {
       "id": "102899",
@@ -8890,7 +9404,9 @@
       "director": "Peyton Reed",
       "imdb_id": "tt0478970",
       "imdb_rating": 7.2,
-      "imdb_votes": 803001
+      "imdb_votes": 803001,
+      "load": 0.49,
+      "intensity": 0.95
     },
     {
       "id": "1212763",
@@ -8922,7 +9438,9 @@
       "director": "Sébastien Vaniček",
       "imdb_id": "tt31170389",
       "imdb_rating": 6.2,
-      "imdb_votes": 69627
+      "imdb_votes": 69627,
+      "load": 0.42,
+      "intensity": 0.8
     },
     {
       "id": "931285",
@@ -8956,7 +9474,9 @@
       "director": "Simon McQuoid",
       "imdb_id": "tt17490712",
       "imdb_rating": 6.3,
-      "imdb_votes": 99593
+      "imdb_votes": 99593,
+      "load": 0.29,
+      "intensity": 0.85
     },
     {
       "id": "82690",
@@ -8991,7 +9511,9 @@
       "director": "Rich Moore",
       "imdb_id": "tt1772341",
       "imdb_rating": 7.7,
-      "imdb_votes": 509345
+      "imdb_votes": 509345,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "530915",
@@ -9026,7 +9548,9 @@
       "director": "Sam Mendes",
       "imdb_id": "tt8579674",
       "imdb_rating": 8.2,
-      "imdb_votes": 794801
+      "imdb_votes": 794801,
+      "load": 0.95,
+      "intensity": 0.7
     },
     {
       "id": "398818",
@@ -9060,7 +9584,9 @@
       "director": "Luca Guadagnino",
       "imdb_id": "tt5726616",
       "imdb_rating": 7.8,
-      "imdb_votes": 367608
+      "imdb_votes": 367608,
+      "load": 0.44,
+      "intensity": 0.2
     },
     {
       "id": "363088",
@@ -9095,7 +9621,9 @@
       "director": "Peyton Reed",
       "imdb_id": "tt5095030",
       "imdb_rating": 7.0,
-      "imdb_votes": 513561
+      "imdb_votes": 513561,
+      "load": 0.5,
+      "intensity": 0.95
     },
     {
       "id": "378064",
@@ -9131,7 +9659,9 @@
       "director": "Naoko Yamada",
       "imdb_id": "tt5323662",
       "imdb_rating": 8.2,
-      "imdb_votes": 154560
+      "imdb_votes": 154560,
+      "load": 0.23,
+      "intensity": 0.0
     },
     {
       "id": "512200",
@@ -9169,7 +9699,9 @@
       "director": "Jake Kasdan",
       "imdb_id": "tt7975244",
       "imdb_rating": 6.6,
-      "imdb_votes": 329028
+      "imdb_votes": 329028,
+      "load": 0.11,
+      "intensity": 0.35
     },
     {
       "id": "315162",
@@ -9205,7 +9737,9 @@
       "director": "Joel Crawford",
       "imdb_id": "tt3915174",
       "imdb_rating": 7.9,
-      "imdb_votes": 235459
+      "imdb_votes": 235459,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "1159559",
@@ -9239,7 +9773,9 @@
       "director": "Kevin Williamson",
       "imdb_id": "tt27047903",
       "imdb_rating": 5.4,
-      "imdb_votes": 75048
+      "imdb_votes": 75048,
+      "load": 0.93,
+      "intensity": 1.0
     },
     {
       "id": "744",
@@ -9274,7 +9810,9 @@
       "director": "Tony Scott",
       "imdb_id": "tt0092099",
       "imdb_rating": 7.0,
-      "imdb_votes": 565560
+      "imdb_votes": 565560,
+      "load": 0.32,
+      "intensity": 0.5
     },
     {
       "id": "454626",
@@ -9310,7 +9848,9 @@
       "director": "Jeff Fowler",
       "imdb_id": "tt3794354",
       "imdb_rating": 6.5,
-      "imdb_votes": 198888
+      "imdb_votes": 198888,
+      "load": 0.0,
+      "intensity": 0.2
     },
     {
       "id": "1269325",
@@ -9342,7 +9882,9 @@
       "director": "Abhishek Pathak",
       "imdb_id": "tt27050858",
       "imdb_rating": 7.4,
-      "imdb_votes": 12908
+      "imdb_votes": 12908,
+      "load": 0.94,
+      "intensity": 0.95
     },
     {
       "id": "524434",
@@ -9377,7 +9919,9 @@
       "director": "Chloé Zhao",
       "imdb_id": "tt9032400",
       "imdb_rating": 6.2,
-      "imdb_votes": 442792
+      "imdb_votes": 442792,
+      "load": 0.62,
+      "intensity": 0.95
     },
     {
       "id": "786892",
@@ -9411,7 +9955,9 @@
       "director": "George Miller",
       "imdb_id": "tt12037194",
       "imdb_rating": 7.4,
-      "imdb_votes": 332205
+      "imdb_votes": 332205,
+      "load": 0.6,
+      "intensity": 0.95
     },
     {
       "id": "637",
@@ -9444,7 +9990,9 @@
       "director": "Roberto Benigni",
       "imdb_id": "tt0118799",
       "imdb_rating": 8.6,
-      "imdb_votes": 829585
+      "imdb_votes": 829585,
+      "load": 0.29,
+      "intensity": 0.2
     },
     {
       "id": "339403",
@@ -9479,7 +10027,9 @@
       "director": "Edgar Wright",
       "imdb_id": "tt3890160",
       "imdb_rating": 7.5,
-      "imdb_votes": 701471
+      "imdb_votes": 701471,
+      "load": 0.53,
+      "intensity": 0.95
     },
     {
       "id": "950396",
@@ -9514,7 +10064,9 @@
       "director": "Scott Derrickson",
       "imdb_id": "tt13654226",
       "imdb_rating": 6.7,
-      "imdb_votes": 185752
+      "imdb_votes": 185752,
+      "load": 0.73,
+      "intensity": 0.65
     },
     {
       "id": "373571",
@@ -9550,7 +10102,9 @@
       "director": "Michael Dougherty",
       "imdb_id": "tt3741700",
       "imdb_rating": 6.0,
-      "imdb_votes": 235085
+      "imdb_votes": 235085,
+      "load": 0.59,
+      "intensity": 0.85
     },
     {
       "id": "640146",
@@ -9584,7 +10138,9 @@
       "director": "Peyton Reed",
       "imdb_id": "tt10954600",
       "imdb_rating": 6.0,
-      "imdb_votes": 285253
+      "imdb_votes": 285253,
+      "load": 0.52,
+      "intensity": 0.95
     },
     {
       "id": "9502",
@@ -9620,7 +10176,9 @@
       "director": "Mark Osborne, John Stevenson",
       "imdb_id": "tt0441773",
       "imdb_rating": 7.6,
-      "imdb_votes": 595128
+      "imdb_votes": 595128,
+      "load": 0.0,
+      "intensity": 0.15
     },
     {
       "id": "137106",
@@ -9658,7 +10216,9 @@
       "director": "Phil Lord, Christopher Miller",
       "imdb_id": "tt1490017",
       "imdb_rating": 7.7,
-      "imdb_votes": 424131
+      "imdb_votes": 424131,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "508965",
@@ -9692,7 +10252,9 @@
       "director": "Sergio Pablos",
       "imdb_id": "tt4729430",
       "imdb_rating": 8.2,
-      "imdb_votes": 247205
+      "imdb_votes": 247205,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "106",
@@ -9728,7 +10290,9 @@
       "director": "John McTiernan",
       "imdb_id": "tt0093773",
       "imdb_rating": 7.8,
-      "imdb_votes": 510193
+      "imdb_votes": 510193,
+      "load": 0.71,
+      "intensity": 1.0
     },
     {
       "id": "216015",
@@ -9763,7 +10327,9 @@
       "director": "Sam Taylor-Johnson",
       "imdb_id": "tt2322441",
       "imdb_rating": 4.2,
-      "imdb_votes": 361702
+      "imdb_votes": 361702,
+      "load": 0.67,
+      "intensity": 0.5
     },
     {
       "id": "1865",
@@ -9797,7 +10363,9 @@
       "director": "Rob Marshall",
       "imdb_id": "tt1298650",
       "imdb_rating": 6.6,
-      "imdb_votes": 618936
+      "imdb_votes": 618936,
+      "load": 0.35,
+      "intensity": 0.85
     },
     {
       "id": "508442",
@@ -9834,7 +10402,9 @@
       "director": "Pete Docter",
       "imdb_id": "tt2948372",
       "imdb_rating": 8.0,
-      "imdb_votes": 462547
+      "imdb_votes": 462547,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "345887",
@@ -9869,7 +10439,9 @@
       "director": "Antoine Fuqua",
       "imdb_id": "tt3766354",
       "imdb_rating": 6.7,
-      "imdb_votes": 235970
+      "imdb_votes": 235970,
+      "load": 0.8,
+      "intensity": 1.0
     },
     {
       "id": "396535",
@@ -9910,7 +10482,9 @@
       "director": "Yeon Sang-ho",
       "imdb_id": "tt5700672",
       "imdb_rating": 7.6,
-      "imdb_votes": 320365
+      "imdb_votes": 320365,
+      "load": 0.59,
+      "intensity": 1.0
     },
     {
       "id": "10193",
@@ -9944,7 +10518,9 @@
       "director": "Lee Unkrich",
       "imdb_id": "tt0435761",
       "imdb_rating": 8.3,
-      "imdb_votes": 998659
+      "imdb_votes": 998659,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "1091",
@@ -9979,7 +10555,9 @@
       "director": "John Carpenter",
       "imdb_id": "tt0084787",
       "imdb_rating": 8.2,
-      "imdb_votes": 544669
+      "imdb_votes": 544669,
+      "load": 0.91,
+      "intensity": 1.0
     },
     {
       "id": "564",
@@ -10013,7 +10591,9 @@
       "director": "Stephen Sommers",
       "imdb_id": "tt0120616",
       "imdb_rating": 7.1,
-      "imdb_votes": 513563
+      "imdb_votes": 513563,
+      "load": 0.31,
+      "intensity": 0.85
     },
     {
       "id": "1038392",
@@ -10045,7 +10625,9 @@
       "director": "Michael Chaves",
       "imdb_id": "tt22898462",
       "imdb_rating": 6.2,
-      "imdb_votes": 114453
+      "imdb_votes": 114453,
+      "load": 0.5,
+      "intensity": 0.8
     },
     {
       "id": "10625",
@@ -10078,7 +10660,9 @@
       "director": "Mark Waters",
       "imdb_id": "tt0377092",
       "imdb_rating": 7.1,
-      "imdb_votes": 498186
+      "imdb_votes": 498186,
+      "load": 0.22,
+      "intensity": 0.2
     },
     {
       "id": "945961",
@@ -10111,7 +10695,9 @@
       "director": "Fede Álvarez",
       "imdb_id": "tt18412256",
       "imdb_rating": 7.1,
-      "imdb_votes": 299572
+      "imdb_votes": 299572,
+      "load": 0.65,
+      "intensity": 0.95
     },
     {
       "id": "37724",
@@ -10145,7 +10731,9 @@
       "director": "Sam Mendes",
       "imdb_id": "tt1074638",
       "imdb_rating": 7.8,
-      "imdb_votes": 786664
+      "imdb_votes": 786664,
+      "load": 0.63,
+      "intensity": 1.0
     },
     {
       "id": "574475",
@@ -10179,7 +10767,9 @@
       "director": "Adam Stein, Zach Lipovsky",
       "imdb_id": "tt9619824",
       "imdb_rating": 6.7,
-      "imdb_votes": 177134
+      "imdb_votes": 177134,
+      "load": 0.72,
+      "intensity": 1.0
     },
     {
       "id": "791373",
@@ -10213,7 +10803,9 @@
       "director": "Zack Snyder",
       "imdb_id": "tt12361974",
       "imdb_rating": 7.9,
-      "imdb_votes": 484282
+      "imdb_votes": 484282,
+      "load": 0.7,
+      "intensity": 0.85
     },
     {
       "id": "141052",
@@ -10248,7 +10840,9 @@
       "director": "Zack Snyder",
       "imdb_id": "tt0974015",
       "imdb_rating": 6.0,
-      "imdb_votes": 513185
+      "imdb_votes": 513185,
+      "load": 0.5,
+      "intensity": 0.95
     },
     {
       "id": "138843",
@@ -10283,7 +10877,9 @@
       "director": "James Wan",
       "imdb_id": "tt1457767",
       "imdb_rating": 7.5,
-      "imdb_votes": 640226
+      "imdb_votes": 640226,
+      "load": 0.67,
+      "intensity": 1.0
     },
     {
       "id": "425274",
@@ -10316,7 +10912,9 @@
       "director": "Ruben Fleischer",
       "imdb_id": "tt4712810",
       "imdb_rating": 5.9,
-      "imdb_votes": 84316
+      "imdb_votes": 84316,
+      "load": 0.82,
+      "intensity": 0.95
     },
     {
       "id": "559",
@@ -10354,7 +10952,9 @@
       "director": "Sam Raimi",
       "imdb_id": "tt0413300",
       "imdb_rating": 6.3,
-      "imdb_votes": 726630
+      "imdb_votes": 726630,
+      "load": 0.56,
+      "intensity": 0.95
     },
     {
       "id": "640",
@@ -10388,7 +10988,9 @@
       "director": "Steven Spielberg",
       "imdb_id": "tt0264464",
       "imdb_rating": 8.1,
-      "imdb_votes": 1277941
+      "imdb_votes": 1277941,
+      "load": 0.82,
+      "intensity": 0.65
     },
     {
       "id": "507089",
@@ -10421,7 +11023,9 @@
       "director": "Emma Tammi",
       "imdb_id": "tt4589218",
       "imdb_rating": 5.4,
-      "imdb_votes": 146280
+      "imdb_votes": 146280,
+      "load": 0.67,
+      "intensity": 1.0
     },
     {
       "id": "161",
@@ -10455,7 +11059,9 @@
       "director": "Steven Soderbergh",
       "imdb_id": "tt0240772",
       "imdb_rating": 7.7,
-      "imdb_votes": 690232
+      "imdb_votes": 690232,
+      "load": 0.84,
+      "intensity": 0.95
     },
     {
       "id": "353081",
@@ -10491,7 +11097,9 @@
       "director": "Christopher McQuarrie",
       "imdb_id": "tt4912910",
       "imdb_rating": 7.7,
-      "imdb_votes": 428011
+      "imdb_votes": 428011,
+      "load": 0.39,
+      "intensity": 0.8
     },
     {
       "id": "49521",
@@ -10527,7 +11135,9 @@
       "director": "Zack Snyder",
       "imdb_id": "tt0770828",
       "imdb_rating": 7.1,
-      "imdb_votes": 882425
+      "imdb_votes": 882425,
+      "load": 0.58,
+      "intensity": 0.95
     },
     {
       "id": "1402",
@@ -10560,7 +11170,9 @@
       "director": "Gabriele Muccino",
       "imdb_id": "tt0454921",
       "imdb_rating": 8.0,
-      "imdb_votes": 636576
+      "imdb_votes": 636576,
+      "load": 0.54,
+      "intensity": 0.4
     },
     {
       "id": "812",
@@ -10596,7 +11208,9 @@
       "director": "Ron Clements, John Musker",
       "imdb_id": "tt0103639",
       "imdb_rating": 8.0,
-      "imdb_votes": 508717
+      "imdb_votes": 508717,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "607",
@@ -10633,7 +11247,9 @@
       "director": "Barry Sonnenfeld",
       "imdb_id": "tt0119654",
       "imdb_rating": 7.3,
-      "imdb_votes": 677227
+      "imdb_votes": 677227,
+      "load": 0.18,
+      "intensity": 0.75
     },
     {
       "id": "637649",
@@ -10670,7 +11286,9 @@
       "director": "Guy Ritchie",
       "imdb_id": "tt11083552",
       "imdb_rating": 7.1,
-      "imdb_votes": 246146
+      "imdb_votes": 246146,
+      "load": 1.0,
+      "intensity": 0.95
     },
     {
       "id": "301528",
@@ -10705,7 +11323,9 @@
       "director": "Josh Cooley",
       "imdb_id": "tt1979376",
       "imdb_rating": 7.6,
-      "imdb_votes": 334692
+      "imdb_votes": 334692,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "330457",
@@ -10741,7 +11361,9 @@
       "director": "Jennifer Lee, Chris Buck",
       "imdb_id": "tt4520988",
       "imdb_rating": 6.8,
-      "imdb_votes": 225966
+      "imdb_votes": 225966,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "77",
@@ -10777,7 +11399,9 @@
       "director": "Christopher Nolan",
       "imdb_id": "tt0209144",
       "imdb_rating": 8.4,
-      "imdb_votes": 1470445
+      "imdb_votes": 1470445,
+      "load": 0.93,
+      "intensity": 0.9
     },
     {
       "id": "103",
@@ -10810,7 +11434,9 @@
       "director": "Martin Scorsese",
       "imdb_id": "tt0075314",
       "imdb_rating": 8.2,
-      "imdb_votes": 1051402
+      "imdb_votes": 1051402,
+      "load": 0.73,
+      "intensity": 0.65
     },
     {
       "id": "530385",
@@ -10847,7 +11473,9 @@
       "director": "Ari Aster",
       "imdb_id": "tt8772262",
       "imdb_rating": 7.1,
-      "imdb_votes": 506884
+      "imdb_votes": 506884,
+      "load": 0.99,
+      "intensity": 1.0
     },
     {
       "id": "1242898",
@@ -10881,7 +11509,9 @@
       "director": "Dan Trachtenberg",
       "imdb_id": "tt31227572",
       "imdb_rating": 7.2,
-      "imdb_votes": 175666
+      "imdb_votes": 175666,
+      "load": 0.46,
+      "intensity": 0.95
     },
     {
       "id": "76338",
@@ -10916,7 +11546,9 @@
       "director": "Alan Taylor",
       "imdb_id": "tt1981115",
       "imdb_rating": 6.7,
-      "imdb_votes": 800200
+      "imdb_votes": 800200,
+      "load": 0.27,
+      "intensity": 0.85
     },
     {
       "id": "447332",
@@ -10952,7 +11584,9 @@
       "director": "John Krasinski",
       "imdb_id": "tt6644200",
       "imdb_rating": 7.5,
-      "imdb_votes": 676368
+      "imdb_votes": 676368,
+      "load": 0.7,
+      "intensity": 0.95
     },
     {
       "id": "299537",
@@ -10987,7 +11621,9 @@
       "director": "Ryan Fleck, Anna Boden",
       "imdb_id": "tt4154664",
       "imdb_rating": 6.7,
-      "imdb_votes": 680480
+      "imdb_votes": 680480,
+      "load": 0.51,
+      "intensity": 0.95
     },
     {
       "id": "1317288",
@@ -11020,7 +11656,9 @@
       "director": "Josh Safdie",
       "imdb_id": "tt32916440",
       "imdb_rating": 7.5,
-      "imdb_votes": 234407
+      "imdb_votes": 234407,
+      "load": 0.9,
+      "intensity": 0.7
     },
     {
       "id": "1949",
@@ -11054,7 +11692,9 @@
       "director": "David Fincher",
       "imdb_id": "tt0443706",
       "imdb_rating": 7.7,
-      "imdb_votes": 700481
+      "imdb_votes": 700481,
+      "load": 1.0,
+      "intensity": 1.0
     },
     {
       "id": "1596275",
@@ -11087,7 +11727,9 @@
       "director": "Sergej Moya",
       "imdb_id": "tt37180686",
       "imdb_rating": 5.6,
-      "imdb_votes": 3710
+      "imdb_votes": 3710,
+      "load": 0.44,
+      "intensity": 0.5
     },
     {
       "id": "4232",
@@ -11121,7 +11763,9 @@
       "director": "Wes Craven",
       "imdb_id": "tt0117571",
       "imdb_rating": 7.5,
-      "imdb_votes": 461018
+      "imdb_votes": 461018,
+      "load": 0.92,
+      "intensity": 1.0
     },
     {
       "id": "72190",
@@ -11158,7 +11802,9 @@
       "director": "Marc Forster",
       "imdb_id": "tt0816711",
       "imdb_rating": 7.0,
-      "imdb_votes": 801586
+      "imdb_votes": 801586,
+      "load": 0.59,
+      "intensity": 1.0
     },
     {
       "id": "1813355",
@@ -11192,7 +11838,9 @@
       "director": "Tazbah Chavez",
       "imdb_id": "tt50389959",
       "imdb_rating": 6.5,
-      "imdb_votes": 2922
+      "imdb_votes": 2922,
+      "load": 0.6,
+      "intensity": 1.0
     },
     {
       "id": "616",
@@ -11226,7 +11874,9 @@
       "director": "Edward Zwick",
       "imdb_id": "tt0325710",
       "imdb_rating": 7.8,
-      "imdb_votes": 516043
+      "imdb_votes": 516043,
+      "load": 0.81,
+      "intensity": 1.0
     },
     {
       "id": "37799",
@@ -11259,7 +11909,9 @@
       "director": "David Fincher",
       "imdb_id": "tt1285016",
       "imdb_rating": 7.8,
-      "imdb_votes": 836746
+      "imdb_votes": 836746,
+      "load": 0.55,
+      "intensity": 0.4
     },
     {
       "id": "91314",
@@ -11295,7 +11947,9 @@
       "director": "Michael Bay",
       "imdb_id": "tt2109248",
       "imdb_rating": 5.6,
-      "imdb_votes": 355879
+      "imdb_votes": 355879,
+      "load": 0.65,
+      "intensity": 0.95
     },
     {
       "id": "324786",
@@ -11329,7 +11983,9 @@
       "director": "Mel Gibson",
       "imdb_id": "tt2119532",
       "imdb_rating": 8.1,
-      "imdb_votes": 705612
+      "imdb_votes": 705612,
+      "load": 1.0,
+      "intensity": 0.7
     },
     {
       "id": "1087192",
@@ -11364,7 +12020,9 @@
       "director": "Dean DeBlois",
       "imdb_id": "tt26743210",
       "imdb_rating": 7.7,
-      "imdb_votes": 144881
+      "imdb_votes": 144881,
+      "load": 0.07,
+      "intensity": 0.6
     },
     {
       "id": "8355",
@@ -11399,7 +12057,9 @@
       "director": "Carlos Saldanha",
       "imdb_id": "tt1080016",
       "imdb_rating": 6.9,
-      "imdb_votes": 292274
+      "imdb_votes": 292274,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "10674",
@@ -11433,7 +12093,9 @@
       "director": "Tony Bancroft, Barry Cook",
       "imdb_id": "tt0120762",
       "imdb_rating": 7.7,
-      "imdb_votes": 353808
+      "imdb_votes": 353808,
+      "load": 0.0,
+      "intensity": 0.15
     },
     {
       "id": "1122573",
@@ -11466,7 +12128,9 @@
       "director": "Guy Ritchie",
       "imdb_id": "tt27681354",
       "imdb_rating": 6.3,
-      "imdb_votes": 62332
+      "imdb_votes": 62332,
+      "load": 0.47,
+      "intensity": 0.95
     },
     {
       "id": "76492",
@@ -11503,7 +12167,9 @@
       "director": "Genndy Tartakovsky",
       "imdb_id": "tt0837562",
       "imdb_rating": 7.1,
-      "imdb_votes": 323475
+      "imdb_votes": 323475,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "206647",
@@ -11537,7 +12203,9 @@
       "director": "Sam Mendes",
       "imdb_id": "tt2379713",
       "imdb_rating": 6.8,
-      "imdb_votes": 506215
+      "imdb_votes": 506215,
+      "load": 0.64,
+      "intensity": 1.0
     },
     {
       "id": "1168190",
@@ -11572,7 +12240,9 @@
       "director": "Ángel Manuel Soto",
       "imdb_id": "tt33046197",
       "imdb_rating": 6.4,
-      "imdb_votes": 57337
+      "imdb_votes": 57337,
+      "load": 0.62,
+      "intensity": 0.95
     },
     {
       "id": "100402",
@@ -11606,7 +12276,9 @@
       "director": "Joe Russo, Anthony Russo",
       "imdb_id": "tt1843866",
       "imdb_rating": 7.7,
-      "imdb_votes": 999653
+      "imdb_votes": 999653,
+      "load": 0.55,
+      "intensity": 0.95
     },
     {
       "id": "601",
@@ -11641,7 +12313,9 @@
       "director": "Steven Spielberg",
       "imdb_id": "tt0083866",
       "imdb_rating": 7.9,
-      "imdb_votes": 480591
+      "imdb_votes": 480591,
+      "load": 0.28,
+      "intensity": 0.4
     },
     {
       "id": "667538",
@@ -11676,7 +12350,9 @@
       "director": "Steven Caple Jr.",
       "imdb_id": "tt5090568",
       "imdb_rating": 6.0,
-      "imdb_votes": 135599
+      "imdb_votes": 135599,
+      "load": 0.52,
+      "intensity": 0.95
     },
     {
       "id": "829557",
@@ -11707,7 +12383,9 @@
       "director": "Tomasz Mandes, Barbara Białowąs",
       "imdb_id": "tt12996154",
       "imdb_rating": 2.8,
-      "imdb_votes": 29325
+      "imdb_votes": 29325,
+      "load": 0.37,
+      "intensity": 0.2
     },
     {
       "id": "420818",
@@ -11742,7 +12420,9 @@
       "director": "Jon Favreau",
       "imdb_id": "tt6105098",
       "imdb_rating": 6.8,
-      "imdb_votes": 297694
+      "imdb_votes": 297694,
+      "load": 0.09,
+      "intensity": 0.15
     },
     {
       "id": "812583",
@@ -11776,7 +12456,9 @@
       "director": "Rian Johnson",
       "imdb_id": "tt14364480",
       "imdb_rating": 7.3,
-      "imdb_votes": 269197
+      "imdb_votes": 269197,
+      "load": 0.78,
+      "intensity": 0.7
     },
     {
       "id": "10437",
@@ -11812,7 +12494,9 @@
       "director": "Brian Henson",
       "imdb_id": "tt0104940",
       "imdb_rating": 7.8,
-      "imdb_votes": 85134
+      "imdb_votes": 85134,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "278154",
@@ -11848,7 +12532,9 @@
       "director": "Michael Thurmeier",
       "imdb_id": "tt3416828",
       "imdb_rating": 5.7,
-      "imdb_votes": 89744
+      "imdb_votes": 89744,
+      "load": 0.0,
+      "intensity": 0.1
     },
     {
       "id": "135397",
@@ -11884,7 +12570,9 @@
       "director": "Colin Trevorrow",
       "imdb_id": "tt0369610",
       "imdb_rating": 6.9,
-      "imdb_votes": 742401
+      "imdb_votes": 742401,
+      "load": 0.76,
+      "intensity": 1.0
     },
     {
       "id": "575264",
@@ -11918,7 +12606,9 @@
       "director": "Christopher McQuarrie",
       "imdb_id": "tt9603212",
       "imdb_rating": 7.6,
-      "imdb_votes": 336101
+      "imdb_votes": 336101,
+      "load": 0.7,
+      "intensity": 1.0
     },
     {
       "id": "281338",
@@ -11952,7 +12642,9 @@
       "director": "Matt Reeves",
       "imdb_id": "tt3450958",
       "imdb_rating": 7.4,
-      "imdb_votes": 332558
+      "imdb_votes": 332558,
+      "load": 1.0,
+      "intensity": 0.85
     },
     {
       "id": "359410",
@@ -11986,7 +12678,9 @@
       "director": "Doug Liman",
       "imdb_id": "tt3359350",
       "imdb_rating": 6.2,
-      "imdb_votes": 194755
+      "imdb_votes": 194755,
+      "load": 0.75,
+      "intensity": 1.0
     },
     {
       "id": "809",
@@ -12023,7 +12717,9 @@
       "director": "Conrad Vernon, Kelly Asbury, Andrew Adamson",
       "imdb_id": "tt0298148",
       "imdb_rating": 7.4,
-      "imdb_votes": 568383
+      "imdb_votes": 568383,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "519182",
@@ -12059,7 +12755,9 @@
       "director": "Chris Renaud",
       "imdb_id": "tt7510222",
       "imdb_rating": 6.2,
-      "imdb_votes": 86418
+      "imdb_votes": 86418,
+      "load": 0.0,
+      "intensity": 0.3
     },
     {
       "id": "359724",
@@ -12093,7 +12791,9 @@
       "director": "James Mangold",
       "imdb_id": "tt1950186",
       "imdb_rating": 8.1,
-      "imdb_votes": 594674
+      "imdb_votes": 594674,
+      "load": 0.81,
+      "intensity": 0.7
     },
     {
       "id": "882598",
@@ -12127,7 +12827,9 @@
       "director": "Parker Finn",
       "imdb_id": "tt15474916",
       "imdb_rating": 6.5,
-      "imdb_votes": 255998
+      "imdb_votes": 255998,
+      "load": 0.73,
+      "intensity": 1.0
     },
     {
       "id": "140607",
@@ -12161,7 +12863,9 @@
       "director": "J.J. Abrams",
       "imdb_id": "tt2488496",
       "imdb_rating": 7.7,
-      "imdb_votes": 1040617
+      "imdb_votes": 1040617,
+      "load": 0.55,
+      "intensity": 0.95
     },
     {
       "id": "787699",
@@ -12195,7 +12899,9 @@
       "director": "Paul King",
       "imdb_id": "tt6166392",
       "imdb_rating": 6.9,
-      "imdb_votes": 199883
+      "imdb_votes": 199883,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "615457",
@@ -12228,7 +12934,9 @@
       "director": "Ilya Naishuller",
       "imdb_id": "tt7888964",
       "imdb_rating": 7.4,
-      "imdb_votes": 411505
+      "imdb_votes": 411505,
+      "load": 0.5,
+      "intensity": 1.0
     },
     {
       "id": "399566",
@@ -12264,7 +12972,9 @@
       "director": "Adam Wingard",
       "imdb_id": "tt5034838",
       "imdb_rating": 6.3,
-      "imdb_votes": 274063
+      "imdb_votes": 274063,
+      "load": 0.48,
+      "intensity": 0.95
     },
     {
       "id": "51052",
@@ -12299,7 +13009,9 @@
       "director": "Sarah Smith",
       "imdb_id": "tt1430607",
       "imdb_rating": 7.1,
-      "imdb_votes": 75055
+      "imdb_votes": 75055,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "550988",
@@ -12333,7 +13045,9 @@
       "director": "Shawn Levy",
       "imdb_id": "tt6264654",
       "imdb_rating": 7.1,
-      "imdb_votes": 502944
+      "imdb_votes": 502944,
+      "load": 0.28,
+      "intensity": 0.45
     },
     {
       "id": "1616687",
@@ -12367,7 +13081,9 @@
       "director": "Sidharta Tata",
       "imdb_id": "tt39370926",
       "imdb_rating": 6.1,
-      "imdb_votes": 2030
+      "imdb_votes": 2030,
+      "load": 0.87,
+      "intensity": 1.0
     },
     {
       "id": "311",
@@ -12400,7 +13116,9 @@
       "director": "Sergio Leone",
       "imdb_id": "tt0087843",
       "imdb_rating": 8.3,
-      "imdb_votes": 415116
+      "imdb_votes": 415116,
+      "load": 0.81,
+      "intensity": 0.65
     },
     {
       "id": "12155",
@@ -12435,7 +13153,9 @@
       "director": "Tim Burton",
       "imdb_id": "tt1014759",
       "imdb_rating": 6.4,
-      "imdb_votes": 475606
+      "imdb_votes": 475606,
+      "load": 0.06,
+      "intensity": 0.3
     },
     {
       "id": "843",
@@ -12469,7 +13189,9 @@
       "director": "Wong Kar-wai",
       "imdb_id": "tt0118694",
       "imdb_rating": 8.0,
-      "imdb_votes": 193624
+      "imdb_votes": 193624,
+      "load": 0.33,
+      "intensity": 0.2
     },
     {
       "id": "572802",
@@ -12503,7 +13225,9 @@
       "director": "James Wan",
       "imdb_id": "tt9663764",
       "imdb_rating": 5.6,
-      "imdb_votes": 123826
+      "imdb_votes": 123826,
+      "load": 0.31,
+      "intensity": 0.85
     },
     {
       "id": "384018",
@@ -12539,7 +13263,9 @@
       "director": "David Leitch",
       "imdb_id": "tt6806448",
       "imdb_rating": 6.4,
-      "imdb_votes": 263705
+      "imdb_votes": 263705,
+      "load": 0.11,
+      "intensity": 0.6
     },
     {
       "id": "604",
@@ -12574,7 +13300,9 @@
       "director": "Lilly Wachowski, Lana Wachowski",
       "imdb_id": "tt0234215",
       "imdb_rating": 7.2,
-      "imdb_votes": 680964
+      "imdb_votes": 680964,
+      "load": 0.86,
+      "intensity": 1.0
     },
     {
       "id": "1439930",
@@ -12608,7 +13336,9 @@
       "director": "Reinaldo Marcus Green",
       "imdb_id": "tt36042156",
       "imdb_rating": 7.0,
-      "imdb_votes": 61365
+      "imdb_votes": 61365,
+      "load": 0.47,
+      "intensity": 0.95
     },
     {
       "id": "1297842",
@@ -12642,7 +13372,9 @@
       "director": "Tyree Dillihay",
       "imdb_id": "tt27613895",
       "imdb_rating": 6.6,
-      "imdb_votes": 34109
+      "imdb_votes": 34109,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "335977",
@@ -12676,7 +13408,9 @@
       "director": "James Mangold",
       "imdb_id": "tt1462764",
       "imdb_rating": 6.5,
-      "imdb_votes": 239161
+      "imdb_votes": 239161,
+      "load": 0.42,
+      "intensity": 0.8
     },
     {
       "id": "580489",
@@ -12713,7 +13447,9 @@
       "director": "Andy Serkis",
       "imdb_id": "tt7097896",
       "imdb_rating": 5.9,
-      "imdb_votes": 315407
+      "imdb_votes": 315407,
+      "load": 0.42,
+      "intensity": 0.95
     },
     {
       "id": "701387",
@@ -12747,7 +13483,9 @@
       "director": "Yorgos Lanthimos",
       "imdb_id": "tt12300742",
       "imdb_rating": 7.4,
-      "imdb_votes": 238085
+      "imdb_votes": 238085,
+      "load": 0.6,
+      "intensity": 0.65
     },
     {
       "id": "351286",
@@ -12782,7 +13520,9 @@
       "director": "J. A. Bayona",
       "imdb_id": "tt4881806",
       "imdb_rating": 6.2,
-      "imdb_votes": 390864
+      "imdb_votes": 390864,
+      "load": 0.83,
+      "intensity": 0.95
     },
     {
       "id": "454639",
@@ -12816,7 +13556,9 @@
       "director": "Travis Knight",
       "imdb_id": "tt0427340",
       "imdb_rating": 6.4,
-      "imdb_votes": 137180
+      "imdb_votes": 137180,
+      "load": 0.62,
+      "intensity": 0.9
     },
     {
       "id": "119450",
@@ -12851,7 +13593,9 @@
       "director": "Matt Reeves",
       "imdb_id": "tt2103281",
       "imdb_rating": 7.6,
-      "imdb_votes": 517823
+      "imdb_votes": 517823,
+      "load": 0.98,
+      "intensity": 1.0
     },
     {
       "id": "696506",
@@ -12885,7 +13629,9 @@
       "director": "Bong Joon Ho",
       "imdb_id": "tt12299608",
       "imdb_rating": 6.7,
-      "imdb_votes": 275000
+      "imdb_votes": 275000,
+      "load": 0.36,
+      "intensity": 0.45
     },
     {
       "id": "609681",
@@ -12920,7 +13666,9 @@
       "director": "Nia DaCosta",
       "imdb_id": "tt10676048",
       "imdb_rating": 5.4,
-      "imdb_votes": 175840
+      "imdb_votes": 175840,
+      "load": 0.45,
+      "intensity": 0.95
     },
     {
       "id": "985939",
@@ -12954,7 +13702,9 @@
       "director": "Scott Mann",
       "imdb_id": "tt15325794",
       "imdb_rating": 6.4,
-      "imdb_votes": 152563
+      "imdb_votes": 152563,
+      "load": 0.61,
+      "intensity": 0.7
     },
     {
       "id": "166428",
@@ -12990,7 +13740,9 @@
       "director": "Dean DeBlois",
       "imdb_id": "tt2386490",
       "imdb_rating": 7.4,
-      "imdb_votes": 185559
+      "imdb_votes": 185559,
+      "load": 0.0,
+      "intensity": 0.15
     },
     {
       "id": "9487",
@@ -13025,7 +13777,9 @@
       "director": "John Lasseter",
       "imdb_id": "tt0120623",
       "imdb_rating": 7.2,
-      "imdb_votes": 343699
+      "imdb_votes": 343699,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "296096",
@@ -13058,7 +13812,9 @@
       "director": "Thea Sharrock",
       "imdb_id": "tt2674426",
       "imdb_rating": 7.4,
-      "imdb_votes": 348488
+      "imdb_votes": 348488,
+      "load": 0.37,
+      "intensity": 0.2
     },
     {
       "id": "297762",
@@ -13095,7 +13851,9 @@
       "director": "Patty Jenkins",
       "imdb_id": "tt0451279",
       "imdb_rating": 7.3,
-      "imdb_votes": 746025
+      "imdb_votes": 746025,
+      "load": 0.37,
+      "intensity": 0.85
     },
     {
       "id": "1573",
@@ -13128,7 +13886,9 @@
       "director": "Renny Harlin",
       "imdb_id": "tt0099423",
       "imdb_rating": 7.2,
-      "imdb_votes": 412474
+      "imdb_votes": 412474,
+      "load": 0.61,
+      "intensity": 1.0
     },
     {
       "id": "646",
@@ -13162,7 +13922,9 @@
       "director": "Terence Young",
       "imdb_id": "tt0055928",
       "imdb_rating": 7.2,
-      "imdb_votes": 200824
+      "imdb_votes": 200824,
+      "load": 0.52,
+      "intensity": 1.0
     },
     {
       "id": "493922",
@@ -13197,7 +13959,9 @@
       "director": "Ari Aster",
       "imdb_id": "tt7784604",
       "imdb_rating": 7.3,
-      "imdb_votes": 479748
+      "imdb_votes": 479748,
+      "load": 1.0,
+      "intensity": 1.0
     },
     {
       "id": "126889",
@@ -13230,7 +13994,9 @@
       "director": "Ridley Scott",
       "imdb_id": "tt2316204",
       "imdb_rating": 6.4,
-      "imdb_votes": 351715
+      "imdb_votes": 351715,
+      "load": 0.66,
+      "intensity": 0.95
     },
     {
       "id": "915935",
@@ -13266,7 +14032,9 @@
       "director": "Justine Triet",
       "imdb_id": "tt17009710",
       "imdb_rating": 7.6,
-      "imdb_votes": 241342
+      "imdb_votes": 241342,
+      "load": 1.0,
+      "intensity": 1.0
     },
     {
       "id": "1597",
@@ -13299,7 +14067,9 @@
       "director": "Jay Roach",
       "imdb_id": "tt0212338",
       "imdb_rating": 7.0,
-      "imdb_votes": 386947
+      "imdb_votes": 386947,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "124905",
@@ -13334,7 +14104,9 @@
       "director": "Gareth Edwards",
       "imdb_id": "tt0831387",
       "imdb_rating": 6.4,
-      "imdb_votes": 471643
+      "imdb_votes": 471643,
+      "load": 0.71,
+      "intensity": 0.85
     },
     {
       "id": "1266127",
@@ -13367,7 +14139,9 @@
       "director": "Matt Bettinelli-Olpin, Tyler Gillett",
       "imdb_id": "tt33978029",
       "imdb_rating": 6.5,
-      "imdb_votes": 84556
+      "imdb_votes": 84556,
+      "load": 0.16,
+      "intensity": 0.6
     },
     {
       "id": "974576",
@@ -13400,7 +14174,9 @@
       "director": "Edward Berger",
       "imdb_id": "tt20215234",
       "imdb_rating": 7.4,
-      "imdb_votes": 292403
+      "imdb_votes": 292403,
+      "load": 0.8,
+      "intensity": 0.7
     },
     {
       "id": "335983",
@@ -13436,7 +14212,9 @@
       "director": "Ruben Fleischer",
       "imdb_id": "tt1270797",
       "imdb_rating": 6.6,
-      "imdb_votes": 622573
+      "imdb_votes": 622573,
+      "load": 0.52,
+      "intensity": 0.85
     },
     {
       "id": "176",
@@ -13470,7 +14248,9 @@
       "director": "James Wan",
       "imdb_id": "tt0387564",
       "imdb_rating": 7.6,
-      "imdb_votes": 521323
+      "imdb_votes": 521323,
+      "load": 0.89,
+      "intensity": 1.0
     },
     {
       "id": "273248",
@@ -13504,7 +14284,9 @@
       "director": "Quentin Tarantino",
       "imdb_id": "tt3460252",
       "imdb_rating": 7.8,
-      "imdb_votes": 736949
+      "imdb_votes": 736949,
+      "load": 1.0,
+      "intensity": 0.6
     },
     {
       "id": "4951",
@@ -13538,7 +14320,9 @@
       "director": "Gil Junger",
       "imdb_id": "tt0147800",
       "imdb_rating": 7.4,
-      "imdb_votes": 469169
+      "imdb_votes": 469169,
+      "load": 0.07,
+      "intensity": 0.0
     },
     {
       "id": "57800",
@@ -13573,7 +14357,9 @@
       "director": "Steve Martino, Michael Thurmeier",
       "imdb_id": "tt1667889",
       "imdb_rating": 6.5,
-      "imdb_votes": 248917
+      "imdb_votes": 248917,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "137113",
@@ -13607,7 +14393,9 @@
       "director": "Doug Liman",
       "imdb_id": "tt1631867",
       "imdb_rating": 7.9,
-      "imdb_votes": 823337
+      "imdb_votes": 823337,
+      "load": 0.53,
+      "intensity": 0.85
     },
     {
       "id": "447273",
@@ -13640,7 +14428,9 @@
       "director": "Marc Webb",
       "imdb_id": "tt6208148",
       "imdb_rating": 2.2,
-      "imdb_votes": 399700
+      "imdb_votes": 399700,
+      "load": 0.11,
+      "intensity": 0.2
     },
     {
       "id": "889737",
@@ -13674,7 +14464,9 @@
       "director": "Todd Phillips",
       "imdb_id": "tt11315808",
       "imdb_rating": 5.2,
-      "imdb_votes": 191533
+      "imdb_votes": 191533,
+      "load": 1.0,
+      "intensity": 0.95
     },
     {
       "id": "298618",
@@ -13709,7 +14501,9 @@
       "director": "Andy Muschietti",
       "imdb_id": "tt0439572",
       "imdb_rating": 6.6,
-      "imdb_votes": 254950
+      "imdb_votes": 254950,
+      "load": 0.58,
+      "intensity": 0.95
     },
     {
       "id": "500",
@@ -13742,7 +14536,9 @@
       "director": "Quentin Tarantino",
       "imdb_id": "tt0105236",
       "imdb_rating": 8.2,
-      "imdb_votes": 1189772
+      "imdb_votes": 1189772,
+      "load": 0.78,
+      "intensity": 0.95
     },
     {
       "id": "953",
@@ -13777,7 +14573,9 @@
       "director": "Eric Darnell, Tom McGrath",
       "imdb_id": "tt0351283",
       "imdb_rating": 7.0,
-      "imdb_votes": 491322
+      "imdb_votes": 491322,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "810",
@@ -13814,7 +14612,9 @@
       "director": "Chris Miller",
       "imdb_id": "tt0413267",
       "imdb_rating": 6.1,
-      "imdb_votes": 368287
+      "imdb_votes": 368287,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "1316092",
@@ -13847,7 +14647,9 @@
       "director": "Emerald Fennell",
       "imdb_id": "tt32897959",
       "imdb_rating": 6.1,
-      "imdb_votes": 98593
+      "imdb_votes": 98593,
+      "load": 0.45,
+      "intensity": 0.2
     },
     {
       "id": "181812",
@@ -13874,7 +14676,9 @@
       "director": "J.J. Abrams",
       "imdb_id": "tt2527338",
       "imdb_rating": 6.3,
-      "imdb_votes": 555697
+      "imdb_votes": 555697,
+      "load": 0.57,
+      "intensity": 0.95
     },
     {
       "id": "1771",
@@ -13908,7 +14712,9 @@
       "director": "Joe Johnston",
       "imdb_id": "tt0458339",
       "imdb_rating": 6.9,
-      "imdb_votes": 998035
+      "imdb_votes": 998035,
+      "load": 0.51,
+      "intensity": 0.95
     },
     {
       "id": "2105",
@@ -13941,7 +14747,9 @@
       "director": "Paul Weitz",
       "imdb_id": "tt0163651",
       "imdb_rating": 7.0,
-      "imdb_votes": 475682
+      "imdb_votes": 475682,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "285",
@@ -13975,7 +14783,9 @@
       "director": "Gore Verbinski",
       "imdb_id": "tt0449088",
       "imdb_rating": 7.2,
-      "imdb_votes": 758201
+      "imdb_votes": 758201,
+      "load": 0.46,
+      "intensity": 0.85
     },
     {
       "id": "426063",
@@ -14008,7 +14818,9 @@
       "director": "Robert Eggers",
       "imdb_id": "tt5040012",
       "imdb_rating": 7.1,
-      "imdb_votes": 285404
+      "imdb_votes": 285404,
+      "load": 0.49,
+      "intensity": 0.85
     },
     {
       "id": "417859",
@@ -14045,7 +14857,9 @@
       "director": "Chris Miller",
       "imdb_id": "tt0448694",
       "imdb_rating": 6.6,
-      "imdb_votes": 217354
+      "imdb_votes": 217354,
+      "load": 0.0,
+      "intensity": 0.25
     },
     {
       "id": "624860",
@@ -14080,7 +14894,9 @@
       "director": "Lana Wachowski",
       "imdb_id": "tt10838180",
       "imdb_rating": 5.6,
-      "imdb_votes": 309396
+      "imdb_votes": 309396,
+      "load": 0.59,
+      "intensity": 0.95
     },
     {
       "id": "474350",
@@ -14114,7 +14930,9 @@
       "director": "Andy Muschietti",
       "imdb_id": "tt7349950",
       "imdb_rating": 6.5,
-      "imdb_votes": 368397
+      "imdb_votes": 368397,
+      "load": 1.0,
+      "intensity": 1.0
     },
     {
       "id": "412117",
@@ -14152,7 +14970,9 @@
       "director": "Chris Renaud",
       "imdb_id": "tt5113040",
       "imdb_rating": 6.4,
-      "imdb_votes": 80906
+      "imdb_votes": 80906,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "508883",
@@ -14186,7 +15006,9 @@
       "director": "Hayao Miyazaki",
       "imdb_id": "tt6587046",
       "imdb_rating": 7.3,
-      "imdb_votes": 153406
+      "imdb_votes": 153406,
+      "load": 0.41,
+      "intensity": 0.35
     },
     {
       "id": "1891",
@@ -14220,7 +15042,9 @@
       "director": "Irvin Kershner",
       "imdb_id": "tt0080684",
       "imdb_rating": 8.7,
-      "imdb_votes": 1536332
+      "imdb_votes": 1536332,
+      "load": 0.51,
+      "intensity": 0.95
     },
     {
       "id": "1272837",
@@ -14254,7 +15078,9 @@
       "director": "Nia DaCosta",
       "imdb_id": "tt32141377",
       "imdb_rating": 7.2,
-      "imdb_votes": 138880
+      "imdb_votes": 138880,
+      "load": 0.86,
+      "intensity": 1.0
     },
     {
       "id": "4584",
@@ -14287,7 +15113,9 @@
       "director": "Ang Lee",
       "imdb_id": "tt0114388",
       "imdb_rating": 7.7,
-      "imdb_votes": 140216
+      "imdb_votes": 140216,
+      "load": 0.45,
+      "intensity": 0.2
     },
     {
       "id": "12153",
@@ -14320,7 +15148,9 @@
       "director": "Keenen Ivory Wayans",
       "imdb_id": "tt0381707",
       "imdb_rating": 6.0,
-      "imdb_votes": 205452
+      "imdb_votes": 205452,
+      "load": 0.31,
+      "intensity": 0.45
     },
     {
       "id": "257344",
@@ -14355,7 +15185,9 @@
       "director": "Chris Columbus",
       "imdb_id": "tt2120120",
       "imdb_rating": 5.6,
-      "imdb_votes": 185318
+      "imdb_votes": 185318,
+      "load": 0.25,
+      "intensity": 0.65
     },
     {
       "id": "18785",
@@ -14388,7 +15220,9 @@
       "director": "Todd Phillips",
       "imdb_id": "tt1119646",
       "imdb_rating": 7.7,
-      "imdb_votes": 952987
+      "imdb_votes": 952987,
+      "load": 0.08,
+      "intensity": 0.2
     },
     {
       "id": "1084199",
@@ -14422,7 +15256,9 @@
       "director": "Drew Hancock",
       "imdb_id": "tt26584495",
       "imdb_rating": 6.9,
-      "imdb_votes": 198475
+      "imdb_votes": 198475,
+      "load": 0.82,
+      "intensity": 1.0
     },
     {
       "id": "146",
@@ -14459,7 +15295,9 @@
       "director": "Ang Lee",
       "imdb_id": "tt0190332",
       "imdb_rating": 7.8,
-      "imdb_votes": 299105
+      "imdb_votes": 299105,
+      "load": 0.35,
+      "intensity": 0.5
     },
     {
       "id": "150689",
@@ -14496,7 +15334,9 @@
       "director": "Kenneth Branagh",
       "imdb_id": "tt1661199",
       "imdb_rating": 6.9,
-      "imdb_votes": 208084
+      "imdb_votes": 208084,
+      "load": 0.1,
+      "intensity": 0.0
     },
     {
       "id": "1032863",
@@ -14529,7 +15369,9 @@
       "director": "Claire Scanlon",
       "imdb_id": "tt22526100",
       "imdb_rating": 6.8,
-      "imdb_votes": 37909
+      "imdb_votes": 37909,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "1895",
@@ -14563,7 +15405,9 @@
       "director": "George Lucas",
       "imdb_id": "tt0121766",
       "imdb_rating": 7.7,
-      "imdb_votes": 940614
+      "imdb_votes": 940614,
+      "load": 0.57,
+      "intensity": 0.95
     },
     {
       "id": "207703",
@@ -14597,7 +15441,9 @@
       "director": "Matthew Vaughn",
       "imdb_id": "tt2802144",
       "imdb_rating": 7.7,
-      "imdb_votes": 788768
+      "imdb_votes": 788768,
+      "load": 0.33,
+      "intensity": 0.75
     },
     {
       "id": "753342",
@@ -14632,7 +15478,9 @@
       "director": "Ridley Scott",
       "imdb_id": "tt13287846",
       "imdb_rating": 6.3,
-      "imdb_votes": 193706
+      "imdb_votes": 193706,
+      "load": 1.0,
+      "intensity": 0.7
     },
     {
       "id": "260346",
@@ -14665,7 +15513,9 @@
       "director": "Olivier Megaton",
       "imdb_id": "tt2446042",
       "imdb_rating": 6.0,
-      "imdb_votes": 217813
+      "imdb_votes": 217813,
+      "load": 0.56,
+      "intensity": 1.0
     },
     {
       "id": "866398",
@@ -14701,7 +15551,9 @@
       "director": "David Ayer",
       "imdb_id": "tt15314262",
       "imdb_rating": 6.3,
-      "imdb_votes": 190031
+      "imdb_votes": 190031,
+      "load": 0.75,
+      "intensity": 1.0
     },
     {
       "id": "976573",
@@ -14736,7 +15588,9 @@
       "director": "Peter Sohn",
       "imdb_id": "tt15789038",
       "imdb_rating": 7.0,
-      "imdb_votes": 172041
+      "imdb_votes": 172041,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "567609",
@@ -14769,7 +15623,9 @@
       "director": "Matt Bettinelli-Olpin, Tyler Gillett",
       "imdb_id": "tt7798634",
       "imdb_rating": 6.9,
-      "imdb_votes": 272692
+      "imdb_votes": 272692,
+      "load": 0.12,
+      "intensity": 0.6
     },
     {
       "id": "18239",
@@ -14804,7 +15660,9 @@
       "director": "Chris Weitz",
       "imdb_id": "tt1259571",
       "imdb_rating": 4.8,
-      "imdb_votes": 330130
+      "imdb_votes": 330130,
+      "load": 0.39,
+      "intensity": 0.35
     },
     {
       "id": "787",
@@ -14839,7 +15697,9 @@
       "director": "Doug Liman",
       "imdb_id": "tt0356910",
       "imdb_rating": 6.5,
-      "imdb_votes": 607114
+      "imdb_votes": 607114,
+      "load": 0.5,
+      "intensity": 0.8
     },
     {
       "id": "246655",
@@ -14873,7 +15733,9 @@
       "director": "Bryan Singer",
       "imdb_id": "tt3385516",
       "imdb_rating": 6.8,
-      "imdb_votes": 504498
+      "imdb_votes": 504498,
+      "load": 0.63,
+      "intensity": 0.9
     },
     {
       "id": "436270",
@@ -14909,7 +15771,9 @@
       "director": "Jaume Collet-Serra",
       "imdb_id": "tt6443346",
       "imdb_rating": 6.1,
-      "imdb_votes": 311642
+      "imdb_votes": 311642,
+      "load": 0.52,
+      "intensity": 0.95
     },
     {
       "id": "81",
@@ -14943,7 +15807,9 @@
       "director": "Hayao Miyazaki",
       "imdb_id": "tt0087544",
       "imdb_rating": 8.0,
-      "imdb_votes": 200768
+      "imdb_votes": 200768,
+      "load": 0.12,
+      "intensity": 0.45
     },
     {
       "id": "438148",
@@ -14979,7 +15845,9 @@
       "director": "Kyle Balda",
       "imdb_id": "tt5113044",
       "imdb_rating": 6.5,
-      "imdb_votes": 110786
+      "imdb_votes": 110786,
+      "load": 0.04,
+      "intensity": 0.25
     },
     {
       "id": "675353",
@@ -15014,7 +15882,9 @@
       "director": "Jeff Fowler",
       "imdb_id": "tt12412888",
       "imdb_rating": 6.5,
-      "imdb_votes": 121254
+      "imdb_votes": 121254,
+      "load": 0.0,
+      "intensity": 0.35
     },
     {
       "id": "10144",
@@ -15048,7 +15918,9 @@
       "director": "John Musker, Ron Clements",
       "imdb_id": "tt0097757",
       "imdb_rating": 7.6,
-      "imdb_votes": 317579
+      "imdb_votes": 317579,
+      "load": 0.0,
+      "intensity": 0.1
     },
     {
       "id": "893723",
@@ -15085,7 +15957,9 @@
       "director": "Cal Brunker",
       "imdb_id": "tt15837338",
       "imdb_rating": 5.9,
-      "imdb_votes": 7008
+      "imdb_votes": 7008,
+      "load": 0.0,
+      "intensity": 0.4
     },
     {
       "id": "4922",
@@ -15119,7 +15993,9 @@
       "director": "David Fincher",
       "imdb_id": "tt0421715",
       "imdb_rating": 7.8,
-      "imdb_votes": 759546
+      "imdb_votes": 759546,
+      "load": 0.55,
+      "intensity": 0.25
     },
     {
       "id": "45243",
@@ -15151,7 +16027,9 @@
       "director": "Todd Phillips",
       "imdb_id": "tt1411697",
       "imdb_rating": 6.5,
-      "imdb_votes": 590738
+      "imdb_votes": 590738,
+      "load": 0.09,
+      "intensity": 0.2
     },
     {
       "id": "320288",
@@ -15186,7 +16064,9 @@
       "director": "Simon Kinberg",
       "imdb_id": "tt6565702",
       "imdb_rating": 5.7,
-      "imdb_votes": 237470
+      "imdb_votes": 237470,
+      "load": 0.48,
+      "intensity": 0.95
     },
     {
       "id": "1197306",
@@ -15219,7 +16099,9 @@
       "director": "David Ayer",
       "imdb_id": "tt9150192",
       "imdb_rating": 5.7,
-      "imdb_votes": 84135
+      "imdb_votes": 84135,
+      "load": 0.79,
+      "intensity": 1.0
     },
     {
       "id": "840464",
@@ -15254,7 +16136,9 @@
       "director": "Ric Roman Waugh",
       "imdb_id": "tt14850054",
       "imdb_rating": 5.2,
-      "imdb_votes": 51565
+      "imdb_votes": 51565,
+      "load": 0.73,
+      "intensity": 0.95
     },
     {
       "id": "1304313",
@@ -15287,7 +16171,9 @@
       "director": "Lee Cronin",
       "imdb_id": "tt32612507",
       "imdb_rating": 6.1,
-      "imdb_votes": 80109
+      "imdb_votes": 80109,
+      "load": 0.79,
+      "intensity": 1.0
     },
     {
       "id": "508947",
@@ -15323,7 +16209,9 @@
       "director": "Domee Shi",
       "imdb_id": "tt8097030",
       "imdb_rating": 6.9,
-      "imdb_votes": 179090
+      "imdb_votes": 179090,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "118340",
@@ -15357,7 +16245,9 @@
       "director": "James Gunn",
       "imdb_id": "tt2015381",
       "imdb_rating": 8.0,
-      "imdb_votes": 1395976
+      "imdb_votes": 1395976,
+      "load": 0.5,
+      "intensity": 0.95
     },
     {
       "id": "22794",
@@ -15391,7 +16281,9 @@
       "director": "Phil Lord, Christopher Miller",
       "imdb_id": "tt0844471",
       "imdb_rating": 6.9,
-      "imdb_votes": 292646
+      "imdb_votes": 292646,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "1236153",
@@ -15426,7 +16318,9 @@
       "director": "Timur Bekmambetov",
       "imdb_id": "tt31050594",
       "imdb_rating": 6.2,
-      "imdb_votes": 86338
+      "imdb_votes": 86338,
+      "load": 1.0,
+      "intensity": 1.0
     },
     {
       "id": "507086",
@@ -15460,7 +16354,9 @@
       "director": "Colin Trevorrow",
       "imdb_id": "tt8041270",
       "imdb_rating": 5.6,
-      "imdb_votes": 254152
+      "imdb_votes": 254152,
+      "load": 0.89,
+      "intensity": 0.95
     },
     {
       "id": "10198",
@@ -15495,7 +16391,9 @@
       "director": "Ron Clements, John Musker",
       "imdb_id": "tt0780521",
       "imdb_rating": 7.2,
-      "imdb_votes": 192326
+      "imdb_votes": 192326,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "2501",
@@ -15529,7 +16427,9 @@
       "director": "Doug Liman",
       "imdb_id": "tt0258463",
       "imdb_rating": 7.8,
-      "imdb_votes": 625824
+      "imdb_votes": 625824,
+      "load": 0.9,
+      "intensity": 1.0
     },
     {
       "id": "1359",
@@ -15568,7 +16468,9 @@
       "director": "Mary Harron",
       "imdb_id": "tt0144084",
       "imdb_rating": 7.6,
-      "imdb_votes": 867883
+      "imdb_votes": 867883,
+      "load": 0.94,
+      "intensity": 0.95
     },
     {
       "id": "73723",
@@ -15602,7 +16504,9 @@
       "director": "Chris Renaud",
       "imdb_id": "tt1482459",
       "imdb_rating": 6.4,
-      "imdb_votes": 147924
+      "imdb_votes": 147924,
+      "load": 0.0,
+      "intensity": 0.05
     },
     {
       "id": "746036",
@@ -15636,7 +16540,9 @@
       "director": "David Leitch",
       "imdb_id": "tt1684562",
       "imdb_rating": 6.8,
-      "imdb_votes": 278617
+      "imdb_votes": 278617,
+      "load": 0.0,
+      "intensity": 0.3
     },
     {
       "id": "194662",
@@ -15669,7 +16575,9 @@
       "director": "Alejandro G. Iñárritu",
       "imdb_id": "tt2562232",
       "imdb_rating": 7.7,
-      "imdb_votes": 707145
+      "imdb_votes": 707145,
+      "load": 0.3,
+      "intensity": 0.2
     },
     {
       "id": "1271",
@@ -15705,7 +16613,9 @@
       "director": "Zack Snyder",
       "imdb_id": "tt0416449",
       "imdb_rating": 7.6,
-      "imdb_votes": 926059
+      "imdb_votes": 926059,
+      "load": 0.49,
+      "intensity": 1.0
     },
     {
       "id": "615777",
@@ -15739,7 +16649,9 @@
       "director": "Damien Chazelle",
       "imdb_id": "tt10640346",
       "imdb_rating": 7.1,
-      "imdb_votes": 212432
+      "imdb_votes": 212432,
+      "load": 0.53,
+      "intensity": 0.2
     },
     {
       "id": "698687",
@@ -15774,7 +16686,9 @@
       "director": "Josh Cooley",
       "imdb_id": "tt8864596",
       "imdb_rating": 7.6,
-      "imdb_votes": 71182
+      "imdb_votes": 71182,
+      "load": 0.1,
+      "intensity": 0.3
     },
     {
       "id": "1011985",
@@ -15810,7 +16724,9 @@
       "director": "Mike Mitchell",
       "imdb_id": "tt21692408",
       "imdb_rating": 6.3,
-      "imdb_votes": 87620
+      "imdb_votes": 87620,
+      "load": 0.0,
+      "intensity": 0.25
     },
     {
       "id": "527774",
@@ -15847,7 +16763,9 @@
       "director": "Don Hall, Carlos López Estrada",
       "imdb_id": "tt5109280",
       "imdb_rating": 7.3,
-      "imdb_votes": 191624
+      "imdb_votes": 191624,
+      "load": 0.0,
+      "intensity": 0.5
     },
     {
       "id": "954",
@@ -15883,7 +16801,9 @@
       "director": "Brian De Palma",
       "imdb_id": "tt0117060",
       "imdb_rating": 7.2,
-      "imdb_votes": 527115
+      "imdb_votes": 527115,
+      "load": 0.52,
+      "intensity": 1.0
     },
     {
       "id": "170",
@@ -15918,7 +16838,9 @@
       "director": "Danny Boyle",
       "imdb_id": "tt0289043",
       "imdb_rating": 7.5,
-      "imdb_votes": 561376
+      "imdb_votes": 561376,
+      "load": 0.88,
+      "intensity": 1.0
     },
     {
       "id": "353486",
@@ -15956,7 +16878,9 @@
       "director": "Jake Kasdan",
       "imdb_id": "tt2283362",
       "imdb_rating": 6.9,
-      "imdb_votes": 517477
+      "imdb_votes": 517477,
+      "load": 0.1,
+      "intensity": 0.35
     },
     {
       "id": "980477",
@@ -15991,7 +16915,9 @@
       "director": "Jiao Zi",
       "imdb_id": "tt34956443",
       "imdb_rating": 7.9,
-      "imdb_votes": 26717
+      "imdb_votes": 26717,
+      "load": 0.23,
+      "intensity": 0.75
     },
     {
       "id": "446893",
@@ -16030,7 +16956,9 @@
       "director": "Walt Dohrn",
       "imdb_id": "tt6587640",
       "imdb_rating": 6.1,
-      "imdb_votes": 34159
+      "imdb_votes": 34159,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "49444",
@@ -16065,7 +16993,9 @@
       "director": "Jennifer Yuh Nelson",
       "imdb_id": "tt1302011",
       "imdb_rating": 7.3,
-      "imdb_votes": 367097
+      "imdb_votes": 367097,
+      "load": 0.0,
+      "intensity": 0.15
     },
     {
       "id": "1228246",
@@ -16098,7 +17028,9 @@
       "director": "Emma Tammi",
       "imdb_id": "tt30274401",
       "imdb_rating": 5.1,
-      "imdb_votes": 49876
+      "imdb_votes": 49876,
+      "load": 0.65,
+      "intensity": 1.0
     },
     {
       "id": "64690",
@@ -16132,7 +17064,9 @@
       "director": "Nicolas Winding Refn",
       "imdb_id": "tt0780504",
       "imdb_rating": 7.8,
-      "imdb_votes": 780348
+      "imdb_votes": 780348,
+      "load": 0.93,
+      "intensity": 0.95
     },
     {
       "id": "84892",
@@ -16164,7 +17098,9 @@
       "director": "Stephen Chbosky",
       "imdb_id": "tt1659337",
       "imdb_rating": 7.9,
-      "imdb_votes": 611644
+      "imdb_votes": 611644,
+      "load": 0.44,
+      "intensity": 0.3
     },
     {
       "id": "398978",
@@ -16198,7 +17134,9 @@
       "director": "Martin Scorsese",
       "imdb_id": "tt1302006",
       "imdb_rating": 7.8,
-      "imdb_votes": 484013
+      "imdb_votes": 484013,
+      "load": 1.0,
+      "intensity": 0.65
     },
     {
       "id": "122906",
@@ -16233,7 +17171,9 @@
       "director": "Richard Curtis",
       "imdb_id": "tt2194499",
       "imdb_rating": 7.8,
-      "imdb_votes": 447903
+      "imdb_votes": 447903,
+      "load": 0.41,
+      "intensity": 0.25
     },
     {
       "id": "54138",
@@ -16267,7 +17207,9 @@
       "director": "J.J. Abrams",
       "imdb_id": "tt1408101",
       "imdb_rating": 7.7,
-      "imdb_votes": 514351
+      "imdb_votes": 514351,
+      "load": 0.49,
+      "intensity": 0.85
     },
     {
       "id": "10192",
@@ -16304,7 +17246,9 @@
       "director": "Mike Mitchell",
       "imdb_id": "tt0892791",
       "imdb_rating": 6.4,
-      "imdb_votes": 252121
+      "imdb_votes": 252121,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "11395",
@@ -16339,7 +17283,9 @@
       "director": "John Pasquin",
       "imdb_id": "tt0111070",
       "imdb_rating": 6.6,
-      "imdb_votes": 150295
+      "imdb_votes": 150295,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "102651",
@@ -16375,7 +17321,9 @@
       "director": "Robert Stromberg",
       "imdb_id": "tt1587310",
       "imdb_rating": 6.9,
-      "imdb_votes": 430496
+      "imdb_votes": 430496,
+      "load": 0.0,
+      "intensity": 0.3
     },
     {
       "id": "13475",
@@ -16409,7 +17357,9 @@
       "director": "J.J. Abrams",
       "imdb_id": "tt0796366",
       "imdb_rating": 7.9,
-      "imdb_votes": 643561
+      "imdb_votes": 643561,
+      "load": 0.52,
+      "intensity": 0.95
     },
     {
       "id": "1241982",
@@ -16445,7 +17395,9 @@
       "director": "David G. Derrick Jr., Jason Hand, Dana Ledoux Miller",
       "imdb_id": "tt13622970",
       "imdb_rating": 6.3,
-      "imdb_votes": 132041
+      "imdb_votes": 132041,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "50620",
@@ -16479,7 +17431,9 @@
       "director": "Bill Condon",
       "imdb_id": "tt1673434",
       "imdb_rating": 5.6,
-      "imdb_votes": 288916
+      "imdb_votes": 288916,
+      "load": 0.38,
+      "intensity": 0.25
     },
     {
       "id": "579974",
@@ -16515,7 +17469,9 @@
       "director": "S. S. Rajamouli",
       "imdb_id": "tt8178634",
       "imdb_rating": 7.8,
-      "imdb_votes": 229562
+      "imdb_votes": 229562,
+      "load": 0.92,
+      "intensity": 0.7
     },
     {
       "id": "675445",
@@ -16553,7 +17509,9 @@
       "director": "Cal Brunker",
       "imdb_id": "tt11832046",
       "imdb_rating": 6.1,
-      "imdb_votes": 10183
+      "imdb_votes": 10183,
+      "load": 0.0,
+      "intensity": 0.25
     },
     {
       "id": "653346",
@@ -16587,7 +17545,9 @@
       "director": "Wes Ball",
       "imdb_id": "tt11389872",
       "imdb_rating": 6.8,
-      "imdb_votes": 174576
+      "imdb_votes": 174576,
+      "load": 0.58,
+      "intensity": 0.95
     },
     {
       "id": "11224",
@@ -16623,7 +17583,9 @@
       "director": "Clyde Geronimi, Wilfred Jackson, Hamilton Luske",
       "imdb_id": "tt0042332",
       "imdb_rating": 7.3,
-      "imdb_votes": 190811
+      "imdb_votes": 190811,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "762509",
@@ -16657,7 +17619,9 @@
       "director": "Barry Jenkins",
       "imdb_id": "tt13186482",
       "imdb_rating": 6.6,
-      "imdb_votes": 85928
+      "imdb_votes": 85928,
+      "load": 0.0,
+      "intensity": 0.05
     },
     {
       "id": "10515",
@@ -16693,7 +17657,9 @@
       "director": "Hayao Miyazaki",
       "imdb_id": "tt0092067",
       "imdb_rating": 8.0,
-      "imdb_votes": 202257
+      "imdb_votes": 202257,
+      "load": 0.0,
+      "intensity": 0.5
     },
     {
       "id": "1543469",
@@ -16723,7 +17689,9 @@
       "director": "Shana Feste",
       "imdb_id": "tt38213251",
       "imdb_rating": 5.5,
-      "imdb_votes": 8177
+      "imdb_votes": 8177,
+      "load": 0.93,
+      "intensity": 0.9
     },
     {
       "id": "149871",
@@ -16757,7 +17725,9 @@
       "director": "Isao Takahata",
       "imdb_id": "tt2576852",
       "imdb_rating": 8.0,
-      "imdb_votes": 63874
+      "imdb_votes": 63874,
+      "load": 0.46,
+      "intensity": 0.35
     },
     {
       "id": "68726",
@@ -16791,7 +17761,9 @@
       "director": "Guillermo del Toro",
       "imdb_id": "tt1663662",
       "imdb_rating": 6.9,
-      "imdb_votes": 567825
+      "imdb_votes": 567825,
+      "load": 0.54,
+      "intensity": 0.95
     },
     {
       "id": "493529",
@@ -16825,7 +17797,9 @@
       "director": "Jonathan Goldstein, John Francis Daley",
       "imdb_id": "tt2906216",
       "imdb_rating": 7.2,
-      "imdb_votes": 281354
+      "imdb_votes": 281354,
+      "load": 0.15,
+      "intensity": 0.35
     },
     {
       "id": "1291608",
@@ -16860,7 +17834,9 @@
       "director": "Aditya Dhar",
       "imdb_id": "tt33014583",
       "imdb_rating": 8.2,
-      "imdb_votes": 154807
+      "imdb_votes": 154807,
+      "load": 1.0,
+      "intensity": 1.0
     },
     {
       "id": "799583",
@@ -16894,7 +17870,9 @@
       "director": "Guy Ritchie",
       "imdb_id": "tt5177120",
       "imdb_rating": 6.8,
-      "imdb_votes": 179695
+      "imdb_votes": 179695,
+      "load": 0.3,
+      "intensity": 0.8
     },
     {
       "id": "620",
@@ -16927,7 +17905,9 @@
       "director": "Ivan Reitman",
       "imdb_id": "tt0087332",
       "imdb_rating": 7.8,
-      "imdb_votes": 495328
+      "imdb_votes": 495328,
+      "load": 0.1,
+      "intensity": 0.25
     },
     {
       "id": "884605",
@@ -16962,7 +17942,9 @@
       "director": "Gene Stupnitsky",
       "imdb_id": "tt15671028",
       "imdb_rating": 6.3,
-      "imdb_votes": 225713
+      "imdb_votes": 225713,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "337167",
@@ -16994,7 +17976,9 @@
       "director": "James Foley",
       "imdb_id": "tt4477536",
       "imdb_rating": 4.6,
-      "imdb_votes": 85541
+      "imdb_votes": 85541,
+      "load": 0.37,
+      "intensity": 0.2
     },
     {
       "id": "926393",
@@ -17029,7 +18013,9 @@
       "director": "Antoine Fuqua",
       "imdb_id": "tt17024450",
       "imdb_rating": 6.8,
-      "imdb_votes": 168401
+      "imdb_votes": 168401,
+      "load": 0.76,
+      "intensity": 1.0
     },
     {
       "id": "453",
@@ -17063,7 +18049,9 @@
       "director": "Ron Howard",
       "imdb_id": "tt0268978",
       "imdb_rating": 8.2,
-      "imdb_votes": 1070480
+      "imdb_votes": 1070480,
+      "load": 0.45,
+      "intensity": 0.2
     },
     {
       "id": "1893",
@@ -17098,7 +18086,9 @@
       "director": "George Lucas",
       "imdb_id": "tt0120915",
       "imdb_rating": 6.5,
-      "imdb_votes": 945280
+      "imdb_votes": 945280,
+      "load": 0.55,
+      "intensity": 0.95
     },
     {
       "id": "408",
@@ -17133,7 +18123,9 @@
       "director": "David Hand",
       "imdb_id": "tt0029583",
       "imdb_rating": 7.6,
-      "imdb_votes": 242059
+      "imdb_votes": 242059,
+      "load": 0.0,
+      "intensity": 0.1
     },
     {
       "id": "1148365",
@@ -17168,7 +18160,9 @@
       "director": "Sam Hargrave",
       "imdb_id": "tt28498219",
       "imdb_rating": 5.6,
-      "imdb_votes": 16274
+      "imdb_votes": 16274,
+      "load": 0.02,
+      "intensity": 0.5
     },
     {
       "id": "508943",
@@ -17205,7 +18199,9 @@
       "director": "Enrico Casarosa",
       "imdb_id": "tt12801262",
       "imdb_rating": 7.4,
-      "imdb_votes": 230656
+      "imdb_votes": 230656,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "531428",
@@ -17238,7 +18234,9 @@
       "director": "Céline Sciamma",
       "imdb_id": "tt8613070",
       "imdb_rating": 8.0,
-      "imdb_votes": 131987
+      "imdb_votes": 131987,
+      "load": 0.4,
+      "intensity": 0.2
     },
     {
       "id": "823219",
@@ -17275,7 +18273,9 @@
       "director": "Gints Zilbalodis",
       "imdb_id": "tt4772188",
       "imdb_rating": 7.8,
-      "imdb_votes": 156839
+      "imdb_votes": 156839,
+      "load": 0.0,
+      "intensity": 0.2
     },
     {
       "id": "1306368",
@@ -17309,7 +18309,9 @@
       "director": "Joe Carnahan",
       "imdb_id": "tt32642706",
       "imdb_rating": 6.7,
-      "imdb_votes": 152988
+      "imdb_votes": 152988,
+      "load": 0.78,
+      "intensity": 1.0
     },
     {
       "id": "262500",
@@ -17345,7 +18347,9 @@
       "director": "Robert Schwentke",
       "imdb_id": "tt2908446",
       "imdb_rating": 6.2,
-      "imdb_votes": 276241
+      "imdb_votes": 276241,
+      "load": 0.8,
+      "intensity": 1.0
     },
     {
       "id": "335787",
@@ -17381,7 +18385,9 @@
       "director": "Ruben Fleischer",
       "imdb_id": "tt1464335",
       "imdb_rating": 6.3,
-      "imdb_votes": 311425
+      "imdb_votes": 311425,
+      "load": 0.59,
+      "intensity": 1.0
     },
     {
       "id": "44896",
@@ -17417,7 +18423,9 @@
       "director": "Gore Verbinski",
       "imdb_id": "tt1192628",
       "imdb_rating": 7.3,
-      "imdb_votes": 327021
+      "imdb_votes": 327021,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "15512",
@@ -17453,7 +18461,9 @@
       "director": "Conrad Vernon, Rob Letterman",
       "imdb_id": "tt0892782",
       "imdb_rating": 6.4,
-      "imdb_votes": 193152
+      "imdb_votes": 193152,
+      "load": 0.06,
+      "intensity": 0.3
     },
     {
       "id": "558449",
@@ -17487,7 +18497,9 @@
       "director": "Ridley Scott",
       "imdb_id": "tt9218128",
       "imdb_rating": 6.4,
-      "imdb_votes": 319016
+      "imdb_votes": 319016,
+      "load": 0.54,
+      "intensity": 0.8
     },
     {
       "id": "324849",
@@ -17524,7 +18536,9 @@
       "director": "Chris McKay",
       "imdb_id": "tt4116284",
       "imdb_rating": 7.3,
-      "imdb_votes": 199894
+      "imdb_votes": 199894,
+      "load": 0.0,
+      "intensity": 0.15
     },
     {
       "id": "798645",
@@ -17558,7 +18572,9 @@
       "director": "Edgar Wright",
       "imdb_id": "tt14107334",
       "imdb_rating": 6.3,
-      "imdb_votes": 129399
+      "imdb_votes": 129399,
+      "load": 0.85,
+      "intensity": 1.0
     },
     {
       "id": "337404",
@@ -17592,7 +18608,9 @@
       "director": "Craig Gillespie",
       "imdb_id": "tt3228774",
       "imdb_rating": 7.3,
-      "imdb_votes": 304389
+      "imdb_votes": 304389,
+      "load": 0.4,
+      "intensity": 0.45
     },
     {
       "id": "16859",
@@ -17626,7 +18644,9 @@
       "director": "Hayao Miyazaki",
       "imdb_id": "tt0097814",
       "imdb_rating": 7.8,
-      "imdb_votes": 194435
+      "imdb_votes": 194435,
+      "load": 0.0,
+      "intensity": 0.1
     },
     {
       "id": "214756",
@@ -17661,7 +18681,9 @@
       "director": "Seth MacFarlane",
       "imdb_id": "tt2637276",
       "imdb_rating": 6.3,
-      "imdb_votes": 268924
+      "imdb_votes": 268924,
+      "load": 0.13,
+      "intensity": 0.25
     },
     {
       "id": "503919",
@@ -17695,7 +18717,9 @@
       "director": "Robert Eggers",
       "imdb_id": "tt7984734",
       "imdb_rating": 7.3,
-      "imdb_votes": 315216
+      "imdb_votes": 315216,
+      "load": 0.76,
+      "intensity": 0.75
     },
     {
       "id": "81188",
@@ -17731,7 +18755,9 @@
       "director": "Peter Ramsey",
       "imdb_id": "tt1446192",
       "imdb_rating": 7.2,
-      "imdb_votes": 213429
+      "imdb_votes": 213429,
+      "load": 0.0,
+      "intensity": 0.4
     },
     {
       "id": "165",
@@ -17766,7 +18792,9 @@
       "director": "Robert Zemeckis",
       "imdb_id": "tt0096874",
       "imdb_rating": 7.8,
-      "imdb_votes": 634753
+      "imdb_votes": 634753,
+      "load": 0.26,
+      "intensity": 0.45
     },
     {
       "id": "259316",
@@ -17799,7 +18827,9 @@
       "director": "David Yates",
       "imdb_id": "tt3183660",
       "imdb_rating": 7.2,
-      "imdb_votes": 549239
+      "imdb_votes": 549239,
+      "load": 0.39,
+      "intensity": 0.55
     },
     {
       "id": "950",
@@ -17835,7 +18865,9 @@
       "director": "Carlos Saldanha",
       "imdb_id": "tt0438097",
       "imdb_rating": 6.8,
-      "imdb_votes": 324899
+      "imdb_votes": 324899,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "1593",
@@ -17870,7 +18902,9 @@
       "director": "Shawn Levy",
       "imdb_id": "tt0477347",
       "imdb_rating": 6.5,
-      "imdb_votes": 420401
+      "imdb_votes": 420401,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "460458",
@@ -17905,7 +18939,9 @@
       "director": "Johannes Roberts",
       "imdb_id": "tt6920084",
       "imdb_rating": 5.2,
-      "imdb_votes": 75949
+      "imdb_votes": 75949,
+      "load": 0.56,
+      "intensity": 1.0
     },
     {
       "id": "438695",
@@ -17941,7 +18977,9 @@
       "director": "Garth Jennings",
       "imdb_id": "tt6467266",
       "imdb_rating": 7.3,
-      "imdb_votes": 105377
+      "imdb_votes": 105377,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "56292",
@@ -17978,7 +19016,9 @@
       "director": "Brad Bird",
       "imdb_id": "tt1229238",
       "imdb_rating": 7.4,
-      "imdb_votes": 572383
+      "imdb_votes": 572383,
+      "load": 0.59,
+      "intensity": 1.0
     },
     {
       "id": "181533",
@@ -18011,7 +19051,9 @@
       "director": "Shawn Levy",
       "imdb_id": "tt2692250",
       "imdb_rating": 6.2,
-      "imdb_votes": 153872
+      "imdb_votes": 153872,
+      "load": 0.0,
+      "intensity": 0.1
     },
     {
       "id": "527435",
@@ -18046,7 +19088,9 @@
       "director": "Clay Kaytis",
       "imdb_id": "tt2990140",
       "imdb_rating": 7.0,
-      "imdb_votes": 96398
+      "imdb_votes": 96398,
+      "load": 0.0,
+      "intensity": 0.1
     },
     {
       "id": "47933",
@@ -18076,7 +19120,9 @@
       "director": "Roland Emmerich",
       "imdb_id": "tt1628841",
       "imdb_rating": 5.2,
-      "imdb_votes": 202939
+      "imdb_votes": 202939,
+      "load": 0.5,
+      "intensity": 0.95
     },
     {
       "id": "11544",
@@ -18112,7 +19158,9 @@
       "director": "Dean DeBlois, Chris Sanders",
       "imdb_id": "tt0275847",
       "imdb_rating": 7.4,
-      "imdb_votes": 249009
+      "imdb_votes": 249009,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "115",
@@ -18145,7 +19193,9 @@
       "director": "Joel Coen, Ethan Coen",
       "imdb_id": "tt0118715",
       "imdb_rating": 8.1,
-      "imdb_votes": 929587
+      "imdb_votes": 929587,
+      "load": 0.34,
+      "intensity": 0.45
     },
     {
       "id": "254",
@@ -18179,7 +19229,9 @@
       "director": "Peter Jackson",
       "imdb_id": "tt0360717",
       "imdb_rating": 7.2,
-      "imdb_votes": 477535
+      "imdb_votes": 477535,
+      "load": 0.67,
+      "intensity": 0.8
     },
     {
       "id": "710",
@@ -18213,7 +19265,9 @@
       "director": "Martin Campbell",
       "imdb_id": "tt0113189",
       "imdb_rating": 7.2,
-      "imdb_votes": 291633
+      "imdb_votes": 291633,
+      "load": 0.58,
+      "intensity": 1.0
     },
     {
       "id": "300668",
@@ -18246,7 +19300,9 @@
       "director": "Alex Garland",
       "imdb_id": "tt2798920",
       "imdb_rating": 6.8,
-      "imdb_votes": 401503
+      "imdb_votes": 401503,
+      "load": 0.63,
+      "intensity": 0.95
     },
     {
       "id": "920",
@@ -18282,7 +19338,9 @@
       "director": "John Lasseter",
       "imdb_id": "tt0317219",
       "imdb_rating": 7.3,
-      "imdb_votes": 556007
+      "imdb_votes": 556007,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "666277",
@@ -18315,7 +19373,9 @@
       "director": "Celine Song",
       "imdb_id": "tt13238346",
       "imdb_rating": 7.8,
-      "imdb_votes": 181132
+      "imdb_votes": 181132,
+      "load": 0.3,
+      "intensity": 0.1
     },
     {
       "id": "330459",
@@ -18349,7 +19409,9 @@
       "director": "Gareth Edwards",
       "imdb_id": "tt3748528",
       "imdb_rating": 7.8,
-      "imdb_votes": 771067
+      "imdb_votes": 771067,
+      "load": 0.54,
+      "intensity": 0.95
     },
     {
       "id": "552524",
@@ -18383,7 +19445,9 @@
       "director": "Dean Fleischer Camp",
       "imdb_id": "tt11655566",
       "imdb_rating": 6.7,
-      "imdb_votes": 100011
+      "imdb_votes": 100011,
+      "load": 0.06,
+      "intensity": 0.1
     },
     {
       "id": "257211",
@@ -18416,7 +19480,9 @@
       "director": "Nancy Meyers",
       "imdb_id": "tt2361509",
       "imdb_rating": 7.1,
-      "imdb_votes": 317985
+      "imdb_votes": 317985,
+      "load": 0.1,
+      "intensity": 0.1
     },
     {
       "id": "1131943",
@@ -18448,7 +19514,9 @@
       "director": "David O. Russell",
       "imdb_id": "tt24818230",
       "imdb_rating": 5.5,
-      "imdb_votes": 9784
+      "imdb_votes": 9784,
+      "load": 0.27,
+      "intensity": 0.2
     },
     {
       "id": "38700",
@@ -18485,7 +19553,9 @@
       "director": "Bilall Fallah, Adil El Arbi",
       "imdb_id": "tt1502397",
       "imdb_rating": 6.5,
-      "imdb_votes": 201104
+      "imdb_votes": 201104,
+      "load": 0.81,
+      "intensity": 1.0
     },
     {
       "id": "646380",
@@ -18519,7 +19589,9 @@
       "director": "Adam McKay",
       "imdb_id": "tt11286314",
       "imdb_rating": 7.1,
-      "imdb_votes": 687864
+      "imdb_votes": 687864,
+      "load": 0.56,
+      "intensity": 0.35
     },
     {
       "id": "12429",
@@ -18553,7 +19625,9 @@
       "director": "Hayao Miyazaki",
       "imdb_id": "tt0876563",
       "imdb_rating": 7.6,
-      "imdb_votes": 191201
+      "imdb_votes": 191201,
+      "load": 0.0,
+      "intensity": 0.1
     },
     {
       "id": "522627",
@@ -18587,7 +19661,9 @@
       "director": "Guy Ritchie",
       "imdb_id": "tt8367814",
       "imdb_rating": 7.8,
-      "imdb_votes": 474167
+      "imdb_votes": 474167,
+      "load": 0.33,
+      "intensity": 0.45
     },
     {
       "id": "929590",
@@ -18621,7 +19697,9 @@
       "director": "Alex Garland",
       "imdb_id": "tt17279496",
       "imdb_rating": 7.0,
-      "imdb_votes": 277643
+      "imdb_votes": 277643,
+      "load": 0.66,
+      "intensity": 1.0
     },
     {
       "id": "1368",
@@ -18655,7 +19733,9 @@
       "director": "Ted Kotcheff",
       "imdb_id": "tt0083944",
       "imdb_rating": 7.7,
-      "imdb_votes": 309203
+      "imdb_votes": 309203,
+      "load": 0.66,
+      "intensity": 1.0
     },
     {
       "id": "1240889",
@@ -18690,7 +19770,9 @@
       "director": "Jane Schoenbrun",
       "imdb_id": "tt35298123",
       "imdb_rating": 6.4,
-      "imdb_votes": 29797
+      "imdb_votes": 29797,
+      "load": 0.02,
+      "intensity": 0.4
     },
     {
       "id": "137",
@@ -18725,7 +19807,9 @@
       "director": "Harold Ramis",
       "imdb_id": "tt0107048",
       "imdb_rating": 8.0,
-      "imdb_votes": 744907
+      "imdb_votes": 744907,
+      "load": 0.0,
+      "intensity": 0.05
     },
     {
       "id": "310",
@@ -18758,7 +19842,9 @@
       "director": "Tom Shadyac",
       "imdb_id": "tt0315327",
       "imdb_rating": 6.8,
-      "imdb_votes": 479143
+      "imdb_votes": 479143,
+      "load": 0.09,
+      "intensity": 0.25
     },
     {
       "id": "467244",
@@ -18792,7 +19878,9 @@
       "director": "Jonathan Glazer",
       "imdb_id": "tt7160372",
       "imdb_rating": 7.3,
-      "imdb_votes": 195369
+      "imdb_votes": 195369,
+      "load": 0.9,
+      "intensity": 0.7
     },
     {
       "id": "1084736",
@@ -18826,7 +19914,9 @@
       "director": "Alexandre de La Patellière, Matthieu Delaporte",
       "imdb_id": "tt26446278",
       "imdb_rating": 7.6,
-      "imdb_votes": 52026
+      "imdb_votes": 52026,
+      "load": 0.64,
+      "intensity": 0.8
     },
     {
       "id": "18360",
@@ -18862,7 +19952,9 @@
       "director": "Shawn Levy",
       "imdb_id": "tt1078912",
       "imdb_rating": 6.0,
-      "imdb_votes": 234381
+      "imdb_votes": 234381,
+      "load": 0.0,
+      "intensity": 0.4
     },
     {
       "id": "287947",
@@ -18898,7 +19990,9 @@
       "director": "David F. Sandberg",
       "imdb_id": "tt0448115",
       "imdb_rating": 7.0,
-      "imdb_votes": 421983
+      "imdb_votes": 421983,
+      "load": 0.14,
+      "intensity": 0.55
     },
     {
       "id": "7451",
@@ -18935,7 +20029,9 @@
       "director": "Rob Cohen",
       "imdb_id": "tt0295701",
       "imdb_rating": 5.9,
-      "imdb_votes": 196126
+      "imdb_votes": 196126,
+      "load": 0.91,
+      "intensity": 1.0
     },
     {
       "id": "726209",
@@ -18969,7 +20065,9 @@
       "director": "Sam Esmail",
       "imdb_id": "tt12747748",
       "imdb_rating": 6.4,
-      "imdb_votes": 251230
+      "imdb_votes": 251230,
+      "load": 1.0,
+      "intensity": 0.9
     },
     {
       "id": "501929",
@@ -19003,7 +20101,9 @@
       "director": "Mike Rianda",
       "imdb_id": "tt7979580",
       "imdb_rating": 7.6,
-      "imdb_votes": 146505
+      "imdb_votes": 146505,
+      "load": 0.0,
+      "intensity": 0.2
     },
     {
       "id": "1198994",
@@ -19037,7 +20137,9 @@
       "director": "Sam Raimi",
       "imdb_id": "tt8036976",
       "imdb_rating": 6.7,
-      "imdb_votes": 167122
+      "imdb_votes": 167122,
+      "load": 0.43,
+      "intensity": 0.9
     },
     {
       "id": "98566",
@@ -19072,7 +20174,9 @@
       "director": "Jonathan Liebesman",
       "imdb_id": "tt1291150",
       "imdb_rating": 5.8,
-      "imdb_votes": 233249
+      "imdb_votes": 233249,
+      "load": 0.19,
+      "intensity": 0.75
     },
     {
       "id": "75656",
@@ -19108,7 +20212,9 @@
       "director": "Louis Leterrier",
       "imdb_id": "tt1670345",
       "imdb_rating": 7.2,
-      "imdb_votes": 783083
+      "imdb_votes": 783083,
+      "load": 0.84,
+      "intensity": 0.95
     },
     {
       "id": "420817",
@@ -19144,7 +20250,9 @@
       "director": "Guy Ritchie",
       "imdb_id": "tt6139732",
       "imdb_rating": 6.9,
-      "imdb_votes": 322013
+      "imdb_votes": 322013,
+      "load": 0.0,
+      "intensity": 0.1
     },
     {
       "id": "1159831",
@@ -19178,7 +20286,9 @@
       "director": "Maggie Gyllenhaal",
       "imdb_id": "tt30851137",
       "imdb_rating": 5.6,
-      "imdb_votes": 41704
+      "imdb_votes": 41704,
+      "load": 0.67,
+      "intensity": 1.0
     },
     {
       "id": "50619",
@@ -19212,7 +20322,9 @@
       "director": "Bill Condon",
       "imdb_id": "tt1324999",
       "imdb_rating": 5.0,
-      "imdb_votes": 279941
+      "imdb_votes": 279941,
+      "load": 0.19,
+      "intensity": 0.35
     },
     {
       "id": "32657",
@@ -19247,7 +20359,9 @@
       "director": "Chris Columbus",
       "imdb_id": "tt0814255",
       "imdb_rating": 5.9,
-      "imdb_votes": 219731
+      "imdb_votes": 219731,
+      "load": 0.09,
+      "intensity": 0.3
     },
     {
       "id": "602",
@@ -19281,7 +20395,9 @@
       "director": "Roland Emmerich",
       "imdb_id": "tt0116629",
       "imdb_rating": 7.0,
-      "imdb_votes": 658140
+      "imdb_votes": 658140,
+      "load": 0.58,
+      "intensity": 0.95
     },
     {
       "id": "381288",
@@ -19314,7 +20430,9 @@
       "director": "M. Night Shyamalan",
       "imdb_id": "tt4972582",
       "imdb_rating": 7.3,
-      "imdb_votes": 637026
+      "imdb_votes": 637026,
+      "load": 0.69,
+      "intensity": 1.0
     },
     {
       "id": "141",
@@ -19348,7 +20466,9 @@
       "director": "Richard Kelly",
       "imdb_id": "tt0246578",
       "imdb_rating": 8.0,
-      "imdb_votes": 927187
+      "imdb_votes": 927187,
+      "load": 0.83,
+      "intensity": 0.65
     },
     {
       "id": "10764",
@@ -19382,7 +20502,9 @@
       "director": "Marc Forster",
       "imdb_id": "tt0830515",
       "imdb_rating": 6.5,
-      "imdb_votes": 507888
+      "imdb_votes": 507888,
+      "load": 0.5,
+      "intensity": 1.0
     },
     {
       "id": "660",
@@ -19416,7 +20538,9 @@
       "director": "Terence Young",
       "imdb_id": "tt0059800",
       "imdb_rating": 6.9,
-      "imdb_votes": 141071
+      "imdb_votes": 141071,
+      "load": 0.58,
+      "intensity": 1.0
     },
     {
       "id": "345940",
@@ -19451,7 +20575,9 @@
       "director": "Jon Turteltaub",
       "imdb_id": "tt4779682",
       "imdb_rating": 5.7,
-      "imdb_votes": 234461
+      "imdb_votes": 234461,
+      "load": 0.58,
+      "intensity": 1.0
     },
     {
       "id": "1734",
@@ -19485,7 +20611,9 @@
       "director": "Stephen Sommers",
       "imdb_id": "tt0209163",
       "imdb_rating": 6.4,
-      "imdb_votes": 373765
+      "imdb_votes": 373765,
+      "load": 0.33,
+      "intensity": 0.85
     },
     {
       "id": "6114",
@@ -19518,7 +20646,9 @@
       "director": "Francis Ford Coppola",
       "imdb_id": "tt0103874",
       "imdb_rating": 7.4,
-      "imdb_votes": 274268
+      "imdb_votes": 274268,
+      "load": 0.33,
+      "intensity": 0.6
     },
     {
       "id": "8358",
@@ -19551,7 +20681,9 @@
       "director": "Robert Zemeckis",
       "imdb_id": "tt0162222",
       "imdb_rating": 7.8,
-      "imdb_votes": 701387
+      "imdb_votes": 701387,
+      "load": 0.58,
+      "intensity": 0.5
     },
     {
       "id": "10528",
@@ -19585,7 +20717,9 @@
       "director": "Guy Ritchie",
       "imdb_id": "tt0988045",
       "imdb_rating": 7.5,
-      "imdb_votes": 714761
+      "imdb_votes": 714761,
+      "load": 0.88,
+      "intensity": 1.0
     },
     {
       "id": "343668",
@@ -19619,7 +20753,9 @@
       "director": "Matthew Vaughn",
       "imdb_id": "tt4649466",
       "imdb_rating": 6.7,
-      "imdb_votes": 408804
+      "imdb_votes": 408804,
+      "load": 0.37,
+      "intensity": 0.75
     },
     {
       "id": "12092",
@@ -19655,7 +20791,9 @@
       "director": "Clyde Geronimi, Wilfred Jackson, Hamilton Luske",
       "imdb_id": "tt0043274",
       "imdb_rating": 7.3,
-      "imdb_votes": 170033
+      "imdb_votes": 170033,
+      "load": 0.0,
+      "intensity": 0.2
     },
     {
       "id": "280217",
@@ -19691,7 +20829,9 @@
       "director": "Mike Mitchell",
       "imdb_id": "tt3513498",
       "imdb_rating": 6.5,
-      "imdb_votes": 87979
+      "imdb_votes": 87979,
+      "load": 0.0,
+      "intensity": 0.25
     },
     {
       "id": "615",
@@ -19723,7 +20863,9 @@
       "director": "Mel Gibson",
       "imdb_id": "tt0335345",
       "imdb_rating": 7.3,
-      "imdb_votes": 279067
+      "imdb_votes": 279067,
+      "load": 0.57,
+      "intensity": 0.4
     },
     {
       "id": "568160",
@@ -19760,7 +20902,9 @@
       "director": "Makoto Shinkai",
       "imdb_id": "tt9426210",
       "imdb_rating": 7.5,
-      "imdb_votes": 73896
+      "imdb_votes": 73896,
+      "load": 0.22,
+      "intensity": 0.15
     },
     {
       "id": "1801852",
@@ -19789,7 +20933,9 @@
       "director": "John Tartaglia",
       "imdb_id": "tt50901529",
       "imdb_rating": 6.3,
-      "imdb_votes": 75
+      "imdb_votes": 75,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "639988",
@@ -19824,7 +20970,9 @@
       "director": "Park Chan-wook",
       "imdb_id": "tt1527793",
       "imdb_rating": 7.5,
-      "imdb_votes": 80625
+      "imdb_votes": 80625,
+      "load": 0.66,
+      "intensity": 0.75
     },
     {
       "id": "1265609",
@@ -19858,7 +21006,9 @@
       "director": "Patrick Hughes",
       "imdb_id": "tt15940132",
       "imdb_rating": 6.3,
-      "imdb_votes": 126428
+      "imdb_votes": 126428,
+      "load": 0.77,
+      "intensity": 1.0
     },
     {
       "id": "9470",
@@ -19893,7 +21043,9 @@
       "director": "Stephen Chow",
       "imdb_id": "tt0373074",
       "imdb_rating": 7.7,
-      "imdb_votes": 167766
+      "imdb_votes": 167766,
+      "load": 0.23,
+      "intensity": 0.8
     },
     {
       "id": "1567937",
@@ -19919,7 +21071,9 @@
       "director": "Han Yan",
       "imdb_id": "tt38775487",
       "imdb_rating": 6.9,
-      "imdb_votes": 679
+      "imdb_votes": 679,
+      "load": 0.88,
+      "intensity": 0.65
     },
     {
       "id": "11104",
@@ -19954,7 +21108,9 @@
       "director": "Wong Kar-wai",
       "imdb_id": "tt0109424",
       "imdb_rating": 7.9,
-      "imdb_votes": 115646
+      "imdb_votes": 115646,
+      "load": 0.09,
+      "intensity": 0.0
     },
     {
       "id": "591",
@@ -19988,7 +21144,9 @@
       "director": "Ron Howard",
       "imdb_id": "tt0382625",
       "imdb_rating": 6.7,
-      "imdb_votes": 493258
+      "imdb_votes": 493258,
+      "load": 1.0,
+      "intensity": 0.9
     },
     {
       "id": "275",
@@ -20022,7 +21180,9 @@
       "director": "Joel Coen",
       "imdb_id": "tt0116282",
       "imdb_rating": 8.1,
-      "imdb_votes": 804956
+      "imdb_votes": 804956,
+      "load": 0.93,
+      "intensity": 0.95
     },
     {
       "id": "1430077",
@@ -20055,7 +21215,9 @@
       "director": "Damian McCarthy",
       "imdb_id": "tt35672862",
       "imdb_rating": 6.6,
-      "imdb_votes": 83504
+      "imdb_votes": 83504,
+      "load": 0.66,
+      "intensity": 1.0
     },
     {
       "id": "1516698",
@@ -20088,7 +21250,9 @@
       "director": "Carlson Young",
       "imdb_id": "tt37654096",
       "imdb_rating": 5.6,
-      "imdb_votes": 8883
+      "imdb_votes": 8883,
+      "load": 0.36,
+      "intensity": 0.2
     },
     {
       "id": "454640",
@@ -20126,7 +21290,9 @@
       "director": "Thurop Van Orman",
       "imdb_id": "tt6095472",
       "imdb_rating": 6.4,
-      "imdb_votes": 45306
+      "imdb_votes": 45306,
+      "load": 0.0,
+      "intensity": 0.25
     },
     {
       "id": "995133",
@@ -20162,7 +21328,9 @@
       "director": "Peter Baynton, Charlie Mackesy",
       "imdb_id": "tt22667880",
       "imdb_rating": 7.8,
-      "imdb_votes": 23815
+      "imdb_votes": 23815,
+      "load": 0.0,
+      "intensity": 0.05
     },
     {
       "id": "259693",
@@ -20196,7 +21364,9 @@
       "director": "James Wan",
       "imdb_id": "tt3065204",
       "imdb_rating": 7.3,
-      "imdb_votes": 353722
+      "imdb_votes": 353722,
+      "load": 0.5,
+      "intensity": 0.8
     },
     {
       "id": "107",
@@ -20230,7 +21400,9 @@
       "director": "Guy Ritchie",
       "imdb_id": "tt0208092",
       "imdb_rating": 8.2,
-      "imdb_votes": 992378
+      "imdb_votes": 992378,
+      "load": 0.29,
+      "intensity": 0.45
     },
     {
       "id": "142",
@@ -20263,7 +21435,9 @@
       "director": "Ang Lee",
       "imdb_id": "tt0388795",
       "imdb_rating": 7.7,
-      "imdb_votes": 424766
+      "imdb_votes": 424766,
+      "load": 0.45,
+      "intensity": 0.2
     },
     {
       "id": "334541",
@@ -20295,7 +21469,9 @@
       "director": "Kenneth Lonergan",
       "imdb_id": "tt4034228",
       "imdb_rating": 7.8,
-      "imdb_votes": 367506
+      "imdb_votes": 367506,
+      "load": 0.61,
+      "intensity": 0.4
     },
     {
       "id": "274854",
@@ -20332,7 +21508,9 @@
       "director": "Breck Eisner",
       "imdb_id": "tt1618442",
       "imdb_rating": 5.9,
-      "imdb_votes": 118477
+      "imdb_votes": 118477,
+      "load": 0.25,
+      "intensity": 0.85
     },
     {
       "id": "762504",
@@ -20367,7 +21545,9 @@
       "director": "Jordan Peele",
       "imdb_id": "tt10954984",
       "imdb_rating": 6.8,
-      "imdb_votes": 327003
+      "imdb_votes": 327003,
+      "load": 0.93,
+      "intensity": 1.0
     },
     {
       "id": "9738",
@@ -20402,7 +21582,9 @@
       "director": "Tim Story",
       "imdb_id": "tt0120667",
       "imdb_rating": 5.8,
-      "imdb_votes": 382277
+      "imdb_votes": 382277,
+      "load": 0.52,
+      "intensity": 0.8
     },
     {
       "id": "1561834",
@@ -20435,7 +21617,9 @@
       "director": "Özcan Deniz",
       "imdb_id": "tt50016818",
       "imdb_rating": 5.2,
-      "imdb_votes": 863
+      "imdb_votes": 863,
+      "load": 0.41,
+      "intensity": 0.2
     },
     {
       "id": "1568060",
@@ -20460,7 +21644,9 @@
       "director": "Jesús Colmenar",
       "imdb_id": "tt18351090",
       "imdb_rating": 5.3,
-      "imdb_votes": 1345
+      "imdb_votes": 1345,
+      "load": 0.61,
+      "intensity": 0.5
     },
     {
       "id": "812225",
@@ -20495,7 +21681,9 @@
       "director": "Ayataka Tanemura",
       "imdb_id": "tt22868844",
       "imdb_rating": 7.4,
-      "imdb_votes": 11140
+      "imdb_votes": 11140,
+      "load": 0.13,
+      "intensity": 0.75
     },
     {
       "id": "38365",
@@ -20528,7 +21716,9 @@
       "director": "Dennis Dugan",
       "imdb_id": "tt1375670",
       "imdb_rating": 6.0,
-      "imdb_votes": 322378
+      "imdb_votes": 322378,
+      "load": 0.04,
+      "intensity": 0.1
     },
     {
       "id": "1621552",
@@ -20556,7 +21746,9 @@
       "director": "Chava Cartas",
       "imdb_id": "tt39390497",
       "imdb_rating": 6.7,
-      "imdb_votes": 10532
+      "imdb_votes": 10532,
+      "load": 0.7,
+      "intensity": 1.0
     },
     {
       "id": "9732",
@@ -20592,7 +21784,9 @@
       "director": "Darrell Rooney",
       "imdb_id": "tt0120131",
       "imdb_rating": 6.4,
-      "imdb_votes": 84805
+      "imdb_votes": 84805,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "158852",
@@ -20627,7 +21821,9 @@
       "director": "Brad Bird",
       "imdb_id": "tt1964418",
       "imdb_rating": 6.4,
-      "imdb_votes": 202092
+      "imdb_votes": 202092,
+      "load": 0.63,
+      "intensity": 0.6
     },
     {
       "id": "629542",
@@ -20664,7 +21860,9 @@
       "director": "Pierre Perifel",
       "imdb_id": "tt8115900",
       "imdb_rating": 6.9,
-      "imdb_votes": 83942
+      "imdb_votes": 83942,
+      "load": 0.0,
+      "intensity": 0.5
     },
     {
       "id": "11970",
@@ -20701,7 +21899,9 @@
       "director": "Ron Clements, John Musker",
       "imdb_id": "tt0119282",
       "imdb_rating": 7.3,
-      "imdb_votes": 286485
+      "imdb_votes": 286485,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "693",
@@ -20735,7 +21935,9 @@
       "director": "Jay Roach",
       "imdb_id": "tt0290002",
       "imdb_rating": 6.4,
-      "imdb_votes": 307624
+      "imdb_votes": 307624,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "1137844",
@@ -20769,7 +21971,9 @@
       "director": "Jonathan Goldstein, John Francis Daley",
       "imdb_id": "tt28014327",
       "imdb_rating": 6.8,
-      "imdb_votes": 61529
+      "imdb_votes": 61529,
+      "load": 0.07,
+      "intensity": 0.5
     },
     {
       "id": "14161",
@@ -20804,7 +22008,9 @@
       "director": "Roland Emmerich",
       "imdb_id": "tt1190080",
       "imdb_rating": 5.9,
-      "imdb_votes": 430011
+      "imdb_votes": 430011,
+      "load": 0.63,
+      "intensity": 0.95
     },
     {
       "id": "13377",
@@ -20838,7 +22044,9 @@
       "director": "Chuck Jones",
       "imdb_id": "tt0060345",
       "imdb_rating": 8.3,
-      "imdb_votes": 67442
+      "imdb_votes": 67442,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "2502",
@@ -20872,7 +22080,9 @@
       "director": "Paul Greengrass",
       "imdb_id": "tt0372183",
       "imdb_rating": 7.7,
-      "imdb_votes": 521774
+      "imdb_votes": 521774,
+      "load": 0.71,
+      "intensity": 1.0
     },
     {
       "id": "858024",
@@ -20906,7 +22116,9 @@
       "director": "Chloé Zhao",
       "imdb_id": "tt14905854",
       "imdb_rating": 7.8,
-      "imdb_votes": 144655
+      "imdb_votes": 144655,
+      "load": 0.42,
+      "intensity": 0.2
     },
     {
       "id": "392044",
@@ -20940,7 +22152,9 @@
       "director": "Kenneth Branagh",
       "imdb_id": "tt3402236",
       "imdb_rating": 6.5,
-      "imdb_votes": 327459
+      "imdb_votes": 327459,
+      "load": 1.0,
+      "intensity": 0.85
     },
     {
       "id": "114150",
@@ -20974,7 +22188,9 @@
       "director": "Jason Moore",
       "imdb_id": "tt1981677",
       "imdb_rating": 7.1,
-      "imdb_votes": 355761
+      "imdb_votes": 355761,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "163",
@@ -21008,7 +22224,9 @@
       "director": "Steven Soderbergh",
       "imdb_id": "tt0349903",
       "imdb_rating": 6.5,
-      "imdb_votes": 445071
+      "imdb_votes": 445071,
+      "load": 0.87,
+      "intensity": 0.95
     },
     {
       "id": "62177",
@@ -21044,7 +22262,9 @@
       "director": "Mark Andrews, Brenda Chapman",
       "imdb_id": "tt1217209",
       "imdb_rating": 7.1,
-      "imdb_votes": 489008
+      "imdb_votes": 489008,
+      "load": 0.0,
+      "intensity": 0.2
     },
     {
       "id": "400155",
@@ -21081,7 +22301,9 @@
       "director": "Genndy Tartakovsky",
       "imdb_id": "tt5220122",
       "imdb_rating": 6.3,
-      "imdb_votes": 104090
+      "imdb_votes": 104090,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "2493",
@@ -21116,7 +22338,9 @@
       "director": "Rob Reiner",
       "imdb_id": "tt0093779",
       "imdb_rating": 8.0,
-      "imdb_votes": 494602
+      "imdb_votes": 494602,
+      "load": 0.0,
+      "intensity": 0.15
     },
     {
       "id": "1561726",
@@ -21145,7 +22369,9 @@
       "director": "Thomas Vincent",
       "imdb_id": "tt38672588",
       "imdb_rating": 5.4,
-      "imdb_votes": 7338
+      "imdb_votes": 7338,
+      "load": 0.57,
+      "intensity": 1.0
     },
     {
       "id": "18240",
@@ -21179,7 +22405,9 @@
       "director": "Anne Fletcher",
       "imdb_id": "tt1041829",
       "imdb_rating": 6.8,
-      "imdb_votes": 407663
+      "imdb_votes": 407663,
+      "load": 0.11,
+      "intensity": 0.0
     },
     {
       "id": "316029",
@@ -21211,7 +22439,9 @@
       "director": "Michael Gracey",
       "imdb_id": "tt1485796",
       "imdb_rating": 7.5,
-      "imdb_votes": 356889
+      "imdb_votes": 356889,
+      "load": 0.5,
+      "intensity": 0.4
     },
     {
       "id": "180",
@@ -21247,7 +22477,9 @@
       "director": "Steven Spielberg",
       "imdb_id": "tt0181689",
       "imdb_rating": 7.6,
-      "imdb_votes": 631574
+      "imdb_votes": 631574,
+      "load": 0.88,
+      "intensity": 1.0
     },
     {
       "id": "294254",
@@ -21282,7 +22514,9 @@
       "director": "Wes Ball",
       "imdb_id": "tt4046784",
       "imdb_rating": 6.3,
-      "imdb_votes": 316289
+      "imdb_votes": 316289,
+      "load": 0.79,
+      "intensity": 1.0
     },
     {
       "id": "47971",
@@ -21318,7 +22552,9 @@
       "director": "D.J. Caruso",
       "imdb_id": "tt1293847",
       "imdb_rating": 5.2,
-      "imdb_votes": 103188
+      "imdb_votes": 103188,
+      "load": 0.46,
+      "intensity": 1.0
     },
     {
       "id": "22538",
@@ -21352,7 +22588,9 @@
       "director": "Edgar Wright",
       "imdb_id": "tt0446029",
       "imdb_rating": 7.5,
-      "imdb_votes": 503911
+      "imdb_votes": 503911,
+      "load": 0.0,
+      "intensity": 0.3
     },
     {
       "id": "153518",
@@ -21389,7 +22627,9 @@
       "director": "Clay Kaytis, Fergal Reilly",
       "imdb_id": "tt1985949",
       "imdb_rating": 6.3,
-      "imdb_votes": 122616
+      "imdb_votes": 122616,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "27578",
@@ -21424,7 +22664,9 @@
       "director": "Sylvester Stallone",
       "imdb_id": "tt1320253",
       "imdb_rating": 6.4,
-      "imdb_votes": 384648
+      "imdb_votes": 384648,
+      "load": 0.49,
+      "intensity": 1.0
     },
     {
       "id": "10527",
@@ -21459,7 +22701,9 @@
       "director": "Tom McGrath, Eric Darnell",
       "imdb_id": "tt0479952",
       "imdb_rating": 6.7,
-      "imdb_votes": 277805
+      "imdb_votes": 277805,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "35",
@@ -21493,7 +22737,9 @@
       "director": "David Silverman",
       "imdb_id": "tt0462538",
       "imdb_rating": 7.3,
-      "imdb_votes": 366821
+      "imdb_votes": 366821,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "36669",
@@ -21527,7 +22773,9 @@
       "director": "Lee Tamahori",
       "imdb_id": "tt0246460",
       "imdb_rating": 6.1,
-      "imdb_votes": 244343
+      "imdb_votes": 244343,
+      "load": 0.59,
+      "intensity": 1.0
     },
     {
       "id": "1233575",
@@ -21560,7 +22808,9 @@
       "director": "Steven Soderbergh",
       "imdb_id": "tt30988739",
       "imdb_rating": 6.7,
-      "imdb_votes": 101945
+      "imdb_votes": 101945,
+      "load": 0.86,
+      "intensity": 0.9
     },
     {
       "id": "13448",
@@ -21593,7 +22843,9 @@
       "director": "Ron Howard",
       "imdb_id": "tt0808151",
       "imdb_rating": 6.7,
-      "imdb_votes": 330375
+      "imdb_votes": 330375,
+      "load": 1.0,
+      "intensity": 0.9
     },
     {
       "id": "88",
@@ -21627,7 +22879,9 @@
       "director": "Emile Ardolino",
       "imdb_id": "tt0092890",
       "imdb_rating": 7.1,
-      "imdb_votes": 286891
+      "imdb_votes": 286891,
+      "load": 0.18,
+      "intensity": 0.05
     },
     {
       "id": "448119",
@@ -21663,7 +22917,9 @@
       "director": "Stephen Gaghan",
       "imdb_id": "tt6673612",
       "imdb_rating": 5.6,
-      "imdb_votes": 81181
+      "imdb_votes": 81181,
+      "load": 0.0,
+      "intensity": 0.1
     },
     {
       "id": "608",
@@ -21699,7 +22955,9 @@
       "director": "Barry Sonnenfeld",
       "imdb_id": "tt0120912",
       "imdb_rating": 6.2,
-      "imdb_votes": 439549
+      "imdb_votes": 439549,
+      "load": 0.19,
+      "intensity": 0.65
     },
     {
       "id": "1571",
@@ -21732,7 +22990,9 @@
       "director": "Len Wiseman",
       "imdb_id": "tt0337978",
       "imdb_rating": 7.1,
-      "imdb_votes": 439374
+      "imdb_votes": 439374,
+      "load": 0.63,
+      "intensity": 1.0
     },
     {
       "id": "190859",
@@ -21765,7 +23025,9 @@
       "director": "Clint Eastwood",
       "imdb_id": "tt2179136",
       "imdb_rating": 7.3,
-      "imdb_votes": 580116
+      "imdb_votes": 580116,
+      "load": 0.59,
+      "intensity": 1.0
     },
     {
       "id": "168259",
@@ -21800,7 +23062,9 @@
       "director": "James Wan",
       "imdb_id": "tt2820852",
       "imdb_rating": 7.1,
-      "imdb_votes": 447674
+      "imdb_votes": 447674,
+      "load": 0.86,
+      "intensity": 1.0
     },
     {
       "id": "4982",
@@ -21833,7 +23097,9 @@
       "director": "Ridley Scott",
       "imdb_id": "tt0765429",
       "imdb_rating": 7.8,
-      "imdb_votes": 497627
+      "imdb_votes": 497627,
+      "load": 0.87,
+      "intensity": 0.65
     },
     {
       "id": "976893",
@@ -21866,7 +23132,9 @@
       "director": "Wim Wenders",
       "imdb_id": "tt27503384",
       "imdb_rating": 7.9,
-      "imdb_votes": 116490
+      "imdb_votes": 116490,
+      "load": 0.56,
+      "intensity": 0.4
     },
     {
       "id": "402900",
@@ -21902,7 +23170,9 @@
       "director": "Gary Ross",
       "imdb_id": "tt5164214",
       "imdb_rating": 6.3,
-      "imdb_votes": 267025
+      "imdb_votes": 267025,
+      "load": 0.27,
+      "intensity": 0.75
     },
     {
       "id": "73861",
@@ -21936,7 +23206,9 @@
       "director": "Srđan Spasojević",
       "imdb_id": "tt1273235",
       "imdb_rating": 4.9,
-      "imdb_votes": 82498
+      "imdb_votes": 82498,
+      "load": 0.85,
+      "intensity": 1.0
     },
     {
       "id": "302946",
@@ -21972,7 +23244,9 @@
       "director": "Gavin O'Connor",
       "imdb_id": "tt2140479",
       "imdb_rating": 7.3,
-      "imdb_votes": 407260
+      "imdb_votes": 407260,
+      "load": 1.0,
+      "intensity": 0.95
     },
     {
       "id": "967941",
@@ -22006,7 +23280,9 @@
       "director": "Jon M. Chu",
       "imdb_id": "tt19847976",
       "imdb_rating": 6.6,
-      "imdb_votes": 77079
+      "imdb_votes": 77079,
+      "load": 0.56,
+      "intensity": 0.55
     },
     {
       "id": "1284465",
@@ -22040,7 +23316,9 @@
       "director": "Michael Sarnoski",
       "imdb_id": "tt32273171",
       "imdb_rating": 6.0,
-      "imdb_votes": 29148
+      "imdb_votes": 29148,
+      "load": 0.46,
+      "intensity": 0.8
     },
     {
       "id": "1252428",
@@ -22073,7 +23351,9 @@
       "director": "Xiang Qiuliang, Xiang Hesheng",
       "imdb_id": "tt11668530",
       "imdb_rating": 4.7,
-      "imdb_votes": 1571
+      "imdb_votes": 1571,
+      "load": 0.28,
+      "intensity": 0.9
     },
     {
       "id": "1894",
@@ -22107,7 +23387,9 @@
       "director": "George Lucas",
       "imdb_id": "tt0121765",
       "imdb_rating": 6.6,
-      "imdb_votes": 837291
+      "imdb_votes": 837291,
+      "load": 0.57,
+      "intensity": 0.95
     },
     {
       "id": "37135",
@@ -22142,7 +23424,9 @@
       "director": "Chris Buck, Kevin Lima",
       "imdb_id": "tt0120855",
       "imdb_rating": 7.3,
-      "imdb_votes": 274383
+      "imdb_votes": 274383,
+      "load": 0.0,
+      "intensity": 0.15
     },
     {
       "id": "332562",
@@ -22176,7 +23460,9 @@
       "director": "Bradley Cooper",
       "imdb_id": "tt1517451",
       "imdb_rating": 7.6,
-      "imdb_votes": 455637
+      "imdb_votes": 455637,
+      "load": 0.3,
+      "intensity": 0.05
     },
     {
       "id": "138832",
@@ -22210,7 +23496,9 @@
       "director": "Rawson Marshall Thurber",
       "imdb_id": "tt1723121",
       "imdb_rating": 7.0,
-      "imdb_votes": 534504
+      "imdb_votes": 534504,
+      "load": 0.32,
+      "intensity": 0.45
     },
     {
       "id": "1933",
@@ -22244,7 +23532,9 @@
       "director": "Alejandro Amenábar",
       "imdb_id": "tt0230600",
       "imdb_rating": 7.6,
-      "imdb_votes": 437054
+      "imdb_votes": 437054,
+      "load": 0.94,
+      "intensity": 1.0
     },
     {
       "id": "1007734",
@@ -22278,7 +23568,9 @@
       "director": "Timo Tjahjanto",
       "imdb_id": "tt28996126",
       "imdb_rating": 6.3,
-      "imdb_votes": 108767
+      "imdb_votes": 108767,
+      "load": 0.7,
+      "intensity": 1.0
     },
     {
       "id": "50646",
@@ -22312,7 +23604,9 @@
       "director": "Glenn Ficarra, John Requa",
       "imdb_id": "tt1570728",
       "imdb_rating": 7.4,
-      "imdb_votes": 635309
+      "imdb_votes": 635309,
+      "load": 0.09,
+      "intensity": 0.0
     },
     {
       "id": "61791",
@@ -22347,7 +23641,9 @@
       "director": "Rupert Wyatt",
       "imdb_id": "tt1318514",
       "imdb_rating": 7.6,
-      "imdb_votes": 613091
+      "imdb_votes": 613091,
+      "load": 0.9,
+      "intensity": 1.0
     },
     {
       "id": "916224",
@@ -22384,7 +23680,9 @@
       "director": "Makoto Shinkai",
       "imdb_id": "tt16428256",
       "imdb_rating": 7.6,
-      "imdb_votes": 67820
+      "imdb_votes": 67820,
+      "load": 0.36,
+      "intensity": 0.45
     },
     {
       "id": "402",
@@ -22418,7 +23716,9 @@
       "director": "Paul Verhoeven",
       "imdb_id": "tt0103772",
       "imdb_rating": 7.1,
-      "imdb_votes": 249591
+      "imdb_votes": 249591,
+      "load": 0.98,
+      "intensity": 0.9
     },
     {
       "id": "46195",
@@ -22454,7 +23754,9 @@
       "director": "Carlos Saldanha",
       "imdb_id": "tt1436562",
       "imdb_rating": 6.9,
-      "imdb_votes": 280085
+      "imdb_votes": 280085,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "1022787",
@@ -22490,7 +23792,9 @@
       "director": "Madeline Sharafian, Domee Shi, Adrian Molina",
       "imdb_id": "tt4900148",
       "imdb_rating": 6.6,
-      "imdb_votes": 49811
+      "imdb_votes": 49811,
+      "load": 0.0,
+      "intensity": 0.1
     },
     {
       "id": "198184",
@@ -22525,7 +23829,9 @@
       "director": "Neill Blomkamp",
       "imdb_id": "tt1823672",
       "imdb_rating": 6.8,
-      "imdb_votes": 287395
+      "imdb_votes": 287395,
+      "load": 0.75,
+      "intensity": 1.0
     },
     {
       "id": "1214931",
@@ -22558,7 +23864,9 @@
       "director": "James Vanderbilt",
       "imdb_id": "tt29567915",
       "imdb_rating": 7.3,
-      "imdb_votes": 127338
+      "imdb_votes": 127338,
+      "load": 0.85,
+      "intensity": 0.4
     },
     {
       "id": "41154",
@@ -22594,7 +23902,9 @@
       "director": "Barry Sonnenfeld",
       "imdb_id": "tt1409024",
       "imdb_rating": 6.8,
-      "imdb_votes": 418608
+      "imdb_votes": 418608,
+      "load": 0.25,
+      "intensity": 0.65
     },
     {
       "id": "1637",
@@ -22627,7 +23937,9 @@
       "director": "Jan de Bont",
       "imdb_id": "tt0111257",
       "imdb_rating": 7.3,
-      "imdb_votes": 430751
+      "imdb_votes": 430751,
+      "load": 0.59,
+      "intensity": 1.0
     },
     {
       "id": "136799",
@@ -22665,7 +23977,9 @@
       "director": "Mike Mitchell",
       "imdb_id": "tt1679335",
       "imdb_rating": 6.4,
-      "imdb_votes": 103408
+      "imdb_votes": 103408,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "1892",
@@ -22699,7 +24013,9 @@
       "director": "Richard Marquand",
       "imdb_id": "tt0086190",
       "imdb_rating": 8.3,
-      "imdb_votes": 1232008
+      "imdb_votes": 1232008,
+      "load": 0.54,
+      "intensity": 0.95
     },
     {
       "id": "312221",
@@ -22731,7 +24047,9 @@
       "director": "Ryan Coogler",
       "imdb_id": "tt3076658",
       "imdb_rating": 7.6,
-      "imdb_votes": 343130
+      "imdb_votes": 343130,
+      "load": 0.59,
+      "intensity": 0.4
     },
     {
       "id": "76757",
@@ -22763,7 +24081,9 @@
       "director": "Lana Wachowski, Lilly Wachowski",
       "imdb_id": "tt1617661",
       "imdb_rating": 5.3,
-      "imdb_votes": 203854
+      "imdb_votes": 203854,
+      "load": 0.57,
+      "intensity": 0.9
     },
     {
       "id": "937278",
@@ -22797,7 +24117,9 @@
       "director": "Marc Forster",
       "imdb_id": "tt7405458",
       "imdb_rating": 7.5,
-      "imdb_votes": 219150
+      "imdb_votes": 219150,
+      "load": 0.27,
+      "intensity": 0.1
     },
     {
       "id": "766507",
@@ -22832,7 +24154,9 @@
       "director": "Dan Trachtenberg",
       "imdb_id": "tt11866324",
       "imdb_rating": 7.1,
-      "imdb_votes": 280618
+      "imdb_votes": 280618,
+      "load": 0.73,
+      "intensity": 1.0
     },
     {
       "id": "515001",
@@ -22867,7 +24191,9 @@
       "director": "Taika Waititi",
       "imdb_id": "tt2584384",
       "imdb_rating": 7.9,
-      "imdb_votes": 498738
+      "imdb_votes": 498738,
+      "load": 0.46,
+      "intensity": 0.5
     },
     {
       "id": "19908",
@@ -22903,7 +24229,9 @@
       "director": "Ruben Fleischer",
       "imdb_id": "tt1156398",
       "imdb_rating": 7.5,
-      "imdb_votes": 678512
+      "imdb_votes": 678512,
+      "load": 0.04,
+      "intensity": 0.5
     },
     {
       "id": "82695",
@@ -22937,7 +24265,9 @@
       "director": "Tom Hooper",
       "imdb_id": "tt1707386",
       "imdb_rating": 7.5,
-      "imdb_votes": 366718
+      "imdb_votes": 366718,
+      "load": 0.88,
+      "intensity": 0.4
     },
     {
       "id": "75612",
@@ -22972,7 +24302,9 @@
       "director": "Joseph Kosinski",
       "imdb_id": "tt1483013",
       "imdb_rating": 7.0,
-      "imdb_votes": 594917
+      "imdb_votes": 594917,
+      "load": 0.81,
+      "intensity": 1.0
     },
     {
       "id": "682507",
@@ -23008,7 +24340,9 @@
       "director": "Olivia Newman",
       "imdb_id": "tt9411972",
       "imdb_rating": 7.2,
-      "imdb_votes": 163137
+      "imdb_votes": 163137,
+      "load": 0.72,
+      "intensity": 0.4
     },
     {
       "id": "393",
@@ -23046,7 +24380,9 @@
       "director": "Quentin Tarantino",
       "imdb_id": "tt0378194",
       "imdb_rating": 8.0,
-      "imdb_votes": 886459
+      "imdb_votes": 886459,
+      "load": 0.85,
+      "intensity": 1.0
     },
     {
       "id": "980489",
@@ -23079,7 +24415,9 @@
       "director": "Neill Blomkamp",
       "imdb_id": "tt4495098",
       "imdb_rating": 7.1,
-      "imdb_votes": 141121
+      "imdb_votes": 141121,
+      "load": 0.6,
+      "intensity": 0.4
     },
     {
       "id": "346364",
@@ -23113,7 +24451,9 @@
       "director": "Andy Muschietti",
       "imdb_id": "tt1396484",
       "imdb_rating": 7.3,
-      "imdb_votes": 719083
+      "imdb_votes": 719083,
+      "load": 0.9,
+      "intensity": 1.0
     },
     {
       "id": "1175942",
@@ -23150,7 +24490,9 @@
       "director": "Pierre Perifel",
       "imdb_id": "tt30017619",
       "imdb_rating": 7.0,
-      "imdb_votes": 32740
+      "imdb_votes": 32740,
+      "load": 0.0,
+      "intensity": 0.5
     },
     {
       "id": "1294203",
@@ -23178,7 +24520,9 @@
       "director": "Dani Girdwood, Charlotte Fassler",
       "imdb_id": "tt32434379",
       "imdb_rating": 6.2,
-      "imdb_votes": 19652
+      "imdb_votes": 19652,
+      "load": 0.4,
+      "intensity": 0.2
     },
     {
       "id": "495764",
@@ -23212,7 +24556,9 @@
       "director": "Cathy Yan",
       "imdb_id": "tt7713068",
       "imdb_rating": 6.0,
-      "imdb_votes": 287717
+      "imdb_votes": 287717,
+      "load": 0.51,
+      "intensity": 0.95
     },
     {
       "id": "604079",
@@ -23246,7 +24592,9 @@
       "director": "Francis Lawrence",
       "imdb_id": "tt10374610",
       "imdb_rating": 6.6,
-      "imdb_votes": 159369
+      "imdb_votes": 159369,
+      "load": 0.86,
+      "intensity": 1.0
     },
     {
       "id": "49046",
@@ -23279,7 +24627,9 @@
       "director": "Edward Berger",
       "imdb_id": "tt1016150",
       "imdb_rating": 7.8,
-      "imdb_votes": 351900
+      "imdb_votes": 351900,
+      "load": 0.84,
+      "intensity": 0.7
     },
     {
       "id": "605",
@@ -23313,7 +24663,9 @@
       "director": "Lilly Wachowski, Lana Wachowski",
       "imdb_id": "tt0242653",
       "imdb_rating": 6.8,
-      "imdb_votes": 583597
+      "imdb_votes": 583597,
+      "load": 0.83,
+      "intensity": 1.0
     },
     {
       "id": "520763",
@@ -23348,7 +24700,9 @@
       "director": "John Krasinski",
       "imdb_id": "tt8332922",
       "imdb_rating": 7.2,
-      "imdb_votes": 333028
+      "imdb_votes": 333028,
+      "load": 0.82,
+      "intensity": 1.0
     },
     {
       "id": "105864",
@@ -23382,7 +24736,9 @@
       "director": "Peter Sohn",
       "imdb_id": "tt1979388",
       "imdb_rating": 6.7,
-      "imdb_votes": 143939
+      "imdb_votes": 143939,
+      "load": 0.0,
+      "intensity": 0.05
     },
     {
       "id": "1492640",
@@ -23414,7 +24770,9 @@
       "director": "Janus Metz",
       "imdb_id": "tt6933238",
       "imdb_rating": 6.2,
-      "imdb_votes": 42756
+      "imdb_votes": 42756,
+      "load": 0.94,
+      "intensity": 0.95
     },
     {
       "id": "10545",
@@ -23448,7 +24806,9 @@
       "director": "Gary Trousdale, Kirk Wise",
       "imdb_id": "tt0116583",
       "imdb_rating": 7.0,
-      "imdb_votes": 188157
+      "imdb_votes": 188157,
+      "load": 0.05,
+      "intensity": 0.05
     },
     {
       "id": "260513",
@@ -23483,7 +24843,9 @@
       "director": "Brad Bird",
       "imdb_id": "tt3606756",
       "imdb_rating": 7.5,
-      "imdb_votes": 381252
+      "imdb_votes": 381252,
+      "load": 0.0,
+      "intensity": 0.45
     },
     {
       "id": "80321",
@@ -23518,7 +24880,9 @@
       "director": "Eric Darnell, Conrad Vernon, Tom McGrath",
       "imdb_id": "tt1277953",
       "imdb_rating": 6.8,
-      "imdb_votes": 223389
+      "imdb_votes": 223389,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "1244492",
@@ -23551,7 +24915,9 @@
       "director": "Kiyotaka Oshiyama",
       "imdb_id": "tt31711040",
       "imdb_rating": 7.8,
-      "imdb_votes": 25515
+      "imdb_votes": 25515,
+      "load": 0.15,
+      "intensity": 0.2
     },
     {
       "id": "635302",
@@ -23587,7 +24953,9 @@
       "director": "Haruo Sotozaki",
       "imdb_id": "tt11032374",
       "imdb_rating": 8.2,
-      "imdb_votes": 104715
+      "imdb_votes": 104715,
+      "load": 0.19,
+      "intensity": 0.65
     },
     {
       "id": "968051",
@@ -23619,7 +24987,9 @@
       "director": "Michael Chaves",
       "imdb_id": "tt10160976",
       "imdb_rating": 5.6,
-      "imdb_votes": 86244
+      "imdb_votes": 86244,
+      "load": 0.42,
+      "intensity": 0.8
     },
     {
       "id": "646385",
@@ -23653,7 +25023,9 @@
       "director": "Tyler Gillett, Matt Bettinelli-Olpin",
       "imdb_id": "tt11245972",
       "imdb_rating": 6.3,
-      "imdb_votes": 193801
+      "imdb_votes": 193801,
+      "load": 0.73,
+      "intensity": 1.0
     },
     {
       "id": "964980",
@@ -23685,7 +25057,9 @@
       "director": "Ben Affleck",
       "imdb_id": "tt16419074",
       "imdb_rating": 7.4,
-      "imdb_votes": 201496
+      "imdb_votes": 201496,
+      "load": 0.72,
+      "intensity": 0.4
     },
     {
       "id": "6957",
@@ -23718,7 +25092,9 @@
       "director": "Judd Apatow",
       "imdb_id": "tt0405422",
       "imdb_rating": 7.1,
-      "imdb_votes": 511939
+      "imdb_votes": 511939,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "15370",
@@ -23754,7 +25130,9 @@
       "director": "Hiroyuki Morita",
       "imdb_id": "tt0347618",
       "imdb_rating": 7.1,
-      "imdb_votes": 74432
+      "imdb_votes": 74432,
+      "load": 0.0,
+      "intensity": 0.2
     },
     {
       "id": "427641",
@@ -23788,7 +25166,9 @@
       "director": "Brad Peyton",
       "imdb_id": "tt2231461",
       "imdb_rating": 6.1,
-      "imdb_votes": 206500
+      "imdb_votes": 206500,
+      "load": 0.46,
+      "intensity": 0.95
     },
     {
       "id": "714",
@@ -23822,7 +25202,9 @@
       "director": "Roger Spottiswoode",
       "imdb_id": "tt0120347",
       "imdb_rating": 6.5,
-      "imdb_votes": 219576
+      "imdb_votes": 219576,
+      "load": 0.55,
+      "intensity": 1.0
     },
     {
       "id": "74",
@@ -23856,7 +25238,9 @@
       "director": "Steven Spielberg",
       "imdb_id": "tt0407304",
       "imdb_rating": 6.6,
-      "imdb_votes": 518373
+      "imdb_votes": 518373,
+      "load": 0.79,
+      "intensity": 0.95
     },
     {
       "id": "700391",
@@ -23892,7 +25276,9 @@
       "director": "Bryan Woods, Scott Beck",
       "imdb_id": "tt12261776",
       "imdb_rating": 5.4,
-      "imdb_votes": 109759
+      "imdb_votes": 109759,
+      "load": 0.41,
+      "intensity": 0.95
     },
     {
       "id": "1013850",
@@ -23926,7 +25312,9 @@
       "director": "Jesse Eisenberg",
       "imdb_id": "tt21823606",
       "imdb_rating": 7.0,
-      "imdb_votes": 168572
+      "imdb_votes": 168572,
+      "load": 0.2,
+      "intensity": 0.2
     },
     {
       "id": "632856",
@@ -23959,7 +25347,9 @@
       "director": "Sean Anders",
       "imdb_id": "tt10999120",
       "imdb_rating": 6.6,
-      "imdb_votes": 61110
+      "imdb_votes": 61110,
+      "load": 0.17,
+      "intensity": 0.2
     },
     {
       "id": "639720",
@@ -23991,7 +25381,9 @@
       "director": "John Krasinski",
       "imdb_id": "tt11152168",
       "imdb_rating": 6.4,
-      "imdb_votes": 69835
+      "imdb_votes": 69835,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "439079",
@@ -24025,7 +25417,9 @@
       "director": "Corin Hardy",
       "imdb_id": "tt5814060",
       "imdb_rating": 5.4,
-      "imdb_votes": 202922
+      "imdb_votes": 202922,
+      "load": 0.37,
+      "intensity": 0.8
     },
     {
       "id": "63",
@@ -24059,7 +25453,9 @@
       "director": "Terry Gilliam",
       "imdb_id": "tt0114746",
       "imdb_rating": 8.0,
-      "imdb_votes": 688186
+      "imdb_votes": 688186,
+      "load": 1.0,
+      "intensity": 1.0
     },
     {
       "id": "423108",
@@ -24094,7 +25490,9 @@
       "director": "Michael Chaves",
       "imdb_id": "tt7069210",
       "imdb_rating": 6.2,
-      "imdb_votes": 176484
+      "imdb_votes": 176484,
+      "load": 0.97,
+      "intensity": 1.0
     },
     {
       "id": "188927",
@@ -24126,7 +25524,9 @@
       "director": "Justin Lin",
       "imdb_id": "tt2660888",
       "imdb_rating": 7.0,
-      "imdb_votes": 273480
+      "imdb_votes": 273480,
+      "load": 0.51,
+      "intensity": 0.95
     },
     {
       "id": "13053",
@@ -24161,7 +25561,9 @@
       "director": "Chris Williams, Byron Howard",
       "imdb_id": "tt0397892",
       "imdb_rating": 6.8,
-      "imdb_votes": 253253
+      "imdb_votes": 253253,
+      "load": 0.0,
+      "intensity": 0.0
     },
     {
       "id": "661374",
@@ -24195,7 +25597,9 @@
       "director": "Rian Johnson",
       "imdb_id": "tt11564570",
       "imdb_rating": 7.1,
-      "imdb_votes": 539116
+      "imdb_votes": 539116,
+      "load": 0.72,
+      "intensity": 0.65
     },
     {
       "id": "336843",
@@ -24231,7 +25635,9 @@
       "director": "Wes Ball",
       "imdb_id": "tt4500922",
       "imdb_rating": 6.3,
-      "imdb_votes": 199558
+      "imdb_votes": 199558,
+      "load": 0.83,
+      "intensity": 1.0
     },
     {
       "id": "423204",
@@ -24266,7 +25672,9 @@
       "director": "Ric Roman Waugh",
       "imdb_id": "tt6189022",
       "imdb_rating": 6.4,
-      "imdb_votes": 125513
+      "imdb_votes": 125513,
+      "load": 0.61,
+      "intensity": 1.0
     },
     {
       "id": "879",
@@ -24302,7 +25710,9 @@
       "director": "Steven Spielberg",
       "imdb_id": "tt0102057",
       "imdb_rating": 6.8,
-      "imdb_votes": 296846
+      "imdb_votes": 296846,
+      "load": 0.0,
+      "intensity": 0.1
     },
     {
       "id": "64688",
@@ -24336,7 +25746,9 @@
       "director": "Phil Lord, Christopher Miller",
       "imdb_id": "tt1232829",
       "imdb_rating": 7.2,
-      "imdb_votes": 660325
+      "imdb_votes": 660325,
+      "load": 0.26,
+      "intensity": 0.75
     },
     {
       "id": "147441",
@@ -24370,7 +25782,9 @@
       "director": "Ridley Scott",
       "imdb_id": "tt1528100",
       "imdb_rating": 6.0,
-      "imdb_votes": 189248
+      "imdb_votes": 189248,
+      "load": 0.55,
+      "intensity": 0.8
     },
     {
       "id": "447277",
@@ -24403,7 +25817,9 @@
       "director": "Rob Marshall",
       "imdb_id": "tt5971474",
       "imdb_rating": 7.2,
-      "imdb_votes": 181420
+      "imdb_votes": 181420,
+      "load": 0.0,
+      "intensity": 0.1
     },
     {
       "id": "24021",
@@ -24438,7 +25854,9 @@
       "director": "David Slade",
       "imdb_id": "tt1325004",
       "imdb_rating": 5.1,
-      "imdb_votes": 289258
+      "imdb_votes": 289258,
+      "load": 0.36,
+      "intensity": 0.35
     },
     {
       "id": "1226578",
@@ -24473,7 +25891,9 @@
       "director": "Osgood Perkins",
       "imdb_id": "tt23468450",
       "imdb_rating": 6.5,
-      "imdb_votes": 238478
+      "imdb_votes": 238478,
+      "load": 0.89,
+      "intensity": 1.0
     },
     {
       "id": "1034541",
@@ -24507,7 +25927,9 @@
       "director": "Damien Leone",
       "imdb_id": "tt27911000",
       "imdb_rating": 6.2,
-      "imdb_votes": 67406
+      "imdb_votes": 67406,
+      "load": 0.47,
+      "intensity": 0.8
     }
   ]
 }
