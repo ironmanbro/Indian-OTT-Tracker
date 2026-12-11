@@ -1,3 +1,74 @@
-export default function Taste() {
-  return <h1>Taste</h1>;
+import { useMemo, useState } from 'react';
+import { loadProfile, removeSignal } from '../state/profile.js';
+import { describeTaste } from '../engine/describe.js';
+import MoodMap from '../components/MoodMap.jsx';
+import { APPS } from './Onboarding.jsx';
+import '../styles/tonight.css';
+import '../styles/taste.css';
+
+const GROUPS = [['loved', 'Loved'], ['liked', 'Liked'], ['disliked', 'Not for me']];
+
+export default function Taste({ catalog: { movies }, profile, update }) {
+  const [confirm, setConfirm] = useState(false);
+  const byId = useMemo(() => new Map(movies.map((m) => [m.id, m])), [movies]);
+  const rated = profile.signals
+    .filter((s) => GROUPS.some(([k]) => k === s.kind) && byId.has(s.id))
+    .map((s) => ({ movie: byId.get(s.id), kind: s.kind }));
+
+  const toggleApp = (a) => update((p) => ({ ...p, apps: p.apps.includes(a) ? p.apps.filter((x) => x !== a) : [...p.apps, a] }));
+  const reset = () => {
+    // A null storage read yields the default profile (onboarded false).
+    update(() => loadProfile({ getItem: () => null }));
+    window.location.hash = '#/';
+  };
+
+  return (
+    <section className="taste">
+      <h1>Your taste</h1>
+      {describeTaste(profile.signals, byId).map((t) => <p key={t} className="taste-line">{t}</p>)}
+
+      {rated.length > 0 && <MoodMap films={rated} />}
+
+      {GROUPS.map(([kind, label]) => {
+        const list = rated.filter((r) => r.kind === kind);
+        if (!list.length) return null;
+        return (
+          <div key={kind} className="taste-group">
+            <h2>{label}</h2>
+            <ul>
+              {list.map(({ movie: m }) => (
+                <li key={m.id}>
+                  <span>{m.title} <small>{m.year}</small></span>
+                  <button className="btn" aria-label={`Undo ${m.title}`} onClick={() => update((p) => removeSignal(p, m.id))}>Undo</button>
+                </li>
+              ))}
+            </ul>
+          </div>
+        );
+      })}
+
+      <div className="taste-group">
+        <h2>Your apps</h2>
+        <div className="actions">
+          {APPS.map(([value, label]) => (
+            <button key={value} className="btn" aria-pressed={profile.apps.includes(value)} onClick={() => toggleApp(value)}>{label}</button>
+          ))}
+        </div>
+      </div>
+
+      <div className="taste-group">
+        {confirm ? (
+          <>
+            <p>This clears your apps, ratings and history. Reset?</p>
+            <div className="actions">
+              <button className="btn primary" onClick={reset}>Yes, reset</button>
+              <button className="btn" onClick={() => setConfirm(false)}>Cancel</button>
+            </div>
+          </>
+        ) : (
+          <button className="btn" onClick={() => setConfirm(true)}>Reset everything</button>
+        )}
+      </div>
+    </section>
+  );
 }

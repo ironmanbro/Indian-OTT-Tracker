@@ -1,0 +1,22 @@
+/* Your taste page */
+.taste{max-width:720px}
+.taste h1{font:400 clamp(40px,6vw,64px)/1 var(--display);margin:0 0 var(--s5)}
+.taste h2{font:400 28px/1 var(--display);margin:0 0 var(--s4)}
+.taste-line{font:400 24px/1.25 var(--display);margin:0 0 var(--s3)}
+.taste-group{margin-top:var(--s7)}
+.taste-group ul{list-style:none;margin:0;padding:0}
+.taste-group li{display:flex;align-items:center;justify-content:space-between;gap:var(--s3);padding:var(--s3) 0;border-bottom:1px solid var(--line)}
+.taste-group small{color:var(--muted)}
+.taste-group .btn{padding:var(--s2) var(--s4)}
+.taste-group p{color:var(--text-2)}
+
+.moodmap{margin:var(--s6) 0 0}
+.moodmap svg{display:block;width:100%;height:auto;font-family:var(--body)}
+.mm-frame{fill:var(--surface);stroke:var(--line)}
+.mm-axis{fill:var(--muted);font-size:11px}
+.mm-dot circle{fill:var(--text-2)}
+.mm-dot.loved circle{fill:var(--accent)}
+.mm-dot.disliked circle{fill:var(--muted)}
+.mm-dot text{fill:var(--text);font-size:10px}
+
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}

@@ -5,7 +5,7 @@ import films from '../data/onboarding_films.json';
 import '../styles/tonight.css';
 import '../styles/onboarding.css';
 
-const APPS = [
+export const APPS = [
   ['Netflix', 'Netflix'], ['Amazon Prime Video', 'Prime Video'], ['JioHotstar', 'JioHotstar'],
   ['Zee5', 'Zee5'], ['SonyLIV', 'SonyLIV'], ['free', 'Free only'],
 ];
