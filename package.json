@@ -8,11 +8,8 @@
     "dev": "vite --host",
     "build": "vite build",
     "preview": "vite preview",
-    "cf:dev": "wrangler dev",
     "cf:deploy": "wrangler deploy",
     "sync": "python3 scripts/sync_india_movies.py",
-    "deploy:pages": "npm run build && wrangler pages deploy dist --project-name indian-ott-tracker",
-    "posters": "python3 scripts/fetch_posters.py",
     "test": "vitest run",
     "tune": "node scripts/tune.mjs"
   },
@@ -20,6 +17,8 @@
     "node": ">=22.12"
   },
   "dependencies": {
+    "@fontsource/instrument-serif": "^5.3.1",
+    "@fontsource/manrope": "^5.3.2",
     "framer-motion": "11.11.17",
     "react": "18.3.1",
     "react-dom": "18.3.1"
