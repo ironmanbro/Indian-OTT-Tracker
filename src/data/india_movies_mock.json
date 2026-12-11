@@ -27,7 +27,9 @@
     "poster": null,
     "hue": 10,
     "imdb_rating": 7.8,
-    "imdb_votes": null
+    "imdb_votes": null,
+    "load": 0.3,
+    "intensity": 0.9
   },
   {
     "id": "2",
@@ -57,7 +59,9 @@
     "poster": null,
     "hue": 200,
     "imdb_rating": 8.4,
-    "imdb_votes": null
+    "imdb_votes": null,
+    "load": 0.2,
+    "intensity": 0.3
   },
   {
     "id": "3",
@@ -87,7 +91,9 @@
     "poster": null,
     "hue": 30,
     "imdb_rating": 8.3,
-    "imdb_votes": null
+    "imdb_votes": null,
+    "load": 0.5,
+    "intensity": 0.6
   },
   {
     "id": "4",
@@ -117,7 +123,9 @@
     "poster": null,
     "hue": 280,
     "imdb_rating": 7.9,
-    "imdb_votes": null
+    "imdb_votes": null,
+    "load": 0.5,
+    "intensity": 0.5
   },
   {
     "id": "5",
@@ -148,7 +156,9 @@
     "poster": null,
     "hue": 160,
     "imdb_rating": 8.2,
-    "imdb_votes": null
+    "imdb_votes": null,
+    "load": 0.7,
+    "intensity": 0.8
   },
   {
     "id": "6",
@@ -178,7 +188,9 @@
     "poster": null,
     "hue": 340,
     "imdb_rating": 8.2,
-    "imdb_votes": null
+    "imdb_votes": null,
+    "load": 0.6,
+    "intensity": 0.8
   },
   {
     "id": "7",
@@ -207,7 +219,9 @@
     "poster": null,
     "hue": 40,
     "imdb_rating": 8.2,
-    "imdb_votes": null
+    "imdb_votes": null,
+    "load": 0.5,
+    "intensity": 0.9
   },
   {
     "id": "8",
@@ -238,7 +252,9 @@
     "poster": null,
     "hue": 90,
     "imdb_rating": 8.1,
-    "imdb_votes": null
+    "imdb_votes": null,
+    "load": 0.4,
+    "intensity": 0.5
   },
   {
     "id": "9",
@@ -265,8 +281,10 @@
     },
     "poster": null,
     "hue": 220,
-    "imdb_rating": 8.0,
-    "imdb_votes": null
+    "imdb_rating": 8,
+    "imdb_votes": null,
+    "load": 0.2,
+    "intensity": 0.2
   },
   {
     "id": "10",
@@ -296,8 +314,10 @@
     },
     "poster": null,
     "hue": 130,
-    "imdb_rating": 8.0,
-    "imdb_votes": null
+    "imdb_rating": 8,
+    "imdb_votes": null,
+    "load": 0.7,
+    "intensity": 0.9
   },
   {
     "id": "11",
@@ -326,7 +346,9 @@
     "poster": null,
     "hue": 20,
     "imdb_rating": 7.6,
-    "imdb_votes": null
+    "imdb_votes": null,
+    "load": 0.2,
+    "intensity": 0.6
   },
   {
     "id": "12",
@@ -356,8 +378,10 @@
     },
     "poster": null,
     "hue": 350,
-    "imdb_rating": 7.0,
-    "imdb_votes": null
+    "imdb_rating": 7,
+    "imdb_votes": null,
+    "load": 0.4,
+    "intensity": 0.95
   },
   {
     "id": "13",
@@ -386,7 +410,9 @@
     "poster": null,
     "hue": 190,
     "imdb_rating": 8.1,
-    "imdb_votes": null
+    "imdb_votes": null,
+    "load": 0.1,
+    "intensity": 0.2
   },
   {
     "id": "14",
@@ -417,7 +443,9 @@
     "poster": null,
     "hue": 320,
     "imdb_rating": 8.2,
-    "imdb_votes": null
+    "imdb_votes": null,
+    "load": 0.2,
+    "intensity": 0.25
   },
   {
     "id": "15",
@@ -446,7 +474,9 @@
     "poster": null,
     "hue": 150,
     "imdb_rating": 8.2,
-    "imdb_votes": null
+    "imdb_votes": null,
+    "load": 0.7,
+    "intensity": 0.8
   },
   {
     "id": "16",
@@ -475,7 +505,9 @@
     "poster": null,
     "hue": 300,
     "imdb_rating": 7.5,
-    "imdb_votes": null
+    "imdb_votes": null,
+    "load": 0.2,
+    "intensity": 0.55
   },
   {
     "id": "17",
@@ -504,8 +536,10 @@
     },
     "poster": null,
     "hue": 60,
-    "imdb_rating": 8.0,
-    "imdb_votes": null
+    "imdb_rating": 8,
+    "imdb_votes": null,
+    "load": 0.2,
+    "intensity": 0.9
   },
   {
     "id": "18",
@@ -533,7 +567,9 @@
     "poster": null,
     "hue": 70,
     "imdb_rating": 8.2,
-    "imdb_votes": null
+    "imdb_votes": null,
+    "load": 0.85,
+    "intensity": 0.1
   },
   {
     "id": "19",
@@ -563,7 +599,9 @@
     "poster": null,
     "hue": 250,
     "imdb_rating": 8.1,
-    "imdb_votes": null
+    "imdb_votes": null,
+    "load": 0.7,
+    "intensity": 0.75
   },
   {
     "id": "20",
@@ -592,7 +630,9 @@
     "poster": null,
     "hue": 120,
     "imdb_rating": 8.1,
-    "imdb_votes": null
+    "imdb_votes": null,
+    "load": 0.35,
+    "intensity": 0.35
   },
   {
     "id": "21",
@@ -621,7 +661,9 @@
     "poster": null,
     "hue": 310,
     "imdb_rating": 8.4,
-    "imdb_votes": null
+    "imdb_votes": null,
+    "load": 0.6,
+    "intensity": 0.6
   },
   {
     "id": "22",
@@ -649,7 +691,9 @@
     "poster": null,
     "hue": 170,
     "imdb_rating": 8.2,
-    "imdb_votes": null
+    "imdb_votes": null,
+    "load": 0.6,
+    "intensity": 0.85
   },
   {
     "id": "23",
@@ -679,7 +723,9 @@
     "poster": null,
     "hue": 230,
     "imdb_rating": 5.9,
-    "imdb_votes": null
+    "imdb_votes": null,
+    "load": 0.15,
+    "intensity": 0.5
   },
   {
     "id": "24",
@@ -711,7 +757,9 @@
     "poster": null,
     "hue": 5,
     "imdb_rating": 8.2,
-    "imdb_votes": null
+    "imdb_votes": null,
+    "load": 0.8,
+    "intensity": 0.9
   },
   {
     "id": "25",
@@ -740,6 +788,8 @@
     "poster": null,
     "hue": 100,
     "imdb_rating": 7.6,
-    "imdb_votes": null
+    "imdb_votes": null,
+    "load": 0.3,
+    "intensity": 0.85
   }
 ]
