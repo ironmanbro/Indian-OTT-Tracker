@@ -1,0 +1,18 @@
+/* Onboarding: reuses .btn, .lit and tokens from tonight.css */
+.onb h1{font:400 clamp(36px,5vw,56px)/1.02 var(--display);margin:0 0 var(--s5);text-wrap:balance}
+.onb-step{color:var(--muted);font-size:14px;margin:0 0 var(--s2)}
+.onb-apps{display:flex;flex-wrap:wrap;gap:var(--s3);margin-bottom:var(--s6)}
+.onb .btn[aria-pressed=true]{border-color:var(--accent);color:var(--accent)}
+.onb .btn:disabled{opacity:.4;cursor:not-allowed}
+.onb-bar{display:flex;align-items:center;gap:var(--s4);flex-wrap:wrap;margin-bottom:var(--s5)}
+.onb-bar input{flex:1 1 220px;background:var(--surface);color:var(--text);border:1px solid var(--line);border-radius:var(--r-control);padding:var(--s3) var(--s4);font:inherit}
+.onb-bar span{color:var(--text-2);font-size:14px}
+.onb-wall{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:var(--s3)}
+.onb-poster{aspect-ratio:2/3;border-radius:var(--r-poster);overflow:hidden;background:var(--surface);padding:0;transition:box-shadow var(--m150) var(--ease-out)}
+.onb-poster img{width:100%;height:100%;object-fit:cover;display:block}
+.onb-poster:hover{box-shadow:0 0 0 2px var(--bg),0 0 0 3px var(--text-2)}
+.onb-poster[aria-pressed=true]{box-shadow:0 0 0 2px var(--bg),0 0 0 5px var(--accent)}
+.onb-card{max-width:300px}
+.onb-card .lit{margin-bottom:var(--s4)}
+.onb-title{font:400 28px/1.1 var(--display);margin:0 0 var(--s4)}
+.onb-title small{font:14px var(--body);color:var(--muted)}
