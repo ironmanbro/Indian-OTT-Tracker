@@ -25,7 +25,7 @@ export function platformFor(movie, apps) {
   const freeOnly = !mine && apps.includes('free') && free[0];
   const raw = mine || freeOnly || flatrate[0] || free[0] || '';
   const name = shortName(raw);
-  const label = mine ? `On your ${name}` : freeOnly ? `Free on ${name}` : `Needs ${name}`;
+  const label = !raw ? '' : mine ? `On your ${name}` : freeOnly ? `Free on ${name}` : `Needs ${name}`;
   const url = SEARCH[raw]
     ? SEARCH[raw] + encodeURIComponent(movie.title)
     : 'https://www.google.com/search?q=' + encodeURIComponent(`${movie.title} ${movie.year ?? ''} watch online India`);
@@ -43,7 +43,7 @@ export default function Tonight({ catalog: { movies }, profile, update }) {
   const [pinned, setPinned] = useState(null);
   const [includeOtherApps, setIncludeOtherApps] = useState(false);
 
-  useEffect(() => { update((p) => ({ ...p, lastVisit: Date.now() })); }, []); // once on mount
+  useEffect(() => { update((p) => ({ ...p, lastVisit: Date.now() })); }, [update]); // update is stable, so this runs once on mount
 
   const ranked = useMemo(
     () => mmrPick(
@@ -61,7 +61,7 @@ export default function Tonight({ catalog: { movies }, profile, update }) {
   useEffect(() => {
     const t = setTimeout(() => pickRef.current && update((p) => markShown(p, pickRef.current.id)), 600);
     return () => clearTimeout(t);
-  }, [mood.load, mood.intensity]);
+  }, [mood.load, mood.intensity, update]);
 
   const onMood = (m) => {
     setMood(m);
@@ -90,7 +90,7 @@ export default function Tonight({ catalog: { movies }, profile, update }) {
           <PickCard
             movie={pick}
             plat={plat}
-            reason={reasonFor({ movie: pick, mood, signals: profile.signals, index, moviesById, platform: plat.name })}
+            reason={reasonFor({ movie: pick, mood, signals: profile.signals, index, moviesById, platformLabel: plat.label })}
             onWatch={() => signal(pick.id, 'chosen', { lastChosen: pick.id })}
             onSkip={() => decide('skipped')}
             onVerdict={decide}
@@ -101,8 +101,12 @@ export default function Tonight({ catalog: { movies }, profile, update }) {
         </>
       ) : (
         <section className="empty">
-          <p>Nothing on your apps fits this mood yet.</p>
-          {!includeOtherApps && <button className="btn" onClick={() => setIncludeOtherApps(true)}>Include other apps</button>}
+          {includeOtherApps ? <p>Nothing fits this mood yet. Try moving the sliders.</p> : (
+            <>
+              <p>Nothing on your apps fits this mood yet.</p>
+              <button className="btn" onClick={() => setIncludeOtherApps(true)}>Include other apps</button>
+            </>
+          )}
         </section>
       )}
     </>

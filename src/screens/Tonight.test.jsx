@@ -1,7 +1,7 @@
 // @vitest-environment jsdom
 import { describe, it, expect, afterEach } from 'vitest';
 import { render, screen, fireEvent, cleanup } from '@testing-library/react';
-import { useState } from 'react';
+import { useCallback, useState } from 'react';
 import Tonight from './Tonight.jsx';
 
 afterEach(cleanup);
@@ -15,7 +15,8 @@ const base = { v: 2, apps: ['Netflix'], signals: [], shown: {}, mood: { load: 0.
 
 function Harness({ initial }) {
   const [profile, setProfile] = useState(initial);
-  return <Tonight catalog={{ movies, source: 'test' }} profile={profile} update={(fn) => setProfile(fn)} />;
+  const update = useCallback((fn) => setProfile(fn), []); // stable, like useProfile
+  return <Tonight catalog={{ movies, source: 'test' }} profile={profile} update={update} />;
 }
 
 describe('Tonight', () => {
@@ -24,6 +25,14 @@ describe('Tonight', () => {
     render(<Harness initial={{ ...base, signals }} />);
     expect(screen.getByText('Nothing on your apps fits this mood yet.')).toBeTruthy();
     expect(screen.getByRole('button', { name: 'Include other apps' })).toBeTruthy();
+  });
+
+  it('with other apps included and still nothing, suggests the sliders', () => {
+    const signals = movies.map((m) => ({ id: m.id, kind: 'liked', at: 1 }));
+    render(<Harness initial={{ ...base, signals }} />);
+    fireEvent.click(screen.getByRole('button', { name: 'Include other apps' }));
+    expect(screen.getByText('Nothing fits this mood yet. Try moving the sliders.')).toBeTruthy();
+    expect(screen.queryByRole('button', { name: 'Include other apps' })).toBeNull();
   });
 
   it('"Not tonight" changes the pick', () => {

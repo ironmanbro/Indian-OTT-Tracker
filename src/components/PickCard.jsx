@@ -31,7 +31,7 @@ export default function PickCard({ movie, plat, reason, onWatch, onSkip, onVerdi
         <ul className="facts">
           {movie.year && <li>{movie.year}</li>}
           {movie.runtime > 0 && <li>{hm(movie.runtime)}</li>}
-          <li className="on">{plat.label}</li>
+          {plat.label && <li className="on">{plat.label}</li>}
         </ul>
         <p className="stub">{reason}</p>
         {asking ? (
