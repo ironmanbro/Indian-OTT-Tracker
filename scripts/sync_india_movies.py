@@ -12,7 +12,7 @@ Pipeline
 
 Usage
   export TMDB_API_KEY=your_key_here      # v3 API key OR v4 read-access token
-  python scripts/sync_india_movies.py   # defaults: top 1000 → public/india_movies.json
+  python scripts/sync_india_movies.py   # defaults: top 2000 → public/india_movies.json
   python scripts/sync_india_movies.py --top 200 --delay 0.1
   python scripts/sync_india_movies.py --no-imdb          # skip the IMDb rating join
 
@@ -39,11 +39,18 @@ from datetime import datetime, timedelta, timezone
 
 import requests
 
+from mood import apply_overrides, compute_mood, load_overrides
+
 IMDB_RATINGS_URL = "https://datasets.imdbws.com/title.ratings.tsv.gz"
 EXPORT_URL = "https://files.tmdb.org/p/exports/movie_ids_{date}.json.gz"
 API_BASE = "https://api.themoviedb.org/3"
 POSTER_BASE = "https://image.tmdb.org/t/p/w500"
 REGION = "IN"
+INDIAN_LANGS = ["hi", "ta", "te", "ml", "kn", "bn", "mr"]
+HERE = os.path.dirname(os.path.abspath(__file__))
+with open(os.path.join(HERE, "mood_weights.json"), encoding="utf-8") as _f:
+    MOOD_WEIGHTS = json.load(_f)
+MOOD_OVERRIDES = load_overrides(os.path.join(HERE, "..", "data", "mood_overrides.json"))
 
 # TMDB provider names -> the app's subscription pill names. Unmatched names pass through.
 PILL_RULES = [
@@ -131,6 +138,22 @@ class Tmdb:
         else:              # v3 key
             self.params["api_key"] = key
 
+    def discover(self, params: dict, retries: int = 4) -> dict:
+        """GET /discover/movie; returns {} if every attempt fails (a missing page must not kill the sync)."""
+        for attempt in range(retries):
+            try:
+                r = self.s.get(f"{API_BASE}/discover/movie", params={**self.params, **params}, timeout=30)
+            except requests.RequestException:
+                time.sleep(2 ** attempt)
+                continue
+            if r.status_code == 200:
+                time.sleep(self.delay)
+                return r.json()
+            if r.status_code == 401:
+                raise SystemExit("TMDB rejected the API key (401). Check TMDB_API_KEY.")
+            time.sleep(float(r.headers.get("Retry-After", 2 ** attempt)) if r.status_code == 429 else 2 ** attempt)
+        return {}
+
     def movie(self, movie_id: int, retries: int = 4):
         """Returns the JSON dict, or None for 404. Retries on 429/5xx/network errors."""
         # Note: the region filter is applied client-side below — watch/providers returns every
@@ -158,6 +181,24 @@ class Tmdb:
         return None
 
 
+def indian_ids(client, pages_per_lang: int):
+    """Popular Indian-language movies streaming in India, per language, de-duped in first-seen order."""
+    ids = []
+    for lang in INDIAN_LANGS:
+        for page in range(1, pages_per_lang + 1):
+            results = client.discover({
+                "with_origin_country": "IN", "with_original_language": lang, "watch_region": REGION,
+                "with_watch_monetization_types": "flatrate|free|ads", "sort_by": "popularity.desc",
+                "vote_count.gte": 50, "page": page, "language": "en-US",
+            }).get("results", [])
+            if not results:
+                break
+            ids += [r["id"] for r in results]
+    ids = uniq(ids)
+    print(f"[discover] {len(ids)} Indian-language ids")
+    return ids
+
+
 def to_movie(d: dict):
     """TMDB details -> app movie dict, or None if it has no India streaming data."""
     rp = (d.get("watch/providers") or {}).get("results", {}).get(REGION) or {}
@@ -175,7 +216,9 @@ def to_movie(d: dict):
     if not genres or runtime <= 0:
         return None
 
-    return {
+    themes = [re.sub(r"\s+", "-", k["name"].strip().lower()) for k in (d.get("keywords") or {}).get("keywords", [])][:8]
+    load, intensity = compute_mood(genres, themes, runtime, MOOD_WEIGHTS)
+    return apply_overrides({
         "id": str(d["id"]),
         "title": d.get("title") or d.get("original_title"),
         "genres": genres,
@@ -187,12 +230,16 @@ def to_movie(d: dict):
         "language": d.get("original_language"),
         # TMDB's /movie/{id} response carries the IMDb id; the rating is joined in later (attach_ratings)
         # TMDB keywords → themes (e.g. "folk-horror", "small-town"); feeds the recommender's theme features
-        "themes": [re.sub(r"\s+", "-", k["name"].strip().lower()) for k in (d.get("keywords") or {}).get("keywords", [])][:8],
+        "themes": themes,
+        "cast": [c["name"] for c in (d.get("credits") or {}).get("cast", [])[:3]],
+        "original_title": d.get("original_title") or d.get("title"),
+        "load": load,
+        "intensity": intensity,
         "director": ", ".join(c["name"] for c in (d.get("credits") or {}).get("crew", []) if c.get("job") == "Director")[:80] or None,
         "imdb_id": d.get("imdb_id") or None,
         "imdb_rating": None,
         "imdb_votes": None,
-    }
+    }, MOOD_OVERRIDES)
 
 
 def enrich(ids, client: Tmdb, cache_path: str):
@@ -204,7 +251,7 @@ def enrich(ids, client: Tmdb, cache_path: str):
                 try:
                     rec = json.loads(line)
                     mv = rec["movie"]
-                    if mv is not None and ("imdb_id" not in mv or "director" not in mv or "themes" not in mv):
+                    if mv is not None and ("imdb_id" not in mv or "director" not in mv or "themes" not in mv or "cast" not in mv):
                         continue  # cached before IMDb/director support → refetch
                     done[rec["id"]] = mv  # movie may be null (= checked, no IN data)
                 except (json.JSONDecodeError, KeyError):
@@ -289,7 +336,8 @@ def save(movies, out_path: str):
 
 def main():
     ap = argparse.ArgumentParser(description="Build india_movies.json from TMDB")
-    ap.add_argument("--top", type=int, default=1000, help="how many most-popular movies to examine")
+    ap.add_argument("--top", type=int, default=2000, help="max movies to examine (Indian ids first, then global popularity fill)")
+    ap.add_argument("--indian-pages", type=int, default=15, help="TMDB discover pages per Indian language")
     ap.add_argument("--delay", type=float, default=0.1, help="seconds between API calls (TMDB allows ~50 req/s)")
     ap.add_argument("--out", default="public/india_movies.json", help="output file (default: public/india_movies.json, served by the site)")
     ap.add_argument("--no-imdb", action="store_true", help="skip joining IMDb ratings")
@@ -299,16 +347,17 @@ def main():
     if not key or key == "YOUR_TMDB_API_KEY":
         sys.exit("Set TMDB_API_KEY first:  export TMDB_API_KEY=your_key_here")
 
+    client = Tmdb(key, args.delay)
     with tempfile.TemporaryDirectory() as tmp:
         gz = download_export(tmp)
-        ids = top_popular_ids(gz, args.top)
+        ids = uniq(indian_ids(client, args.indian_pages) + top_popular_ids(gz, args.top))[: args.top]
 
     # Resume cache lives OUTSIDE public/ so it is never deployed (gitignored: scripts/.cache/)
     cache_dir = os.path.join(os.path.dirname(os.path.abspath(__file__)), ".cache")
     os.makedirs(cache_dir, exist_ok=True)
     os.makedirs(os.path.dirname(os.path.abspath(args.out)), exist_ok=True)
     cache_path = os.path.join(cache_dir, os.path.splitext(os.path.basename(args.out))[0] + ".cache.jsonl")
-    movies = enrich(ids, Tmdb(key, args.delay), cache_path)
+    movies = enrich(ids, client, cache_path)
 
     if not args.no_imdb:
         try:  # ratings are a nice-to-have: never fail the whole sync because of them

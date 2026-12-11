@@ -30,6 +30,9 @@ jobs:
       - name: Install dependencies
         run: pip install -r scripts/requirements.txt
 
+      - name: Run unit tests
+        run: python -m pytest scripts/tests -q
+
       - name: Check TMDB key is configured
         env:
           TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
@@ -42,7 +45,7 @@ jobs:
       - name: Build india_movies.json
         env:
           TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
-        run: python scripts/sync_india_movies.py --top 1000 --delay 0.1
+        run: python scripts/sync_india_movies.py --top 2000 --indian-pages 15 --delay 0.1
 
       - name: Sanity-check output (never overwrite good data with a bad run)
         run: |
@@ -52,6 +55,10 @@ jobs:
           movies = d["movies"]
           rated = sum(1 for m in movies if m.get("imdb_rating"))
           print(f"{len(movies)} movies, {rated} with IMDb ratings")
+          indian = sum(1 for m in movies if m.get("language") in {"hi", "ta", "te", "ml", "kn", "bn", "mr"})
+          print(f"{indian} Indian-language movies")
+          if indian < len(movies) * 0.5:
+              sys.exit("Indian share below 50% - refusing to commit.")
           if len(movies) < 50:
               sys.exit("Too few movies - refusing to commit.")
           if rated < len(movies) * 0.3:

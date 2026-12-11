@@ -1,0 +1,31 @@
+{
+  "base": [0.4, 0.4],
+  "genres": {
+    "Thriller": [0.25, 0.3],
+    "Mystery": [0.3, 0.2],
+    "Crime": [0.2, 0.25],
+    "Horror": [0.05, 0.4],
+    "Action": [-0.05, 0.3],
+    "War": [0.2, 0.3],
+    "Science Fiction": [0.2, 0.15],
+    "Drama": [0.15, 0],
+    "History": [0.2, 0],
+    "Comedy": [-0.25, -0.2],
+    "Family": [-0.25, -0.25],
+    "Romance": [-0.15, -0.2],
+    "Animation": [-0.15, -0.1],
+    "Music": [-0.15, -0.15],
+    "Adventure": [-0.05, 0.1],
+    "Fantasy": [0, 0.05]
+  },
+  "themes": {
+    "nonlinear-timeline": [0.15, 0],
+    "political": [0.15, 0.05],
+    "philosophy": [0.2, 0],
+    "twist-ending": [0.1, 0.1],
+    "friendship": [-0.05, -0.1],
+    "road-trip": [-0.05, -0.1],
+    "feel-good": [-0.1, -0.15]
+  },
+  "runtime_per_min_over_120": 0.0033
+}
