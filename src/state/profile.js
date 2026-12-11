@@ -10,17 +10,25 @@ const fresh = () => ({
   lastVisit: null, lastChosen: null, onboarded: false,
 });
 
-export function loadProfile(storage = localStorage) {
+const isObj = (x) => x && typeof x === 'object' && !Array.isArray(x);
+const unit = (x) => typeof x === 'number' && x >= 0 && x <= 1;
+
+export function loadProfile(storage) {
   try {
-    const p = JSON.parse(storage.getItem(KEY));
-    return p && p.v === 2 ? { ...fresh(), ...p } : fresh();
+    const p = JSON.parse((storage ?? localStorage).getItem(KEY));
+    const ok = p && p.v === 2 && Array.isArray(p.signals) && Array.isArray(p.apps) && isObj(p.shown) && isObj(p.mood) && unit(p.mood.load) && unit(p.mood.intensity);
+    return ok ? { ...fresh(), ...p } : fresh();
   } catch {
     return fresh();
   }
 }
 
-export function saveProfile(p, storage = localStorage) {
-  storage.setItem(KEY, JSON.stringify(p));
+export function saveProfile(p, storage) {
+  try {
+    (storage ?? localStorage).setItem(KEY, JSON.stringify(p));
+  } catch {
+    // quota / private mode: keep working in memory
+  }
 }
 
 export function addSignal(p, id, kind, now) {

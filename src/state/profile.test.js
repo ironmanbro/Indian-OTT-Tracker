@@ -25,6 +25,23 @@ describe('load/save', () => {
   });
 });
 
+describe('robustness', () => {
+  it('survives setItem throwing and a throwing storage getter', () => {
+    const bad = { getItem: () => { throw new Error('x'); }, setItem: () => { throw new Error('quota'); } };
+    expect(() => saveProfile(loadProfile(fake()), bad)).not.toThrow();
+    expect(loadProfile(bad)).toEqual(loadProfile(fake()));
+    // global localStorage missing under node: default path must not throw
+    expect(loadProfile().v).toBe(2);
+    expect(() => saveProfile(loadProfile())).not.toThrow();
+  });
+  it.each([
+    { signals: null }, { shown: 5 }, { mood: {} }, { mood: { load: 2, intensity: 0.5 } }, { apps: 'x' }, { shown: [] },
+  ])('rejects malformed v2 %j', (bad) => {
+    const good = loadProfile(fake());
+    expect(loadProfile(fake(JSON.stringify({ ...good, ...bad })))).toEqual(good);
+  });
+});
+
 describe('signals', () => {
   it('is pure and keeps one verdict per film, keeping skips/chosen', () => {
     const p0 = loadProfile(fake());
