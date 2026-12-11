@@ -1,4 +1,4 @@
-# Cloudflare Workers (static assets + API). Deploy with:  npx wrangler deploy
+# Cloudflare Workers (static assets). Deploy with:  npx wrangler deploy
 # The Worker name must match your Cloudflare project name (Workers & Pages → project name).
 name = "indian-ott-tracker"
 main = "worker/index.js"
@@ -12,4 +12,3 @@ command = "npm run build"
 directory = "./dist"
 binding = "ASSETS"
 
-# Secrets (TMDB_API_KEY) are NOT stored here: Settings → Variables and Secrets, or .dev.vars locally.

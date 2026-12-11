@@ -10,7 +10,6 @@ export default defineConfig({
       output: {
         manualChunks: {
           react: ['react', 'react-dom'],
-          d3: ['d3'],
           motion: ['framer-motion'],
         },
       },

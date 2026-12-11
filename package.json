@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "CineTerminal IN — India OTT movie tracker with swipe onboarding, IMDb ratings and a constellation graph",
+  "description": "CineTerminal IN — mood-based movie picks from what is streaming in India",
   "scripts": {
     "dev": "vite --host",
     "build": "vite build",
@@ -20,9 +20,7 @@
     "node": ">=22.12"
   },
   "dependencies": {
-    "d3": "7.9.0",
     "framer-motion": "11.11.17",
-    "lucide-react": "^0.460.0",
     "react": "18.3.1",
     "react-dom": "18.3.1"
   },
