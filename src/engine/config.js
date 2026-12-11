@@ -1,0 +1,9 @@
+export const WEIGHTS = { taste: 0.5, mood: 0.3, quality: 0.15, fresh: 0.05 };
+export const FEATURE_WEIGHTS = { genre: 3, theme: 1.5, director: 2, cast: 1, language: 0.5 };
+export const SIGNAL = { loved: 2, liked: 1, disliked: -1, skipped: -0.2, chosen: 0.5 };
+export const HALF_LIFE_DAYS = 180;
+export const SKIP_DAYS = 7;
+export const BAYES_M = 5000;
+export const MMR_LAMBDA = 0.7;
+export const LONG_GAP_DAYS = 14;
+export const ALT_COUNT = 4;

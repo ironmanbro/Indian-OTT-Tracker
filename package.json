@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "CineTerminal IN \u2014 India OTT movie tracker with swipe onboarding, IMDb ratings and a constellation graph",
+  "description": "CineTerminal IN — India OTT movie tracker with swipe onboarding, IMDb ratings and a constellation graph",
   "scripts": {
     "dev": "vite --host",
     "build": "vite build",
@@ -12,7 +12,8 @@
     "cf:deploy": "wrangler deploy",
     "sync": "python3 scripts/sync_india_movies.py",
     "deploy:pages": "npm run build && wrangler pages deploy dist --project-name indian-ott-tracker",
-    "posters": "python3 scripts/fetch_posters.py"
+    "posters": "python3 scripts/fetch_posters.py",
+    "test": "vitest run"
   },
   "engines": {
     "node": ">=22.12"
@@ -30,6 +31,7 @@
     "postcss": "8.4.49",
     "tailwindcss": "3.4.17",
     "vite": "5.4.11",
+    "vitest": "^3.2.7",
     "wrangler": "^4.162.0"
   }
 }
