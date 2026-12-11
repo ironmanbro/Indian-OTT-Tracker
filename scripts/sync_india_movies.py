@@ -199,6 +199,14 @@ def indian_ids(client, pages_per_lang: int):
     return ids
 
 
+def trim_overview(text, limit: int = 280):
+    """TMDB overview, whitespace collapsed, cut at a word boundary to at most `limit` chars; None when empty."""
+    s = " ".join((text or "").split())
+    if len(s) <= limit:
+        return s or None
+    return s[: limit - 1].rsplit(" ", 1)[0].rstrip(",;:.") + "…"
+
+
 def to_movie(d: dict):
     """TMDB details -> app movie dict, or None if it has no India streaming data."""
     rp = (d.get("watch/providers") or {}).get("results", {}).get(REGION) or {}
@@ -232,6 +240,7 @@ def to_movie(d: dict):
         # TMDB keywords → themes (e.g. "folk-horror", "small-town"); feeds the recommender's theme features
         "themes": themes,
         "cast": [c["name"] for c in (d.get("credits") or {}).get("cast", [])[:3]],
+        "overview": trim_overview(d.get("overview")),
         "original_title": d.get("original_title") or d.get("title"),
         "load": load,
         "intensity": intensity,
@@ -251,8 +260,8 @@ def enrich(ids, client: Tmdb, cache_path: str):
                 try:
                     rec = json.loads(line)
                     mv = rec["movie"]
-                    if mv is not None and ("imdb_id" not in mv or "director" not in mv or "themes" not in mv or "cast" not in mv):
-                        continue  # cached before IMDb/director support → refetch
+                    if mv is not None and ("imdb_id" not in mv or "director" not in mv or "themes" not in mv or "cast" not in mv or "overview" not in mv):
+                        continue  # cached before IMDb/director/overview support → refetch
                     done[rec["id"]] = mv  # movie may be null (= checked, no IN data)
                 except (json.JSONDecodeError, KeyError):
                     pass

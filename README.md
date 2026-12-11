@@ -10,6 +10,7 @@ Pick tonight's movie from what is streaming in India. Set mood sliders and the a
 
 ## Data
 - A nightly GitHub Action (`.github/workflows/sync-data.yml`, 02:17 UTC) runs `scripts/sync_india_movies.py` and commits `public/india_movies.json` when it changes. Cloudflare redeploys from that commit.
+- Card backs show top cast and a short overview (trimmed to 280 characters) once the next nightly sync adds them; until then those lines are simply left out.
 - The catalogue is Indian-first: titles streaming in India, built from TMDB data with IMDb ratings joined in.
 - Each film gets mood scores. The weights are in `scripts/mood_weights.json`, and per-film corrections go in `data/mood_overrides.json` (keyed by IMDb id).
 - Run `python scripts/rescore_mood.py` to recompute those scores in `public/india_movies.json` offline (re-run after editing weights or overrides).
