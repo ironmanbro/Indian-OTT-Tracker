@@ -20,12 +20,12 @@ export default function Onboarding({ catalog: { movies }, update }) {
 
   const wall = useMemo(() => {
     const byImdb = new Map(movies.filter((m) => m.imdb_id).map((m) => [m.imdb_id, m]));
-    const byTitle = new Map(movies.map((m) => [`${m.title.toLowerCase()}|${m.year}`, m]));
-    const out = films.map((f) => byImdb.get(f.imdb_id) || byTitle.get(`${f.title.toLowerCase()}|${f.year}`)).filter(Boolean);
+    const byTitle = new Map(movies.map((m) => [`${(m.title ?? '').toLowerCase()}|${m.year}`, m]));
+    const out = films.map((f) => byImdb.get(f.imdb_id) || byTitle.get(`${(f.title ?? '').toLowerCase()}|${f.year}`)).filter(Boolean);
     return [...new Set(out)];
   }, [movies]);
   const q = query.trim().toLowerCase();
-  const shown = q ? movies.filter((m) => m.title.toLowerCase().includes(q)).slice(0, 12) : wall;
+  const shown = q ? movies.filter((m) => (m.title ?? '').toLowerCase().includes(q)).slice(0, 12) : wall;
   const swipes = useMemo(
     () => movies.filter((m) => !favs.includes(m.id)).sort((a, b) => (b.imdb_votes || 0) - (a.imdb_votes || 0)).slice(0, CARDS),
     [movies, favs],
@@ -96,7 +96,7 @@ export default function Onboarding({ catalog: { movies }, update }) {
   }
 
   const m = swipes[card];
-  if (!m) return <section className="onb"><button className="btn primary" onClick={finish}>Finish</button></section>;
+  if (!m) return <section className="onb"><h1>All set</h1><button className="btn primary" onClick={finish}>Finish</button></section>;
   return (
     <section className="onb">
       <p className="onb-step">Step 3 of 3, film {card + 1} of {swipes.length}</p>

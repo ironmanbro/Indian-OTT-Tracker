@@ -27,7 +27,7 @@ export default function App() {
 
   const props = { catalog, profile, update };
   let screen;
-  if (!catalog) screen = <p className="status">Loading films</p>;
+  if (!catalog) screen = <p className="status" role="status">Loading films</p>;
   else if (page === 'taste') screen = <Taste {...props} />;
   else screen = profile.onboarded ? <Tonight {...props} /> : <Onboarding {...props} />;
 
@@ -41,7 +41,7 @@ export default function App() {
         </div>
       </nav>
       <main>
-        {catalog?.source === 'fallback' && <p className="status">Showing sample films. The full catalogue could not load.</p>}
+        {catalog?.source === 'fallback' && <p className="status" role="status">Showing sample films. The full catalogue could not load.</p>}
         {screen}
       </main>
       <Footer />

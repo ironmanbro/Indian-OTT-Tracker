@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useMemo, useRef, useState } from 'react';
 import { loadProfile, removeSignal } from '../state/profile.js';
 import { describeTaste } from '../engine/describe.js';
 import MoodMap from '../components/MoodMap.jsx';
@@ -10,6 +10,7 @@ const GROUPS = [['loved', 'Loved'], ['liked', 'Liked'], ['disliked', 'Not for me
 
 export default function Taste({ catalog: { movies }, profile, update }) {
   const [confirm, setConfirm] = useState(false);
+  const heading = useRef(null);
   const byId = useMemo(() => new Map(movies.map((m) => [m.id, m])), [movies]);
   const rated = profile.signals
     .filter((s) => GROUPS.some(([k]) => k === s.kind) && byId.has(s.id))
@@ -24,7 +25,7 @@ export default function Taste({ catalog: { movies }, profile, update }) {
 
   return (
     <section className="taste">
-      <h1>Your taste</h1>
+      <h1 ref={heading} tabIndex={-1}>Your taste</h1>
       {describeTaste(profile.signals, byId).map((t) => <p key={t} className="taste-line">{t}</p>)}
 
       {rated.length > 0 && <MoodMap films={rated} />}
@@ -39,7 +40,7 @@ export default function Taste({ catalog: { movies }, profile, update }) {
               {list.map(({ movie: m }) => (
                 <li key={m.id}>
                   <span>{m.title} <small>{m.year}</small></span>
-                  <button className="btn" aria-label={`Undo ${m.title}`} onClick={() => update((p) => removeSignal(p, m.id))}>Undo</button>
+                  <button className="btn" aria-label={`Undo ${m.title}`} onClick={() => { update((p) => removeSignal(p, m.id)); heading.current?.focus(); }}>Undo</button>
                 </li>
               ))}
             </ul>
