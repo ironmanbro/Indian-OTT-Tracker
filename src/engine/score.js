@@ -1,4 +1,4 @@
-﻿import { WEIGHTS, SKIP_DAYS, BAYES_M, GRID_COUNT, GRID_POOL, GRID_GENRE_CAP, MMR_LAMBDA } from './config.js';
+import { WEIGHTS, SKIP_DAYS, BAYES_M, GRID_COUNT, GRID_POOL, GRID_GENRE_CAP, MMR_LAMBDA } from './config.js';
 import { cosine } from './features.js';
 import { tasteVector } from './profile.js';
 
@@ -19,7 +19,9 @@ function qualityMap(movies) {
 
 // filters: include = wanted genres (any one, or every one when `all`), exclude = genres to leave out. Empty = no filter.
 export function genreMatch(m, filters) {
-  const { include = [], exclude = [], all = false } = filters || {};
+  const { include = [], exclude = [], all = false, lang = '', short = false } = filters || {};
+  if (lang && m.language !== lang) return false;
+  if (short && !(m.runtime > 0 && m.runtime < 120)) return false;
   const g = m.genres || [];
   if (exclude.some((x) => g.includes(x))) return false;
   if (!include.length) return true;

@@ -11,32 +11,49 @@ export function topGenres(movies) {
   return [...n].sort((a, b) => b[1] - a[1]).slice(0, 12).map(([g]) => g);
 }
 
-// filters: { include, exclude, all }. A genre sits in one group at most; "Rom com" needs both genres.
+const INDIAN = ['hi', 'ta', 'te', 'ml', 'kn', 'bn', 'mr'];
+const names = new Intl.DisplayNames(['en'], { type: 'language' });
+
+// filters: { include, exclude, all, lang, short }. A genre chip cycles off → wanted → left out; "Rom com" needs both genres.
 export default function GenreFilter({ movies, filters, onChange }) {
   const genres = useMemo(() => topGenres(movies), [movies]);
-  const { include, exclude, all } = filters;
+  const langs = useMemo(() => {
+    const present = new Set(movies.map((m) => m.language));
+    return [...INDIAN, 'en', 'ko', 'ja'].filter((l) => present.has(l));
+  }, [movies]);
+  const { include, exclude, all, lang = '', short = false } = filters;
   const romcom = all && include.length === 2 && ROMCOM.every((g) => include.includes(g));
-  const toggleIn = (g) => onChange({
-    include: include.includes(g) ? without(include, g) : [...include, g], exclude: without(exclude, g), all: false,
-  });
-  const toggleOut = (g) => onChange({
-    include: without(include, g), exclude: exclude.includes(g) ? without(exclude, g) : [...exclude, g], all: all && !ROMCOM.includes(g),
-  });
-  const toggleRomcom = () => onChange(romcom
-    ? { include: [], exclude, all: false }
+  const set = (patch) => onChange({ ...filters, ...patch });
+  const state = (g) => (exclude.includes(g) ? 'out' : !romcom && include.includes(g) ? 'in' : 'off');
+  const cycle = (g) => set({
+    in: { include: without(include, g), exclude: [...exclude, g], all: false },
+    out: { exclude: without(exclude, g) },
+    off: { include: [...without(include, g), g], all: false },
+  }[state(g)]);
+  const toggleRomcom = () => set(romcom
+    ? { include: [], all: false }
     : { include: ROMCOM, exclude: exclude.filter((g) => !ROMCOM.includes(g)), all: true });
+  const active = (romcom ? 1 : include.length) + exclude.length + (lang ? 1 : 0) + (short ? 1 : 0);
 
   return (
-    <section className="genres" aria-label="Genres">
+    <details className="genres">
+      <summary className="btn">Filters{active > 0 && ` (${active})`}</summary>
+      <div className="chips">
+        <label className="chips-label" htmlFor="f-lang">Language</label>
+        <select id="f-lang" className="chip" value={lang} onChange={(e) => set({ lang: e.target.value })}>
+          <option value="">Any</option>
+          {langs.map((l) => <option key={l} value={l}>{names.of(l)}</option>)}
+        </select>
+        <button className="chip" aria-pressed={short} onClick={() => set({ short: !short })}>Under 2 hours</button>
+      </div>
       <div className="chips" role="group" aria-labelledby="g-in">
-        <span className="chips-label" id="g-in">In the mood for</span>
+        <span className="chips-label" id="g-in">Tap to want, twice to leave out</span>
         <button className="chip" aria-pressed={romcom} onClick={toggleRomcom}>Rom com</button>
-        {genres.map((g) => <button key={g} className="chip" aria-pressed={!romcom && include.includes(g)} onClick={() => toggleIn(g)}>{g}</button>)}
+        {genres.map((g) => (
+          <button key={g} className="chip" data-state={state(g)} aria-pressed={state(g) === 'in' ? true : state(g) === 'out' ? 'mixed' : false}
+            aria-label={state(g) === 'out' ? `${g}, left out` : g} onClick={() => cycle(g)}>{g}</button>
+        ))}
       </div>
-      <div className="chips" role="group" aria-labelledby="g-out">
-        <span className="chips-label" id="g-out">Leave out</span>
-        {genres.map((g) => <button key={g} className="chip" aria-label={`Leave out ${g}`} aria-pressed={exclude.includes(g)} onClick={() => toggleOut(g)}>{g}</button>)}
-      </div>
-    </section>
+    </details>
   );
 }

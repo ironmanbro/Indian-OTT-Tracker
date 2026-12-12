@@ -1,11 +1,12 @@
 import { useEffect, useRef, useState } from 'react';
 import Poster from './Poster.jsx';
+import { trailerUrl } from './links.js';
 
 const hm = (m) => `${Math.floor(m / 60)}h ${String(m % 60).padStart(2, '0')}m`;
 
 // Front: poster, title, year. Back: the details. Click, Enter or Space flips (the front is a button);
 // hover flips too on mouse devices (CSS); Esc flips back. plat: { label } from platformFor.
-export default function FlipCard({ movie, plat, flipped, onFlip, onPick, onVerdict }) {
+export default function FlipCard({ movie, plat, flipped, onFlip, onPick, onVerdict, saved, onSave }) {
   const [asking, setAsking] = useState(false);
   const front = useRef(null);
   useEffect(() => { if (!flipped) setAsking(false); }, [flipped]);
@@ -32,6 +33,7 @@ export default function FlipCard({ movie, plat, flipped, onFlip, onPick, onVerdi
         {cast.length > 0 && <p>With {cast.join(', ')}</p>}
         {movie.overview && <p className="overview">{movie.overview}</p>}
         {plat.label && <p className="on">{plat.label}</p>}
+        <p><a href={trailerUrl(movie)} target="_blank" rel="noopener">Trailer</a></p>
         {asking ? (
           <div className="flip-actions" role="group" aria-label={`Did you like ${movie.title}?`}>
             <button className="btn" onClick={() => onVerdict(movie.id, 'liked')}>Liked it</button>
@@ -41,6 +43,7 @@ export default function FlipCard({ movie, plat, flipped, onFlip, onPick, onVerdi
           <div className="flip-actions">
             <button className="btn primary" onClick={() => onPick(movie.id)}>Pick this</button>
             <button className="btn" onClick={() => setAsking(true)}>Seen it</button>
+            <button className="btn" aria-pressed={saved} onClick={() => onSave(movie.id)}>{saved ? 'Saved' : 'Save'}</button>
           </div>
         )}
       </div>

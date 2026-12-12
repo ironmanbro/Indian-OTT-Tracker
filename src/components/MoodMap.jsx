@@ -8,12 +8,23 @@ const KIND = { loved: 'loved', liked: 'liked', disliked: 'not for me' };
 // Label each dot on the side with room (right half labels point left); skip a label that would sit on one already placed.
 function place(films, taken) {
   const boxes = [...taken];
-  return films.map((f) => {
-    const m = f.movie, cx = x(m.load), cy = y(m.intensity);
+  const dots = [];
+  const spread = films.map((f) => {
+    const m = f.movie, cy = y(m.intensity);
+    // films with near-equal mood would hide each other: step sideways until the dot is clear
+    let cx = x(m.load);
+    for (let i = 0; i < 6 && dots.some(([a, b]) => Math.hypot(a - cx, b - cy) < 9); i++) cx += cx > W / 2 ? -9 : 9;
+    dots.push([cx, cy]);
+    return { ...f, cx, cy };
+  });
+  return spread.map((f) => {
+    const { movie: m, cx, cy } = f;
     const text = m.title.length > 16 ? m.title.slice(0, 15) + '…' : m.title;
     const w = text.length * 5.4, left = cx > W / 2;
     const x0 = left ? cx - 8 - w : cx + 8;
-    const hit = boxes.some((b) => x0 < b[0] + b[2] && b[0] < x0 + w && cy - 5 < b[1] + 10 && b[1] < cy + 5);
+    // a label may sit on neither another label nor another film's dot
+    const hit = boxes.some((b) => x0 < b[0] + b[2] && b[0] < x0 + w && cy - 5 < b[1] + 10 && b[1] < cy + 5)
+      || dots.some(([a, b]) => (a !== cx || b !== cy) && a + 5 > x0 && a - 5 < x0 + w && Math.abs(b - cy) < 9);
     if (!hit) boxes.push([x0, cy - 5, w]);
     return { ...f, cx, cy, text, left, show: !hit };
   });

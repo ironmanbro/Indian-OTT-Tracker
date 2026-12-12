@@ -189,7 +189,7 @@ def indian_ids(client, pages_per_lang: int):
             results = client.discover({
                 "with_origin_country": "IN", "with_original_language": lang, "watch_region": REGION,
                 "with_watch_monetization_types": "flatrate|free|ads", "sort_by": "popularity.desc",
-                "vote_count.gte": 50, "page": page, "language": "en-US",
+                "vote_count.gte": 10, "page": page, "language": "en-US",
             }).get("results", [])
             if not results:
                 break
@@ -232,6 +232,7 @@ def to_movie(d: dict):
         "genres": genres,
         "runtime": runtime,
         "platforms": {"flatrate": flatrate, "free": free},
+        "watch_link": rp.get("link"),
         "poster": f"{POSTER_BASE}{d['poster_path']}" if d.get("poster_path") else None,  # https://image.tmdb.org/t/p/w500/<poster_path>
         "poster_path": d.get("poster_path") or None,
         "year": int(d["release_date"][:4]) if d.get("release_date") else None,

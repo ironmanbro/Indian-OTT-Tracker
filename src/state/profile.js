@@ -7,21 +7,21 @@ const VERDICT = new Set(['loved', 'liked', 'disliked']);
 
 const fresh = () => ({
   v: 2, apps: [], signals: [], shown: {}, mood: { load: 0.5, intensity: 0.5 },
-  lastVisit: null, lastChosen: null, onboarded: false, filters: noFilters(),
+  lastVisit: null, lastChosen: null, onboarded: false, filters: noFilters(), saved: [],
 });
-export const noFilters = () => ({ include: [], exclude: [], all: false });
+export const noFilters = () => ({ include: [], exclude: [], all: false, lang: '', short: false });
 
 const isObj = (x) => x && typeof x === 'object' && !Array.isArray(x);
 const unit = (x) => typeof x === 'number' && x >= 0 && x <= 1;
 const strs = (x) => Array.isArray(x) && x.every((s) => typeof s === 'string');
 // Older v2 profiles have no filters; a bad filters value resets only the filters, not the whole profile.
-const filtersOf = (f) => (isObj(f) && strs(f.include) && strs(f.exclude) ? { include: f.include, exclude: f.exclude, all: f.all === true } : noFilters());
+const filtersOf = (f) => (isObj(f) && strs(f.include) && strs(f.exclude) ? { include: f.include, exclude: f.exclude, all: f.all === true, lang: typeof f.lang === 'string' ? f.lang : '', short: f.short === true } : noFilters());
 
 export function loadProfile(storage) {
   try {
     const p = JSON.parse((storage ?? localStorage).getItem(KEY));
     const ok = p && p.v === 2 && Array.isArray(p.signals) && Array.isArray(p.apps) && isObj(p.shown) && isObj(p.mood) && unit(p.mood.load) && unit(p.mood.intensity);
-    return ok ? { ...fresh(), ...p, filters: filtersOf(p.filters) } : fresh();
+    return ok ? { ...fresh(), ...p, filters: filtersOf(p.filters), saved: strs(p.saved) ? p.saved : [] } : fresh();
   } catch {
     return fresh();
   }
@@ -41,6 +41,8 @@ export function addSignal(p, id, kind, now) {
 }
 
 export const removeSignal = (p, id) => ({ ...p, signals: p.signals.filter((s) => s.id !== id) });
+
+export const toggleSaved = (p, id) => ({ ...p, saved: p.saved?.includes(id) ? p.saved.filter((x) => x !== id) : [...(p.saved || []), id] });
 
 export const markShown = (p, id) => ({ ...p, shown: { ...p.shown, [id]: (p.shown[id] || 0) + 1 } });
 

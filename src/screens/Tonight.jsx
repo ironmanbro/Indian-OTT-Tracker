@@ -3,7 +3,7 @@ import { buildIndex } from '../engine/features.js';
 import { scoreAll, browse } from '../engine/score.js';
 import { reasonFor } from '../engine/reason.js';
 import { MAP_COUNT } from '../engine/config.js';
-import { addSignal, markShown, startMood, noFilters } from '../state/profile.js';
+import { addSignal, markShown, startMood, noFilters, toggleSaved } from '../state/profile.js';
 import MoodSliders from '../components/MoodSliders.jsx';
 import PickCard from '../components/PickCard.jsx';
 import GenreFilter from '../components/GenreFilter.jsx';
@@ -48,6 +48,7 @@ export default function Tonight({ catalog: { movies }, profile, update }) {
   const [includeOtherApps, setIncludeOtherApps] = useState(false);
   const [flipped, setFlipped] = useState(null);
   const [more, setMore] = useState(false);
+  const [query, setQuery] = useState('');
   const pickRegion = useRef(null);
   const filters = profile.filters || noFilters();
 
@@ -58,10 +59,21 @@ export default function Tonight({ catalog: { movies }, profile, update }) {
     [movies, index, profile.signals, profile.apps, mood, includeOtherApps, now, shown, filters],
   );
   const ranked = useMemo(() => browse(scored, index, filters), [scored, index, filters]);
-  const top = (pinned && scored.find((r) => r.movie.id === pinned)) || ranked[0];
+  // a searched or map film may be outside the current filters, so fall back to the catalogue
+  const top = (pinned && (scored.find((r) => r.movie.id === pinned) || (moviesById.has(pinned) && { movie: moviesById.get(pinned) }))) || ranked[0];
   const pick = top?.movie;
   const plat = pick && platformFor(pick, profile.apps);
-  const grid = ranked.filter((r) => r !== top).slice(0, 24);
+  const grid = ranked.filter((r) => r.movie.id !== pick?.id).slice(0, 24);
+  const q = query.trim().toLowerCase();
+  const found = q.length < 2 ? [] : movies.filter((m) => m.title.toLowerCase().includes(q)).slice(0, 8);
+  const card = (movie) => (
+    <FlipCard
+      key={movie.id} movie={movie} plat={platformFor(movie, profile.apps)}
+      flipped={flipped === movie.id} onFlip={(on) => setFlipped(on ? movie.id : null)}
+      onPick={choose} onVerdict={(id, kind) => { setFlipped(null); signal(id, kind); }}
+      saved={profile.saved?.includes(movie.id) || false} onSave={(id) => update((p) => toggleSaved(p, id))}
+    />
+  );
 
   const pickRef = useRef(pick);
   pickRef.current = pick;
@@ -81,12 +93,13 @@ export default function Tonight({ catalog: { movies }, profile, update }) {
   const choose = (id) => {
     setPinned(id);
     setFlipped(null);
+    setQuery('');
     pickRegion.current?.scrollIntoView?.({ behavior: window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
   };
 
   const asked = askId && profile.lastChosen === askId && moviesById.get(askId)
     && !profile.signals.some((s) => s.id === askId && VERDICT.has(s.kind));
-  const filtered = filters.include.length > 0 || filters.exclude.length > 0;
+  const filtered = filters.include.length > 0 || filters.exclude.length > 0 || !!filters.lang || !!filters.short;
 
   return (
     <>
@@ -99,7 +112,15 @@ export default function Tonight({ catalog: { movies }, profile, update }) {
         </p>
       )}
       <MoodSliders mood={mood} onChange={onMood} />
-      <GenreFilter movies={movies} filters={filters} onChange={onFilters} />
+      <div className="tools">
+        <GenreFilter movies={movies} filters={filters} onChange={onFilters} />
+        <input type="search" className="search" aria-label="Search films" placeholder="Search films" value={query} onChange={(e) => setQuery(e.target.value)} />
+      </div>
+      {q.length >= 2 && (
+        <section className="more" aria-label="Search results">
+          {found.length ? <div className="grid">{found.map(card)}</div> : <p className="status" role="status">No film by that name in the list.</p>}
+        </section>
+      )}
       <div ref={pickRegion} className="pick-anchor" />
       {pick ? (
         <>
@@ -110,23 +131,19 @@ export default function Tonight({ catalog: { movies }, profile, update }) {
             onWatch={() => signal(pick.id, 'chosen', { lastChosen: pick.id })}
             onSkip={() => decide('skipped')}
             onVerdict={decide}
+            saved={profile.saved?.includes(pick.id) || false}
+            onSave={() => update((p) => toggleSaved(p, pick.id))}
           />
           {grid.length > 0 && (
             <section className="more">
               <div className="row-head"><h2>More for this mood</h2><span>Click a poster to see more</span></div>
               <div className="grid">
-                {grid.slice(0, more ? grid.length : FIRST).map((r) => (
-                  <FlipCard
-                    key={r.movie.id} movie={r.movie} plat={platformFor(r.movie, profile.apps)}
-                    flipped={flipped === r.movie.id} onFlip={(on) => setFlipped(on ? r.movie.id : null)}
-                    onPick={choose} onVerdict={(id, kind) => { setFlipped(null); signal(id, kind); }}
-                  />
-                ))}
+                {grid.slice(0, more ? grid.length : FIRST).map((r) => card(r.movie))}
               </div>
               {!more && grid.length > FIRST && <button className="btn show-more" onClick={() => setMore(true)}>Show more</button>}
             </section>
           )}
-          <section className="more">
+          <section className="more map-section">
             <div className="row-head"><h2>Where tonight’s picks sit</h2><span>Click a dot to make it tonight’s pick</span></div>
             <MoodMap
               films={scored.slice(0, MAP_COUNT).map((r) => ({ movie: r.movie, kind: r.movie.id === pick.id ? 'current' : undefined }))}
@@ -140,7 +157,7 @@ export default function Tonight({ catalog: { movies }, profile, update }) {
           <p>{includeOtherApps ? 'Nothing fits this mood yet. Try moving the sliders.' : 'Nothing on your apps fits this mood yet.'}</p>
           <div className="actions">
             {!includeOtherApps && <button className="btn" onClick={() => setIncludeOtherApps(true)}>Include other apps</button>}
-            {filtered && <button className="btn" onClick={() => onFilters(noFilters())}>Clear genres</button>}
+            {filtered && <button className="btn" onClick={() => onFilters(noFilters())}>Clear filters</button>}
           </div>
         </section>
       )}

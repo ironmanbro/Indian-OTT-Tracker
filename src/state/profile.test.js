@@ -44,7 +44,7 @@ describe('robustness', () => {
 
 describe('filters', () => {
   it('defaults empty, migrates old v2 profiles and resets a bad value', () => {
-    const empty = { include: [], exclude: [], all: false };
+    const empty = { include: [], exclude: [], all: false, lang: '', short: false };
     expect(loadProfile(fake()).filters).toEqual(empty);
     const { filters, ...old } = loadProfile(fake());
     const migrated = loadProfile(fake(JSON.stringify({ ...old, signals: [{ id: 'a', kind: 'loved', at: 1 }] })));
@@ -56,7 +56,7 @@ describe('filters', () => {
   });
   it('round-trips filters', () => {
     const s = fake();
-    const p = { ...loadProfile(s), filters: { include: ['Romance', 'Comedy'], exclude: ['Animation'], all: true } };
+    const p = { ...loadProfile(s), filters: { include: ['Romance', 'Comedy'], exclude: ['Animation'], all: true, lang: 'hi', short: true } };
     saveProfile(p, s);
     expect(loadProfile(s).filters).toEqual(p.filters);
   });

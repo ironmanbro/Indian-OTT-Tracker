@@ -57,8 +57,8 @@ jobs:
           print(f"{len(movies)} movies, {rated} with IMDb ratings")
           indian = sum(1 for m in movies if m.get("language") in {"hi", "ta", "te", "ml", "kn", "bn", "mr"})
           print(f"{indian} Indian-language movies")
-          if indian < len(movies) * 0.5:
-              sys.exit("Indian share below 50% - refusing to commit.")
+          if indian < 100:
+              sys.exit("Fewer than 100 Indian-language movies - refusing to commit.")
           if len(movies) < 50:
               sys.exit("Too few movies - refusing to commit.")
           if rated < len(movies) * 0.3:

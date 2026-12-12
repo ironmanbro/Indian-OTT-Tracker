@@ -1,8 +1,9 @@
 import { useMemo, useRef, useState } from 'react';
-import { loadProfile, removeSignal } from '../state/profile.js';
+import { loadProfile, removeSignal, toggleSaved } from '../state/profile.js';
 import { describeTaste } from '../engine/describe.js';
 import MoodMap from '../components/MoodMap.jsx';
 import { APPS } from './Onboarding.jsx';
+import { platformFor } from './Tonight.jsx';
 import '../styles/tonight.css';
 import '../styles/taste.css';
 
@@ -47,6 +48,23 @@ export default function Taste({ catalog: { movies }, profile, update }) {
           </div>
         );
       })}
+
+      {profile.saved?.some((id) => byId.has(id)) && (
+        <div className="taste-group">
+          <h2>Saved for later</h2>
+          <ul>
+            {profile.saved.filter((id) => byId.has(id)).map((id) => {
+              const m = byId.get(id);
+              return (
+                <li key={id}>
+                  <a href={platformFor(m, profile.apps).url} target="_blank" rel="noopener">{m.title} <small>{m.year}</small></a>
+                  <button className="btn" aria-label={`Remove ${m.title}`} onClick={() => { update((p) => toggleSaved(p, id)); heading.current?.focus(); }}>Remove</button>
+                </li>
+              );
+            })}
+          </ul>
+        </div>
+      )}
 
       <div className="taste-group">
         <h2>Your apps</h2>

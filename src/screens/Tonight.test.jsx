@@ -64,17 +64,19 @@ describe('Tonight', () => {
   it('genre chips filter, rom com needs both, leave out removes, and an empty result offers Clear genres', () => {
     render(<Harness initial={base} list={many} />);
     const genresOf = () => all().map((t) => many.find((m) => m.title === t).genres);
-    fireEvent.click(screen.getByRole('button', { name: 'Leave out Animation' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Animation' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Animation' }));
     expect(genresOf().every((g) => !g.includes('Animation'))).toBe(true);
     fireEvent.click(screen.getByRole('button', { name: 'Rom com' }));
     expect(screen.getByRole('button', { name: 'Rom com' }).getAttribute('aria-pressed')).toBe('true');
     expect(genresOf().every((g) => g.includes('Romance') && g.includes('Comedy'))).toBe(true);
     // choosing a genre to leave out takes it out of the wanted group
-    fireEvent.click(screen.getByRole('button', { name: 'Leave out Comedy' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Comedy' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Comedy' }));
     expect(screen.getByRole('button', { name: 'Rom com' }).getAttribute('aria-pressed')).toBe('false');
-    fireEvent.click(screen.getByRole('button', { name: 'Leave out Romance' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Romance' }));
     expect(screen.getByText('Nothing on your apps fits this mood yet.')).toBeTruthy();
-    fireEvent.click(screen.getByRole('button', { name: 'Clear genres' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Clear filters' }));
     expect(screen.getByRole('heading', { level: 1 })).toBeTruthy();
   });
 
@@ -113,5 +115,16 @@ describe('Tonight', () => {
     const before = screen.getByRole('heading', { level: 1 }).textContent;
     fireEvent.click(screen.getByRole('button', { name: 'Not tonight' }));
     expect(screen.getByRole('heading', { level: 1 }).textContent).not.toBe(before);
+  });
+
+  it('language filter, search and save', () => {
+    const list = [mk('a'), mk('b', { language: 'ta', title: 'Vikram' })];
+    render(<Harness initial={base} list={list} />);
+    fireEvent.change(screen.getByLabelText('Language'), { target: { value: 'ta' } });
+    expect(pickTitle()).toBe('Vikram');
+    fireEvent.change(screen.getByRole('searchbox'), { target: { value: 'film a' } });
+    expect(titles()).toContain('Film a');
+    fireEvent.click(screen.getAllByRole('button', { name: 'Save' })[0]);
+    expect(screen.getByRole('button', { name: 'Saved' })).toBeTruthy();
   });
 });
