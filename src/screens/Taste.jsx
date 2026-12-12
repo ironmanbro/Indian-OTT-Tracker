@@ -1,9 +1,10 @@
 import { useMemo, useRef, useState } from 'react';
-import { loadProfile, removeSignal, toggleSaved } from '../state/profile.js';
+import { loadProfile, removeSignal, toggleSaved, noFilters } from '../state/profile.js';
 import { describeTaste } from '../engine/describe.js';
 import MoodMap from '../components/MoodMap.jsx';
 import { APPS } from './Onboarding.jsx';
 import { platformFor } from './Tonight.jsx';
+import { topGenres } from '../components/GenreFilter.jsx';
 import '../styles/tonight.css';
 import '../styles/taste.css';
 
@@ -18,6 +19,18 @@ export default function Taste({ catalog: { movies }, profile, update }) {
     .map((s) => ({ movie: byId.get(s.id), kind: s.kind }));
 
   const toggleApp = (a) => update((p) => ({ ...p, apps: p.apps.includes(a) ? p.apps.filter((x) => x !== a) : [...p.apps, a] }));
+  const hidden = profile.filters?.exclude || [];
+  // hiding a genre also drops it from tonight's wanted ones, so the two never contradict
+  const toggleHidden = (g) => update((p) => {
+    const f = { ...noFilters(), ...p.filters };
+    const hide = !f.exclude.includes(g);
+    return { ...p, filters: {
+      ...f,
+      exclude: hide ? [...f.exclude, g] : f.exclude.filter((x) => x !== g),
+      include: hide ? f.include.filter((x) => x !== g) : f.include,
+      all: f.all && !(hide && f.include.includes(g)),
+    } };
+  });
   const reset = () => {
     // A null storage read yields the default profile (onboarded false).
     update(() => loadProfile({ getItem: () => null }));
@@ -65,6 +78,15 @@ export default function Taste({ catalog: { movies }, profile, update }) {
           </ul>
         </div>
       )}
+
+      <div className="taste-group">
+        <h2>Never show me</h2>
+        <div className="actions">
+          {topGenres(movies).map((g) => (
+            <button key={g} className="chip" aria-pressed={hidden.includes(g)} onClick={() => toggleHidden(g)}>{g}</button>
+          ))}
+        </div>
+      </div>
 
       <div className="taste-group">
         <h2>Your apps</h2>

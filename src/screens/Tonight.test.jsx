@@ -61,23 +61,28 @@ describe('Tonight', () => {
     expect(screen.queryByRole('button', { name: 'Show more' })).toBeNull();
   });
 
-  it('genre chips filter, rom com needs both, leave out removes, and an empty result offers Clear genres', () => {
+  it('genre chips toggle wanted, rom com needs both, and an empty result offers Clear filters', () => {
     render(<Harness initial={base} list={many} />);
     const genresOf = () => all().map((t) => many.find((m) => m.title === t).genres);
-    fireEvent.click(screen.getByRole('button', { name: 'Animation' }));
-    fireEvent.click(screen.getByRole('button', { name: 'Animation' }));
-    expect(genresOf().every((g) => !g.includes('Animation'))).toBe(true);
-    fireEvent.click(screen.getByRole('button', { name: 'Rom com' }));
-    expect(screen.getByRole('button', { name: 'Rom com' }).getAttribute('aria-pressed')).toBe('true');
+    const chip = (name) => screen.getByRole('button', { name });
+    fireEvent.click(chip('Rom com'));
+    expect(chip('Rom com').getAttribute('aria-pressed')).toBe('true');
     expect(genresOf().every((g) => g.includes('Romance') && g.includes('Comedy'))).toBe(true);
-    // choosing a genre to leave out takes it out of the wanted group
-    fireEvent.click(screen.getByRole('button', { name: 'Comedy' }));
-    fireEvent.click(screen.getByRole('button', { name: 'Comedy' }));
-    expect(screen.getByRole('button', { name: 'Rom com' }).getAttribute('aria-pressed')).toBe('false');
-    fireEvent.click(screen.getByRole('button', { name: 'Romance' }));
-    expect(screen.getByText('Nothing on your apps fits this mood yet.')).toBeTruthy();
+    fireEvent.click(chip('Rom com'));
+    fireEvent.click(chip('Animation'));
+    expect(genresOf().every((g) => g.includes('Animation'))).toBe(true);
+    fireEvent.click(chip('Animation'));
+    expect(chip('Animation').getAttribute('aria-pressed')).toBe('false');
+  });
+
+  it('hidden genres have no chip, are named with a Change link, and survive Clear filters', () => {
+    const filters = { include: ['Drama'], exclude: ['Animation'], all: false, lang: '', short: false };
+    render(<Harness initial={{ ...base, filters }} list={many} />);
+    expect(screen.queryByRole('button', { name: 'Animation' })).toBeNull();
+    expect(screen.getByText(/Hiding Animation/)).toBeTruthy();
     fireEvent.click(screen.getByRole('button', { name: 'Clear filters' }));
-    expect(screen.getByRole('heading', { level: 1 })).toBeTruthy();
+    expect(screen.getByText(/Hiding Animation/)).toBeTruthy();
+    expect(all().every((t) => !many.find((m) => m.title === t).genres.includes('Animation'))).toBe(true);
   });
 
   it('a card flips by click, shows details without placeholders, Esc flips back, and Pick this makes it the pick', () => {

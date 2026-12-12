@@ -99,7 +99,7 @@ export default function Tonight({ catalog: { movies }, profile, update }) {
 
   const asked = askId && profile.lastChosen === askId && moviesById.get(askId)
     && !profile.signals.some((s) => s.id === askId && VERDICT.has(s.kind));
-  const filtered = filters.include.length > 0 || filters.exclude.length > 0 || !!filters.lang || !!filters.short;
+  const filtered = filters.include.length > 0 || !!filters.lang || !!filters.short;
 
   return (
     <>
@@ -157,7 +157,7 @@ export default function Tonight({ catalog: { movies }, profile, update }) {
           <p>{includeOtherApps ? 'Nothing fits this mood yet. Try moving the sliders.' : 'Nothing on your apps fits this mood yet.'}</p>
           <div className="actions">
             {!includeOtherApps && <button className="btn" onClick={() => setIncludeOtherApps(true)}>Include other apps</button>}
-            {filtered && <button className="btn" onClick={() => onFilters(noFilters())}>Clear filters</button>}
+            {filtered && <button className="btn" onClick={() => onFilters({ ...noFilters(), exclude: filters.exclude })}>Clear filters</button>}
           </div>
         </section>
       )}
