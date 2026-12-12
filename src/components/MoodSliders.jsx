@@ -18,7 +18,9 @@ export default function MoodSliders({ mood, onChange }) {
               aria-label={label} aria-describedby={`q-${key}`} aria-valuetext={now}
               onChange={(e) => onChange({ ...mood, [key]: e.target.value / 100 })}
             />
-            <div className="ends"><span>{words[0]}</span><b>{now}</b><span>{words[2]}</span></div>
+            <div className="ends" aria-hidden="true">
+              {words.map((w) => <span key={w} className={w === now ? 'on' : undefined}>{w}</span>)}
+            </div>
           </div>
         );
       })}

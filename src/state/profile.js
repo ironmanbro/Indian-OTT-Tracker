@@ -7,17 +7,21 @@ const VERDICT = new Set(['loved', 'liked', 'disliked']);
 
 const fresh = () => ({
   v: 2, apps: [], signals: [], shown: {}, mood: { load: 0.5, intensity: 0.5 },
-  lastVisit: null, lastChosen: null, onboarded: false,
+  lastVisit: null, lastChosen: null, onboarded: false, filters: noFilters(),
 });
+export const noFilters = () => ({ include: [], exclude: [], all: false });
 
 const isObj = (x) => x && typeof x === 'object' && !Array.isArray(x);
 const unit = (x) => typeof x === 'number' && x >= 0 && x <= 1;
+const strs = (x) => Array.isArray(x) && x.every((s) => typeof s === 'string');
+// Older v2 profiles have no filters; a bad filters value resets only the filters, not the whole profile.
+const filtersOf = (f) => (isObj(f) && strs(f.include) && strs(f.exclude) ? { include: f.include, exclude: f.exclude, all: f.all === true } : noFilters());
 
 export function loadProfile(storage) {
   try {
     const p = JSON.parse((storage ?? localStorage).getItem(KEY));
     const ok = p && p.v === 2 && Array.isArray(p.signals) && Array.isArray(p.apps) && isObj(p.shown) && isObj(p.mood) && unit(p.mood.load) && unit(p.mood.intensity);
-    return ok ? { ...fresh(), ...p } : fresh();
+    return ok ? { ...fresh(), ...p, filters: filtersOf(p.filters) } : fresh();
   } catch {
     return fresh();
   }

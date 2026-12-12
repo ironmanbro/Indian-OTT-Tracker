@@ -42,6 +42,26 @@ describe('robustness', () => {
   });
 });
 
+describe('filters', () => {
+  it('defaults empty, migrates old v2 profiles and resets a bad value', () => {
+    const empty = { include: [], exclude: [], all: false };
+    expect(loadProfile(fake()).filters).toEqual(empty);
+    const { filters, ...old } = loadProfile(fake());
+    const migrated = loadProfile(fake(JSON.stringify({ ...old, signals: [{ id: 'a', kind: 'loved', at: 1 }] })));
+    expect(migrated.filters).toEqual(empty);
+    expect(migrated.signals).toHaveLength(1);
+    for (const bad of [5, { include: 'x', exclude: [] }, { include: [1], exclude: [] }, []]) {
+      expect(loadProfile(fake(JSON.stringify({ ...old, filters: bad }))).filters).toEqual(empty);
+    }
+  });
+  it('round-trips filters', () => {
+    const s = fake();
+    const p = { ...loadProfile(s), filters: { include: ['Romance', 'Comedy'], exclude: ['Animation'], all: true } };
+    saveProfile(p, s);
+    expect(loadProfile(s).filters).toEqual(p.filters);
+  });
+});
+
 describe('signals', () => {
   it('is pure and keeps one verdict per film, keeping skips/chosen', () => {
     const p0 = loadProfile(fake());
