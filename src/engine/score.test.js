@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import { buildIndex } from './features.js';
-import { scoreAll, mmrPick } from './score.js';
+import { scoreAll, mmrPick, browse } from './score.js';
 
 const DAY = 86400000;
 const now = 1000 * DAY;
@@ -53,6 +53,39 @@ describe('scoreAll', () => {
   it('ranks the film nearer the mood first', () => {
     const r = run([mk('far', { load: 0.9, intensity: 0.9 }), mk('near', { load: 0.1, intensity: 0.1 })], { mood: { load: 0, intensity: 0 } });
     expect(r.map((x) => x.movie.id)).toEqual(['near', 'far']);
+  });
+});
+
+describe('scoreAll filters', () => {
+  const movies = [
+    mk('rom', { genres: ['Romance'] }), mk('com', { genres: ['Comedy'] }), mk('romcom', { genres: ['Romance', 'Comedy'] }),
+    mk('anim', { genres: ['Animation', 'Comedy'] }), mk('dr', { genres: ['Drama'] }),
+  ];
+  it('empty filters keep everything', () => {
+    expect(run(movies, { filters: { include: [], exclude: [] } })).toHaveLength(5);
+  });
+  it('include needs at least one genre, or every genre with all', () => {
+    expect(ids(run(movies, { filters: { include: ['Romance', 'Comedy'], exclude: [] } }))).toEqual(['anim', 'com', 'rom', 'romcom']);
+    expect(ids(run(movies, { filters: { include: ['Romance', 'Comedy'], exclude: [], all: true } }))).toEqual(['romcom']);
+  });
+  it('exclude wins over include', () => {
+    expect(ids(run(movies, { filters: { include: ['Comedy'], exclude: ['Animation'] } }))).toEqual(['com', 'romcom']);
+  });
+});
+
+describe('browse', () => {
+  it('caps one main genre at half the grid unless it was asked for', () => {
+    const movies = Array.from({ length: 60 }, (_, i) => mk('m' + i, { genres: [i < 40 ? 'Animation' : i < 50 ? 'Drama' : 'Comedy'], title: 'm' + i }));
+    const index = buildIndex(movies);
+    const scored = movies.map((m, i) => ({ movie: m, score: 1 - i / 100 }));
+    const share = (list) => list.filter((r) => r.movie.genres[0] === 'Animation').length;
+    // lambda 1 = pure score order, so only the cap keeps Animation out
+    expect(share(mmrPick(scored, index, 25, 1))).toBe(25);
+    expect(share(mmrPick(scored, index, 25, 1, { cap: 12 }))).toBe(12);
+    expect(share(mmrPick(scored, index, 25, 1, { cap: 12, exempt: ['Animation'] }))).toBe(25);
+    const grid = browse(scored, index);
+    expect(grid).toHaveLength(25);
+    expect(share(grid)).toBeLessThanOrEqual(12);
   });
 });
 
