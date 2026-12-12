@@ -88,9 +88,10 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
 
 /* mood map on Tonight */
 .mm-dot[role=button]{cursor:pointer;outline:none}
-.mm-hit{fill:transparent}
+.more .moodmap{max-width:720px;margin:0}
+.mm-dot .mm-hit{fill:transparent}
 .mm-dot[role=button]:hover circle:first-of-type,.mm-dot[role=button]:focus-visible circle:first-of-type{fill:var(--text)}
-.mm-dot[role=button]:focus-visible .mm-hit{stroke:var(--accent);stroke-width:2}
+.mm-dot[role=button]:focus-visible .mm-hit{fill:transparent;stroke:var(--accent);stroke-width:2}
 .mm-dot.current circle:first-of-type{fill:var(--accent)}
 .mm-you circle{fill:none;stroke:var(--accent);stroke-width:2}
 .mm-you text{fill:var(--accent);font-size:11px;font-weight:600}

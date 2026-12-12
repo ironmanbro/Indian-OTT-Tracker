@@ -40,9 +40,14 @@ export default function MoodMap({ films, onSelect, marker, label }) {
             <title>{m.title}</title>
             <circle cx={cx} cy={cy} r="5" />
             {onSelect && <circle className="mm-hit" cx={cx} cy={cy} r="11" />}
-            {show && <text x={left ? cx - 8 : cx + 8} y={cy + 4} textAnchor={left ? 'end' : 'start'}>{text}</text>}
           </g>
         ))}
+        {/* labels after every dot, so no later dot paints over a label */}
+        <g className="mm-labels" aria-hidden="true">
+          {dots.filter((d) => d.show).map(({ movie: m, cx, cy, text, left }) => (
+            <text key={m.id} x={left ? cx - 8 : cx + 8} y={cy + 4} textAnchor={left ? 'end' : 'start'}>{text}</text>
+          ))}
+        </g>
         {marker && (
           <g className="mm-you" aria-hidden="true">
             <circle cx={mx} cy={my} r="8" />

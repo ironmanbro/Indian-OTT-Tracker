@@ -17,6 +17,6 @@
 .mm-dot circle{fill:var(--text-2)}
 .mm-dot.loved circle{fill:var(--accent)}
 .mm-dot.disliked circle{fill:var(--muted)}
-.mm-dot text{fill:var(--text);font-size:10px}
+.mm-labels text{fill:var(--text);font-size:10px;pointer-events:none;paint-order:stroke;stroke:var(--surface);stroke-width:3px;stroke-linejoin:round}
 
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
