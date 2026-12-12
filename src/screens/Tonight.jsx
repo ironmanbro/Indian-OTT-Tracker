@@ -36,9 +36,10 @@ export function platformFor(movie, apps) {
   return { name, label, url };
 }
 
-export default function Tonight({ catalog: { movies }, profile, update }) {
-  const index = useMemo(() => buildIndex(movies), [movies]);
-  const moviesById = useMemo(() => new Map(movies.map((m) => [m.id, m])), [movies]);
+// movies: the candidates (films or shows). library: everything loaded, so ratings carry across the two.
+export default function Tonight({ catalog: { movies }, library = movies, kind = 'films', profile, update }) {
+  const index = useMemo(() => buildIndex(library), [library]);
+  const moviesById = useMemo(() => new Map(library.map((m) => [m.id, m])), [library]);
   const [mood, setMood] = useState(() => startMood(profile, Date.now()));
   const [now] = useState(Date.now);
   // Freshness uses the counts from page load, so marking the pick shown never flips it mid-view.
@@ -114,11 +115,11 @@ export default function Tonight({ catalog: { movies }, profile, update }) {
       <MoodSliders mood={mood} onChange={onMood} />
       <div className="tools">
         <GenreFilter movies={movies} filters={filters} onChange={onFilters} />
-        <input type="search" className="search" aria-label="Search films" placeholder="Search films" value={query} onChange={(e) => setQuery(e.target.value)} />
+        <input type="search" className="search" aria-label={`Search ${kind}`} placeholder={`Search ${kind}`} value={query} onChange={(e) => setQuery(e.target.value)} />
       </div>
       {q.length >= 2 && (
         <section className="more" aria-label="Search results">
-          {found.length ? <div className="grid">{found.map(card)}</div> : <p className="status" role="status">No film by that name in the list.</p>}
+          {found.length ? <div className="grid">{found.map(card)}</div> : <p className="status" role="status">Nothing by that name in the list.</p>}
         </section>
       )}
       <div ref={pickRegion} className="pick-anchor" />

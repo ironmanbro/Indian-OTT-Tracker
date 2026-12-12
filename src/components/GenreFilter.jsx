@@ -40,7 +40,7 @@ export default function GenreFilter({ movies, filters, onChange }) {
             <option value="">Any</option>
             {langs.map((l) => <option key={l} value={l}>{names.of(l)}</option>)}
           </select>
-          <button className="chip" aria-pressed={short} onClick={() => set({ short: !short })}>Under 2 hours</button>
+          <button className="chip" aria-pressed={short} onClick={() => set({ short: !short })}>{movies.some((m) => m.seasons) ? 'One season' : 'Under 2 hours'}</button>
         </div>
         <div className="chips" role="group" aria-labelledby="g-in">
           <span className="chips-label" id="g-in">In the mood for</span>

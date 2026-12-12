@@ -76,21 +76,21 @@ def uniq(items):
 
 # ───────────────────────── 1. Export download ─────────────────────────
 
-def download_export(dest_dir: str, max_back_days: int = 4) -> str:
+def download_export(dest_dir: str, max_back_days: int = 4, name: str = "movie_ids") -> str:
     """Stream the newest available export to disk; returns the .gz path.
     Exports are published daily (UTC morning), so walk back a few days if needed."""
     now = datetime.now(timezone.utc)
     last_err = None
     for back in range(1, max_back_days + 1):
         date = (now - timedelta(days=back)).strftime("%m_%d_%Y")
-        url = EXPORT_URL.format(date=date)
+        url = EXPORT_URL.format(date=date).replace("movie_ids", name)
         print(f"[export] trying {url}")
         try:
             with requests.get(url, stream=True, timeout=60) as r:
                 if r.status_code != 200:
                     last_err = f"HTTP {r.status_code}"
                     continue
-                path = os.path.join(dest_dir, f"movie_ids_{date}.json.gz")
+                path = os.path.join(dest_dir, f"{name}_{date}.json.gz")
                 with open(path, "wb") as f:
                     for chunk in r.iter_content(chunk_size=1 << 20):
                         f.write(chunk)
@@ -138,11 +138,11 @@ class Tmdb:
         else:              # v3 key
             self.params["api_key"] = key
 
-    def discover(self, params: dict, retries: int = 4) -> dict:
+    def discover(self, params: dict, retries: int = 4, kind: str = "movie") -> dict:
         """GET /discover/movie; returns {} if every attempt fails (a missing page must not kill the sync)."""
         for attempt in range(retries):
             try:
-                r = self.s.get(f"{API_BASE}/discover/movie", params={**self.params, **params}, timeout=30)
+                r = self.s.get(f"{API_BASE}/discover/{kind}", params={**self.params, **params}, timeout=30)
             except requests.RequestException:
                 time.sleep(2 ** attempt)
                 continue
@@ -154,14 +154,14 @@ class Tmdb:
             time.sleep(float(r.headers.get("Retry-After", 2 ** attempt)) if r.status_code == 429 else 2 ** attempt)
         return {}
 
-    def movie(self, movie_id: int, retries: int = 4):
+    def movie(self, movie_id: int, retries: int = 4, kind: str = "movie"):
         """Returns the JSON dict, or None for 404. Retries on 429/5xx/network errors."""
         # Note: the region filter is applied client-side below — watch/providers returns every
         # country under results.<CC>, so we read results["IN"] rather than rely on a query param.
-        params = {**self.params, "append_to_response": "watch/providers,credits,keywords", "language": "en-US"}
+        params = {**self.params, "append_to_response": "watch/providers,credits,keywords,external_ids", "language": "en-US"}
         for attempt in range(retries):
             try:
-                r = self.s.get(f"{API_BASE}/movie/{movie_id}", params=params, timeout=30)
+                r = self.s.get(f"{API_BASE}/{kind}/{movie_id}", params=params, timeout=30)
             except requests.RequestException:
                 time.sleep(2 ** attempt)
                 continue
@@ -181,16 +181,17 @@ class Tmdb:
         return None
 
 
-def indian_ids(client, pages_per_lang: int):
+def indian_ids(client, pages_per_lang: int, kind: str = "movie"):
     """Popular Indian-language movies streaming in India, per language, de-duped in first-seen order."""
     ids = []
     for lang in INDIAN_LANGS:
         for page in range(1, pages_per_lang + 1):
+            extra = {"kind": "tv"} if kind == "tv" else {}
             results = client.discover({
                 "with_origin_country": "IN", "with_original_language": lang, "watch_region": REGION,
                 "with_watch_monetization_types": "flatrate|free|ads", "sort_by": "popularity.desc",
-                "vote_count.gte": 10, "page": page, "language": "en-US",
-            }).get("results", [])
+                "vote_count.gte": 3 if kind == "tv" else 10, "page": page, "language": "en-US",
+            }, **extra).get("results", [])
             if not results:
                 break
             ids += [r["id"] for r in results]
@@ -252,7 +253,37 @@ def to_movie(d: dict):
     }, MOOD_OVERRIDES)
 
 
-def enrich(ids, client: Tmdb, cache_path: str):
+# TV genre names -> the movie names the app, the mood weights and the taste engine already use
+TV_GENRES = {"Action & Adventure": ["Action", "Adventure"], "Sci-Fi & Fantasy": ["Science Fiction", "Fantasy"],
+             "War & Politics": ["War"], "Kids": ["Family"]}
+SKIP_TV = {"News", "Talk", "Talk Show", "Reality", "Soap"}
+DAILY_SOAP_EPISODES = 200  # Indian daily soaps are often not tagged "Soap"; their episode count gives them away
+
+
+def to_show(d: dict):
+    """TMDB TV details -> app dict (same shape as a movie, plus seasons), or None if unwanted or not streaming in India."""
+    names = [g["name"] for g in d.get("genres", [])]
+    if SKIP_TV & set(names + [d.get("type")]) or (d.get("number_of_episodes") or 0) > DAILY_SOAP_EPISODES:
+        return None
+    seasons = d.get("number_of_seasons") or 0
+    if seasons < 1:
+        return None
+    minutes = (d.get("episode_run_time") or [(d.get("last_episode_to_air") or {}).get("runtime")])[0] or 0
+    show = to_movie({
+        **d, "title": d.get("name"), "original_title": d.get("original_name"), "release_date": d.get("first_air_date"),
+        "genres": [{"name": n} for g in names for n in TV_GENRES.get(g, [g])],
+        "runtime": 120,  # neutral for the mood formula; the real episode length is set below
+        "keywords": {"keywords": (d.get("keywords") or {}).get("results", [])},
+        "credits": {"cast": (d.get("credits") or {}).get("cast", []),
+                    "crew": [{"job": "Director", "name": c["name"]} for c in d.get("created_by") or []]},
+        "imdb_id": (d.get("external_ids") or {}).get("imdb_id"),
+    })
+    if show:
+        show.update(id=f"tv-{d['id']}", runtime=minutes, seasons=seasons)
+    return show
+
+
+def enrich(ids, client: Tmdb, cache_path: str, kind: str = "movie"):
     """Fetch every id, resuming from a JSONL cache. Cache stores the final decision per id."""
     done = {}
     if os.path.exists(cache_path):
@@ -273,8 +304,12 @@ def enrich(ids, client: Tmdb, cache_path: str):
         for i, mid in enumerate(ids, 1):
             if mid in done:
                 continue
-            d = client.movie(mid)
-            movie = to_movie(d) if d else None
+            if kind == "tv":
+                d = client.movie(mid, kind="tv")
+                movie = to_show(d) if d else None
+            else:
+                d = client.movie(mid)
+                movie = to_movie(d) if d else None
             done[mid] = movie
             cache.write(json.dumps({"id": mid, "movie": movie}, ensure_ascii=False) + "\n")
             cache.flush()
@@ -351,7 +386,9 @@ def main():
     ap.add_argument("--delay", type=float, default=0.1, help="seconds between API calls (TMDB allows ~50 req/s)")
     ap.add_argument("--out", default="public/india_movies.json", help="output file (default: public/india_movies.json, served by the site)")
     ap.add_argument("--no-imdb", action="store_true", help="skip joining IMDb ratings")
+    ap.add_argument("--tv", action="store_true", help="build TV shows instead of movies")
     args = ap.parse_args()
+    kind = "tv" if args.tv else "movie"
 
     key = os.environ.get("TMDB_API_KEY", "").strip()
     if not key or key == "YOUR_TMDB_API_KEY":
@@ -359,15 +396,15 @@ def main():
 
     client = Tmdb(key, args.delay)
     with tempfile.TemporaryDirectory() as tmp:
-        gz = download_export(tmp)
-        ids = uniq(indian_ids(client, args.indian_pages) + top_popular_ids(gz, args.top))[: args.top]
+        gz = download_export(tmp, name="tv_series_ids" if args.tv else "movie_ids")
+        ids = uniq(indian_ids(client, args.indian_pages, kind) + top_popular_ids(gz, args.top))[: args.top]
 
     # Resume cache lives OUTSIDE public/ so it is never deployed (gitignored: scripts/.cache/)
     cache_dir = os.path.join(os.path.dirname(os.path.abspath(__file__)), ".cache")
     os.makedirs(cache_dir, exist_ok=True)
     os.makedirs(os.path.dirname(os.path.abspath(args.out)), exist_ok=True)
     cache_path = os.path.join(cache_dir, os.path.splitext(os.path.basename(args.out))[0] + ".cache.jsonl")
-    movies = enrich(ids, client, cache_path)
+    movies = enrich(ids, client, cache_path, kind)
 
     if not args.no_imdb:
         try:  # ratings are a nice-to-have: never fail the whole sync because of them

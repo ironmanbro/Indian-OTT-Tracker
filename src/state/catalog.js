@@ -15,3 +15,14 @@ export async function loadCatalog(fetchFn = fetch) {
     return fallback();
   }
 }
+
+// Shows live in their own file, fetched only when needed. No sample fallback: an empty list means "not ready".
+export async function loadShows(fetchFn = fetch) {
+  try {
+    const r = await fetchFn('/india_shows.json');
+    const list = r.ok ? (await r.json())?.movies : null;
+    return Array.isArray(list) ? list.map(norm) : [];
+  } catch {
+    return [];
+  }
+}

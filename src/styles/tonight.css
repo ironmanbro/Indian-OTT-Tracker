@@ -44,6 +44,8 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
 .show-more{margin-top:var(--s5)}
 .pick-anchor{scroll-margin-top:var(--s5)}
 
+.kinds{display:flex;gap:var(--s2);margin-bottom:var(--s5)}
+
 /* genre chips */
 .tools{display:flex;flex-wrap:wrap;gap:var(--s3);align-items:flex-start;margin-bottom:var(--s6)}
 .genres{min-width:0}

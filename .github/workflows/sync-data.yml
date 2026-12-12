@@ -65,22 +65,37 @@ jobs:
               sys.exit("IMDb ratings join looks broken - refusing to commit.")
           PY
 
+      # shows are built to a temp file first, so a bad or failed run never touches the films or the last good shows
+      - name: Build india_shows.json
+        continue-on-error: true
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+        run: |
+          python scripts/sync_india_movies.py --tv --top 1200 --indian-pages 10 --delay 0.1 --out /tmp/india_shows.json
+          python -c 'import json,sys; n=len(json.load(open("/tmp/india_shows.json"))["movies"]); print(n, "shows"); sys.exit(n < 50)'
+          cp /tmp/india_shows.json public/india_shows.json
+
       - name: Commit if changed
         run: |
           # "generated_at" changes every run, so compare the movie data only
           python - <<'PY' > changed.txt
           import json, subprocess
-          new = json.load(open("public/india_movies.json", encoding="utf-8"))["movies"]
-          try:
-              old = json.loads(subprocess.check_output(["git", "show", "HEAD:public/india_movies.json"]))["movies"]
-          except Exception:
-              old = None
-          print("yes" if new != old else "no")
+          def changed(path):
+              try:
+                  new = json.load(open(path, encoding="utf-8"))["movies"]
+              except FileNotFoundError:
+                  return False
+              try:
+                  old = json.loads(subprocess.check_output(["git", "show", "HEAD:" + path]))["movies"]
+              except Exception:
+                  old = None
+              return new != old
+          print("yes" if any([changed("public/india_movies.json"), changed("public/india_shows.json")]) else "no")
           PY
           if [ "$(cat changed.txt)" = "yes" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add public/india_movies.json
+            git add public/india_*.json
             git commit -m "chore(data): daily refresh of india_movies.json"
             git pull --rebase origin "${GITHUB_REF_NAME}"
             git push origin "HEAD:${GITHUB_REF_NAME}"

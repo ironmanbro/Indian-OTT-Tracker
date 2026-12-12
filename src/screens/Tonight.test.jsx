@@ -132,4 +132,20 @@ describe('Tonight', () => {
     fireEvent.click(screen.getAllByRole('button', { name: 'Save' })[0]);
     expect(screen.getByRole('button', { name: 'Saved' })).toBeTruthy();
   });
+
+  it('a show lists seasons, "One season" filters, and a loved film from the library explains the pick', () => {
+    const film = mk('f1', { title: 'Loved Film' });
+    const shows = [mk('tv-1', { title: 'Long', seasons: 4, runtime: 45 }), mk('tv-2', { title: 'Mini', seasons: 1, runtime: 50 })];
+    const initial = { ...base, signals: [{ id: 'f1', kind: 'loved', at: 1 }] };
+    function Shows() {
+      const [profile, setProfile] = useState(initial);
+      const update = useCallback((fn) => setProfile(fn), []);
+      return <Tonight kind="shows" library={[film, ...shows]} catalog={{ movies: shows }} profile={profile} update={update} />;
+    }
+    render(<Shows />);
+    expect(screen.getByText(/Because you loved Loved Film/)).toBeTruthy();
+    fireEvent.click(screen.getByRole('button', { name: 'One season' }));
+    expect(pickTitle()).toBe('Mini');
+    expect(screen.getByText('1 season, 50 min episodes')).toBeTruthy();
+  });
 });

@@ -1,11 +1,10 @@
 import { useEffect, useState } from 'react';
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
 import Poster from './Poster.jsx';
-import { trailerUrl } from './links.js';
+import { trailerUrl, lengthOf } from './links.js';
 
 const EASE_OUT = [0.16, 1, 0.3, 1];
 const EASE_IN = [0.7, 0, 0.84, 0];
-const hm = (m) => `${Math.floor(m / 60)}h ${String(m % 60).padStart(2, '0')}m`;
 
 // plat: { name, url, label } resolved by Tonight
 export default function PickCard({ movie, plat, reason, onWatch, onSkip, onVerdict, saved, onSave }) {
@@ -31,7 +30,7 @@ export default function PickCard({ movie, plat, reason, onWatch, onSkip, onVerdi
         <h1>{movie.title}</h1>
         <ul className="facts">
           {movie.year && <li>{movie.year}</li>}
-          {movie.runtime > 0 && <li>{hm(movie.runtime)}</li>}
+          {lengthOf(movie) && <li>{lengthOf(movie)}</li>}
           {plat.label && <li className="on">{plat.label}</li>}
         </ul>
         <p className="stub">{reason}</p>

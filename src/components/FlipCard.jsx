@@ -1,8 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import Poster from './Poster.jsx';
-import { trailerUrl } from './links.js';
-
-const hm = (m) => `${Math.floor(m / 60)}h ${String(m % 60).padStart(2, '0')}m`;
+import { trailerUrl, lengthOf } from './links.js';
 
 // Front: poster, title, year. Back: the details. Click, Enter or Space flips (the front is a button);
 // hover flips too on mouse devices (CSS); Esc flips back. plat: { label } from platformFor.
@@ -15,7 +13,7 @@ export default function FlipCard({ movie, plat, flipped, onFlip, onPick, onVerdi
     onFlip(false);
     front.current?.focus();
   };
-  const facts = [movie.year, movie.runtime > 0 && hm(movie.runtime)].filter(Boolean).join(', ');
+  const facts = [movie.year, lengthOf(movie)].filter(Boolean).join(', ');
   const cast = (movie.cast || []).slice(0, 4);
 
   return (

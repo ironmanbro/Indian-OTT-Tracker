@@ -21,7 +21,8 @@ function qualityMap(movies) {
 export function genreMatch(m, filters) {
   const { include = [], exclude = [], all = false, lang = '', short = false } = filters || {};
   if (lang && m.language !== lang) return false;
-  if (short && !(m.runtime > 0 && m.runtime < 120)) return false;
+  // "short" means under two hours for a film, one season for a show
+  if (short && !(m.seasons ? m.seasons === 1 : m.runtime > 0 && m.runtime < 120)) return false;
   const g = m.genres || [];
   if (exclude.some((x) => g.includes(x))) return false;
   if (!include.length) return true;
